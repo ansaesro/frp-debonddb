@@ -1,0 +1,86 @@
+exposure,series,level,retention_percent,n
+Freeze-thaw (cycles),fc 43,0.0,100.0,4
+Freeze-thaw (cycles),fc 43,25.0,92.0,4
+Freeze-thaw (cycles),fc 43,50.0,79.9,4
+Freeze-thaw (cycles),fc 43,75.0,46.9,4
+Freeze-thaw (cycles),fc 55,0.0,100.0,4
+Freeze-thaw (cycles),fc 55,25.0,99.6,4
+Freeze-thaw (cycles),fc 55,50.0,94.7,4
+Freeze-thaw (cycles),fc 55,75.0,82.5,4
+Freeze-thaw (cycles),"fc 43, 1 ply 0.17",0.0,100.0,1
+Freeze-thaw (cycles),"fc 43, 1 ply 0.17",25.0,95.8,1
+Freeze-thaw (cycles),"fc 43, 1 ply 0.17",50.0,92.4,1
+Freeze-thaw (cycles),"fc 43, 1 ply 0.17",75.0,71.1,1
+Freeze-thaw (cycles),plate 1.4 mm,0.0,100.0,3
+Freeze-thaw (cycles),plate 1.4 mm,30.0,84.9,2
+Freeze-thaw (cycles),plate 1.4 mm,60.0,89.4,2
+Freeze-thaw (cycles),plate 1.4 mm,90.0,86.9,3
+Freeze-thaw (cycles),sheet 0.12 mm,0.0,100.0,1
+Freeze-thaw (cycles),sheet 0.12 mm,25.0,106.8,1
+Freeze-thaw (cycles),sheet 0.12 mm,50.0,94.3,1
+Freeze-thaw (cycles),sheet 0.12 mm,75.0,79.7,1
+Freeze-thaw (cycles),sheet 0.12 mm,100.0,67.6,1
+Freeze-thaw (cycles),sheet 0.17 mm,0.0,100.0,1
+Freeze-thaw (cycles),sheet 0.17 mm,50.0,93.9,1
+Freeze-thaw (cycles),sheet 0.17 mm,100.0,86.3,1
+Freeze-thaw (cycles),sheet 0.17 mm,150.0,83.7,1
+Freeze-thaw (cycles),sheet 0.17 mm,200.0,81.4,1
+Sulfate wet-dry (days),fly ash 0 %,0.0,100.0,1
+Sulfate wet-dry (days),fly ash 0 %,30.0,101.5,1
+Sulfate wet-dry (days),fly ash 0 %,60.0,91.6,1
+Sulfate wet-dry (days),fly ash 0 %,90.0,79.7,1
+Sulfate wet-dry (days),fly ash 0 %,120.0,63.4,1
+Sulfate wet-dry (days),fly ash 0 %,150.0,48.0,1
+Sulfate wet-dry (days),fly ash 10 %,0.0,100.0,1
+Sulfate wet-dry (days),fly ash 10 %,30.0,103.6,1
+Sulfate wet-dry (days),fly ash 10 %,60.0,94.9,1
+Sulfate wet-dry (days),fly ash 10 %,90.0,84.2,1
+Sulfate wet-dry (days),fly ash 10 %,120.0,66.8,1
+Sulfate wet-dry (days),fly ash 10 %,150.0,49.0,1
+Sulfate wet-dry (days),fly ash 15 %,0.0,100.0,1
+Sulfate wet-dry (days),fly ash 15 %,30.0,102.6,1
+Sulfate wet-dry (days),fly ash 15 %,60.0,97.9,1
+Sulfate wet-dry (days),fly ash 15 %,90.0,88.4,1
+Sulfate wet-dry (days),fly ash 15 %,120.0,72.0,1
+Sulfate wet-dry (days),fly ash 15 %,150.0,54.5,1
+Sulfate wet-dry (days),fly ash 20 %,0.0,100.0,1
+Sulfate wet-dry (days),fly ash 20 %,30.0,99.5,1
+Sulfate wet-dry (days),fly ash 20 %,60.0,102.0,1
+Sulfate wet-dry (days),fly ash 20 %,90.0,88.7,1
+Sulfate wet-dry (days),fly ash 20 %,120.0,72.5,1
+Sulfate wet-dry (days),fly ash 20 %,150.0,58.3,1
+Sulfate wet-dry (days),fly ash 25 %,0.0,100.0,1
+Sulfate wet-dry (days),fly ash 25 %,30.0,103.1,1
+Sulfate wet-dry (days),fly ash 25 %,60.0,100.5,1
+Sulfate wet-dry (days),fly ash 25 %,90.0,90.8,1
+Sulfate wet-dry (days),fly ash 25 %,120.0,73.3,1
+Sulfate wet-dry (days),fly ash 25 %,150.0,59.0,1
+"Outdoor, subtropical (days)",basalt,0.0,100.0,1
+"Outdoor, subtropical (days)",basalt,180.0,73.1,1
+"Outdoor, subtropical (days)",basalt,360.0,74.5,1
+"Outdoor, subtropical (days)",carbon,0.0,100.0,1
+"Outdoor, subtropical (days)",carbon,180.0,86.4,1
+"Outdoor, subtropical (days)",carbon,360.0,90.0,1
+Service temperature (°C),"BFRP, preloaded",15.0,100.0,2
+Service temperature (°C),"BFRP, preloaded",30.0,98.0,3
+Service temperature (°C),"BFRP, preloaded",40.0,78.5,3
+Service temperature (°C),"BFRP, preloaded",50.0,43.4,3
+Service temperature (°C),"BFRP, preloaded",60.0,40.1,3
+Steel corrosion (% mass loss),C30-20 mm cover,0.0,100.0,1
+Steel corrosion (% mass loss),C30-20 mm cover,6.7,89.8,1
+Steel corrosion (% mass loss),C30-20 mm cover,8.6,98.7,1
+Steel corrosion (% mass loss),C30-20 mm cover,11.7,89.1,1
+Steel corrosion (% mass loss),C30-20 mm cover,15.7,85.5,1
+Steel corrosion (% mass loss),C50-40 mm cover,0.0,100.0,1
+Steel corrosion (% mass loss),C50-40 mm cover,2.7,94.6,1
+Steel corrosion (% mass loss),C50-40 mm cover,4.3,102.6,1
+Steel corrosion (% mass loss),C50-40 mm cover,9.4,83.7,1
+Steel corrosion (% mass loss),C50-40 mm cover,13.2,87.9,1
+Fire-damaged concrete (peak °C),cooled in air,20.0,100.0,1
+Fire-damaged concrete (peak °C),cooled in air,200.0,115.0,2
+Fire-damaged concrete (peak °C),cooled in air,400.0,162.6,2
+Fire-damaged concrete (peak °C),cooled in air,600.0,139.8,2
+Fire-damaged concrete (peak °C),cooled in water,20.0,100.0,1
+Fire-damaged concrete (peak °C),cooled in water,200.0,105.1,2
+Fire-damaged concrete (peak °C),cooled in water,400.0,154.2,2
+Fire-damaged concrete (peak °C),cooled in water,600.0,145.5,2

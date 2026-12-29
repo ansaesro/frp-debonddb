@@ -1,0 +1,79 @@
+Specimen|fc’|ft|Ec|bw|h|a|ρt|tp|Ep|Pexp
+Specimen|(MPa)|(MPa)|(GPa)|(mm)|(mm)|(mm)||(mm)|(GPa)|(kN)
+Thamrin et al. [1]|Thamrin et al. [1]|Thamrin et al. [1]|Thamrin et al. [1]|Thamrin et al. [1]|Thamrin et al. [1]|Thamrin et al. [1]|Thamrin et al. [1]|Thamrin et al. [1]|Thamrin et al. [1]|Thamrin et al. [1]
+G6P1|20|2.0|21|125|250|800|0.009|1.90|139|48.90
+G6P2|20|2.0|21|125|250|800|0.014|1.90|139|63.10
+G6P3|20|2.0|21|125|250|800|0.023|1.90|139|71.15
+Garden & Hollaway [2]|Garden & Hollaway [2]|Garden & Hollaway [2]|Garden & Hollaway [2]|Garden & Hollaway [2]|Garden & Hollaway [2]|Garden & Hollaway [2]|Garden & Hollaway [2]|Garden & Hollaway [2]|Garden & Hollaway [2]|Garden & Hollaway [2]
+Beam 1 U,1.0 m|44.8|4.5|31|100|100|300|0.01|0.82|110|36.50
+Beam 2 U,1.0 m|44.8|4.5|31|100|100|300|0.01|0.82|110|32.00
+Beam 3 U,1.0 m|44.8|4.5|31|100|100|220|0.01|0.82|110|34.00
+Beam 4 U,1.0 m|44.8|4.5|31|100|100|100|0.01|0.82|110|34.50
+Beam 5 U,1.0 m|44.8|4.5|31|100|100|100|0.01|0.82|110|34.60
+Spadea et al. [3]|Spadea et al. [3]|Spadea et al. [3]|Spadea et al. [3]|Spadea et al. [3]|Spadea et al. [3]|Spadea et al. [3]|Spadea et al. [3]|Spadea et al. [3]|Spadea et al. [3]|Spadea et al. [3]
+A3.1|24.9|2.5|23|140|300|1800|0.011|1.20|152|37.40
+Ross et al. [4]|Ross et al. [4]|Ross et al. [4]|Ross et al. [4]|Ross et al. [4]|Ross et al. [4]|Ross et al. [4]|Ross et al. [4]|Ross et al. [4]|Ross et al. [4]|Ross et al. [4]
+1B|54.8|5.5|35|200|200|914|0.0047|0.45|138|40.05
+1C|54.8|5.5|35|200|200|914|0.0047|0.45|138|35.60
+2B|54.8|5.5|35|200|200|914|0.0085|0.45|138|48.95
+2C|54.8|5.5|35|200|200|914|0.0085|0.45|138|35.60
+2D|54.8|5.5|35|200|200|914|0.0085|0.45|138|40.05
+3B|54.8|5.5|35|200|200|914|0.0132|0.45|138|54.52
+3C|54.8|5.5|35|200|200|914|0.0132|0.45|138|54.07
+3D|54.8|5.5|35|200|200|914|0.0132|0.45|138|54.29
+4B|54.8|5.5|35|200|200|914|0.0187|0.45|138|53.82
+4C|54.8|5.5|35|200|200|914|0.0187|0.45|138|52.29
+4D|54.8|5.5|35|200|200|914|0.0187|0.45|138|55.63
+5B|54.8|5.5|35|200|200|914|0.0201|0.45|138|73.43
+5C|54.8|5.5|35|200|200|914|0.0201|0.45|138|73.43
+5D|54.8|5.5|35|200|200|914|0.0201|0.45|138|72.76
+6B|54.8|5.5|35|200|200|914|0.0335|0.45|138|84.55
+6C|54.8|5.5|35|200|200|914|0.0335|0.45|138|76.55
+Shehata et al. [5]|Shehata et al. [5]|Shehata et al. [5]|Shehata et al. [5]|Shehata et al. [5]|Shehata et al. [5]|Shehata et al. [5]|Shehata et al. [5]|Shehata et al. [5]|Shehata et al. [5]|Shehata et al. [5]
+V1|33.3|3.3|27|150|450|1350|0.010|1.20|165|140.00
+V3|34.3|3.4|28|150|450|1350|0.010|1.20|165|150.00
+Nguyen et al. [6]|Nguyen et al. [6]|Nguyen et al. [6]|Nguyen et al. [6]|Nguyen et al. [6]|Nguyen et al. [6]|Nguyen et al. [6]|Nguyen et al. [6]|Nguyen et al. [6]|Nguyen et al. [6]|Nguyen et al. [6]
+A950|26.6|2.7|24|120|150|440|0.016|1.20|181|28.10
+A1100|26.6|2.7|24|120|150|440|0.016|1.20|181|28.65
+A1150|26.6|2.7|24|120|150|440|0.016|1.20|181|29.45
+B1|37.0|3.7|29|120|150|440|0.004|1.20|181|24.60
+B2|37.0|3.7|29|120|150|440|0.044|1.20|181|65.05
+C5|20.8|2.1|21|120|150|440|0.014|1.20|181|35.50
+C10|20.8|2.1|21|120|150|440|0.015|1.20|181|34.00
+C20|20.8|2.1|21|120|150|440|0.016|1.20|181|31.50
+Fanning & Kelly [7]|Fanning & Kelly [7]|Fanning & Kelly [7]|Fanning & Kelly [7]|Fanning & Kelly [7]|Fanning & Kelly [7]|Fanning & Kelly [7]|Fanning & Kelly [7]|Fanning & Kelly [7]|Fanning & Kelly [7]|Fanning & Kelly [7]
+F5|80|5.0|39|155|240|1100|0.011|1.20|155|50.00
+F6|80|5.0|39|155|240|1100|0.011|1.20|155|51.50
+F7|80|5.0|39|155|240|1100|0.011|1.20|155|48.75
+F8|80|5.0|39|155|240|1100|0.011|1.20|155|32.00
+F9|80|5.0|39|155|240|1100|0.011|1.20|155|31.00
+F10|80|5.0|39|155|240|1100|0.011|1.20|155|41.00
+Breña et al. [8]|Breña et al. [8]|Breña et al. [8]|Breña et al. [8]|Breña et al. [8]|Breña et al. [8]|Breña et al. [8]|Breña et al. [8]|Breña et al. [8]|Breña et al. [8]|Breña et al. [8]
+D1|37.2|3.7|29|203|406|1220|0.005|1.19|155|64.05
+D2|37.2|3.7|29|203|406|1220|0.005|1.19|155|66.95
+Breña et al. [9]|Breña et al. [9]|Breña et al. [9]|Breña et al. [9]|Breña et al. [9]|Breña et al. [9]|Breña et al. [9]|Breña et al. [9]|Breña et al. [9]|Breña et al. [9]|Breña et al. [9]
+A6-I|47.7|4.8|33|100|100|330|0.008|1.19|155|34.80
+Pimanmas et al. [10]|Pimanmas et al. [10]|Pimanmas et al. [10]|Pimanmas et al. [10]|Pimanmas et al. [10]|Pimanmas et al. [10]|Pimanmas et al. [10]|Pimanmas et al. [10]|Pimanmas et al. [10]|Pimanmas et al. [10]|Pimanmas et al. [10]
+B-200P|44|4.4|31|120|220|700|0.033|1.20|150|117.79
+Khomwan et al. [11]|Khomwan et al. [11]|Khomwan et al. [11]|Khomwan et al. [11]|Khomwan et al. [11]|Khomwan et al. [11]|Khomwan et al. [11]|Khomwan et al. [11]|Khomwan et al. [11]|Khomwan et al. [11]|Khomwan et al. [11]
+B2|37|3.7|25|350|700|2500|0.006|1.40|165|223.50
+B6|53|5.3|29|350|700|2500|0.006|1.40|165|238.50
+Benjeddou et al. [12]|Benjeddou et al. [12]|Benjeddou et al. [12]|Benjeddou et al. [12]|Benjeddou et al. [12]|Benjeddou et al. [12]|Benjeddou et al. [12]|Benjeddou et al. [12]|Benjeddou et al. [12]|Benjeddou et al. [12]|Benjeddou et al. [12]
+RB1|21|1.86|30|120|150|600|0.010|1.20|165|20.06
+Kotynia et al. [13]|Kotynia et al. [13]|Kotynia et al. [13]|Kotynia et al. [13]|Kotynia et al. [13]|Kotynia et al. [13]|Kotynia et al. [13]|Kotynia et al. [13]|Kotynia et al. [13]|Kotynia et al. [13]|Kotynia et al. [13]
+B-08 S|32.3|2.8|27|150|300|1400|0.008|1.20|172|46.30
+B-08 M|37.3|3.5|29|150|300|1400|0.008|1.40|220|70.00
+Al-Tamimi et al. [14]|Al-Tamimi et al. [14]|Al-Tamimi et al. [14]|Al-Tamimi et al. [14]|Al-Tamimi et al. [14]|Al-Tamimi et al. [14]|Al-Tamimi et al. [14]|Al-Tamimi et al. [14]|Al-Tamimi et al. [14]|Al-Tamimi et al. [14]|Al-Tamimi et al. [14]
+B85P|54|5.4|35|110|180|562|0.009|1.40|215|30.35
+B25P|54|5.4|35|110|180|562|0.009|1.40|215|25.97
+B70P|54|5.4|35|110|180|562|0.009|1.40|215|23.54
+Ahmed et al. [15]|Ahmed et al. [15]|Ahmed et al. [15]|Ahmed et al. [15]|Ahmed et al. [15]|Ahmed et al. [15]|Ahmed et al. [15]|Ahmed et al. [15]|Ahmed et al. [15]|Ahmed et al. [15]|Ahmed et al. [15]
+FB-1L|36|3.0|29|150|200|700|0.006|1.20|165|31.00
+FB-2L|36|3.0|29|150|200|700|0.006|2.40|165|34.88
+FB-3L|36|3.0|29|150|200|700|0.006|3.60|165|37.20
+Bilotta et al. [16]|Bilotta et al. [16]|Bilotta et al. [16]|Bilotta et al. [16]|Bilotta et al. [16]|Bilotta et al. [16]|Bilotta et al. [16]|Bilotta et al. [16]|Bilotta et al. [16]|Bilotta et al. [16]|Bilotta et al. [16]
+EBR_c_1.4x40_1|17.43|1.74|20|120|160|925|0.013|1.40|171|18.25
+EBR_c_1.4x40_2|17.43|1.74|20|120|160|925|0.013|1.40|171|17.60
+Fu et al. [17]|Fu et al. [17]|Fu et al. [17]|Fu et al. [17]|Fu et al. [17]|Fu et al. [17]|Fu et al. [17]|Fu et al. [17]|Fu et al. [17]|Fu et al. [17]|Fu et al. [17]
+B1S1|49|4.9|33|200|450|1300|0.008|0.67|251|137.70
+B1S2|25.9|2.6|24|200|450|1300|0.005|0.67|251|121.20

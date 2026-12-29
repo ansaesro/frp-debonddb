@@ -1,0 +1,10 @@
+source_table,load_basis,groups,beams
+ZHO18 Table 1,half of total load (shear force),22,81
+ZHO18 Table 1,unresolved,42,145
+ZHO18 Table 2,half of total load (shear force),14,44
+ZHO18 Table 2,total load,45,158
+ZHO18 Table 2,unresolved,10,38
+ZHO18 Table 3,half of total load (shear force),30,131
+ZHO18 Table 3,quarter of total load,1,8
+ZHO18 Table 3,total load,2,4
+ZHO18 Table 3,unresolved,7,15

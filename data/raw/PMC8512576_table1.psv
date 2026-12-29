@@ -1,0 +1,11 @@
+Beam|Beam|Stirrup Diameter (mm)|Stirrup Spacing (mm)|Stirrup Reinforcement Ratio, ρsv (%)|Cutoff Distance, Lup (mm)
+Series 1|D6-S100-Lup50|6|100|0.28|50
+Series 1|D8-S100-Lup50|8|100|0.50|50
+Series 1|D10-S100-Lup50|10|100|0.79|50
+Series 1|D8-S150-Lup50|8|150|0.34|50
+Series 1|D8-S250-Lup50|8|250|0.20|50
+Series 2|D6-S100-Lup300|6|100|0.28|300
+Series 2|D8-S100-Lup300|8|100|0.50|300
+Series 2|D10-S100-Lup300|10|100|0.79|300
+Series 2|D8-S150-Lup300|8|150|0.34|300
+Series 2|D8-S250-Lup300|8|250|0.20|300

@@ -1,0 +1,16 @@
+Specimens a|No. Cycles|Conditioning|Failure Mode|B(mm−1)|A(με)|Pu(kN)|Gf(N/mm)|Le(mm)
+CSC-1|0|-|Concrete|27|3693|7.6|0.56|84
+CSC-2|0|-|Concrete|32|3222|6.6|0.42|109
+CSCA-1|270|Air|Concrete|40|3784|5.1|0.59|98
+CSCA-2|270|Air|Concrete|46|5336|5.8|1.17|150
+CSCW-1|270|Water|Interface|78|2476|7.7|0.25|87
+CSCW-2|270|Water|Interface|39|2849|10.9|0.33|62
+CPC-1|0|-|Concrete|22|2622|16.2|0.85|-
+CPC-2|0|-|Concrete|22|2339|14.4|0.67|-
+CPC-3|0|-|Concrete|15|3070|18.9|1.16|131
+CPC-4|0|-|Concrete|42|2462|15.2|0.75|176
+CPC-5|0|-|Concrete|33|2471|15.2|0.75|146
+CPCA-1|270|Air|Concrete|18|2954|18.2|1.08|149
+CPCA-2|270|Air|Concrete|26|2800|17.2|0.97|152
+CPCW-1|270|Water|Interface|34|2415|14.9|0.72|146
+CPCW-2|270|Water|Interface|36|2339|14.4|0.67|168

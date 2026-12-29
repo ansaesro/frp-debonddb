@@ -1,0 +1,173 @@
+level,record_a,record_b,confidence,evidence
+joint,J-HUA20-672,J-HUA20-819,certain,same paper entered under the author's family name and given name; same geometry and loads
+joint,J-HUA20-673,J-HUA20-820,certain,same paper entered under the author's family name and given name; same geometry and loads
+joint,J-HUA20-674,J-HUA20-821,certain,same paper entered under the author's family name and given name; same geometry and loads
+joint,J-HUA20-675,J-HUA20-822,certain,same paper entered under the author's family name and given name; same geometry and loads
+joint,J-HUA20-676,J-HUA20-823,certain,same paper entered under the author's family name and given name; same geometry and loads
+joint,J-HUA20-677,J-HUA20-824,certain,same paper entered under the author's family name and given name; same geometry and loads
+joint,J-HUA20-678,J-HUA20-825,certain,same paper entered under the author's family name and given name; same geometry and loads
+joint,J-HUA20-117,J-HUA20-155,probable,"sequence of 6 consecutive identical loads in two papers with common authors; width, thickness and modulus entered differently"
+joint,J-HUA20-118,J-HUA20-156,probable,"sequence of 6 consecutive identical loads in two papers with common authors; width, thickness and modulus entered differently"
+joint,J-HUA20-119,J-HUA20-157,probable,"sequence of 6 consecutive identical loads in two papers with common authors; width, thickness and modulus entered differently"
+joint,J-HUA20-120,J-HUA20-158,probable,"sequence of 6 consecutive identical loads in two papers with common authors; width, thickness and modulus entered differently"
+joint,J-HUA20-121,J-HUA20-159,probable,"sequence of 6 consecutive identical loads in two papers with common authors; width, thickness and modulus entered differently"
+joint,J-HUA20-122,J-HUA20-160,probable,"sequence of 6 consecutive identical loads in two papers with common authors; width, thickness and modulus entered differently"
+joint,J-HUA20-123,J-HUA20-152,probable,"sequence of 3 consecutive identical loads in two papers with common authors; width, thickness and modulus entered differently"
+joint,J-HUA20-124,J-HUA20-153,probable,"sequence of 3 consecutive identical loads in two papers with common authors; width, thickness and modulus entered differently"
+joint,J-HUA20-125,J-HUA20-154,probable,"sequence of 3 consecutive identical loads in two papers with common authors; width, thickness and modulus entered differently"
+joint,J-HUA20-126,J-HUA20-161,probable,"sequence of 5 consecutive identical loads in two papers with common authors; width, thickness and modulus entered differently"
+joint,J-HUA20-127,J-HUA20-162,probable,"sequence of 5 consecutive identical loads in two papers with common authors; width, thickness and modulus entered differently"
+joint,J-HUA20-128,J-HUA20-163,probable,"sequence of 5 consecutive identical loads in two papers with common authors; width, thickness and modulus entered differently"
+joint,J-HUA20-129,J-HUA20-164,probable,"sequence of 5 consecutive identical loads in two papers with common authors; width, thickness and modulus entered differently"
+joint,J-HUA20-130,J-HUA20-165,probable,"sequence of 5 consecutive identical loads in two papers with common authors; width, thickness and modulus entered differently"
+joint,J-HUA20-002,J-HUA20-097,probable,"same geometry, FRP and load; only the concrete strength differs"
+joint,J-HUA20-003,J-HUA20-098,probable,"same geometry, FRP and load; only the concrete strength differs"
+joint,J-HUA20-005,J-HUA20-102,probable,"same geometry, FRP and load; only the concrete strength differs"
+joint,J-HUA20-109,J-HUA20-306,probable,"same geometry, FRP and load; only the concrete strength differs"
+joint,J-HUA20-451,J-HUA20-659,probable,same thesis entered under two spellings; same load and bond length
+joint,J-HUA20-612,J-LIU25-008,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-628,J-LIU25-013,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-615,J-LIU25-017,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-790,J-LIU25-274,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-791,J-LIU25-275,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-792,J-LIU25-276,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-793,J-LIU25-277,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-794,J-LIU25-278,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-795,J-LIU25-279,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-796,J-LIU25-280,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-797,J-LIU25-281,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-798,J-LIU25-282,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-799,J-LIU25-283,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-800,J-LIU25-284,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-801,J-LIU25-285,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-802,J-LIU25-286,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-803,J-LIU25-287,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-804,J-LIU25-288,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-805,J-LIU25-289,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-HUA20-806,J-LIU25-290,certain,load and 6 of 6 parameters coincide; primary reference recovered
+beam,B-COD23-011,B-THA21-057,certain,"same study and specimen name, same section; reported loads in ratio 2.00"
+beam,B-COD23-013,B-THA21-059,certain,"same study and specimen name, same section; reported loads in ratio 2.00"
+beam,B-COD23-014,B-THA21-060,certain,"same study and specimen name, same section; reported loads in ratio 2.00"
+beam,B-COD23-020,B-ZHO18B-079,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-021,B-ZHO18B-080,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-022,B-ZHO18B-077,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-023,B-ZHO18B-078,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-024,B-ZHO18B-081,probable,"equivalent specimen in kotynia2008 and kotynia2005 (name differs), same section; reported loads in ratio 2.04"
+beam,B-COD23-024,B-ZHO18B-089,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-024,B-THA21-049,certain,"same study and specimen name, same section; reported loads in ratio 2.07"
+beam,B-COD23-024,B-TWO22-017,probable,same specimen name in kotynia2008 and kotynia2003
+beam,B-COD23-025,B-ZHO18B-086,certain,"same specimen name in kotynia2008 and kotynia2005, same section; reported loads in ratio 2.00"
+beam,B-COD23-025,B-ZHO18B-090,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-025,B-THA21-050,certain,"same study and specimen name, same section; reported loads in ratio 2.00"
+beam,B-COD23-025,B-TWO22-018,probable,same specimen name in kotynia2008 and kotynia2003
+beam,B-ZHO18B-081,B-ZHO18B-089,probable,"equivalent specimen in kotynia2005 and kotynia2008 (name differs), same section; reported loads in ratio 0.49"
+beam,B-ZHO18B-081,B-THA21-049,probable,"equivalent specimen in kotynia2005 and kotynia2008 (name differs), same section; reported loads in ratio 1.02"
+beam,B-ZHO18B-081,B-TWO22-017,probable,equivalent specimen in kotynia2005 and kotynia2003 (name differs)
+beam,B-ZHO18B-082,B-TWO22-015,probable,same specimen name in kotynia2005 and kotynia2003
+beam,B-ZHO18B-083,B-TWO22-016,probable,same specimen name in kotynia2005 and kotynia2003
+beam,B-ZHO18B-085,B-ZHO18B-091,certain,"same specimen name in kotynia2005 and kotynia2008, same section; reported loads in ratio 0.50"
+beam,B-ZHO18B-086,B-ZHO18B-090,certain,"same specimen name in kotynia2005 and kotynia2008, same section; reported loads in ratio 0.50"
+beam,B-ZHO18B-086,B-THA21-050,certain,"same specimen name in kotynia2005 and kotynia2008, same section; reported loads in ratio 1.00"
+beam,B-ZHO18B-086,B-TWO22-018,probable,same specimen name in kotynia2005 and kotynia2003
+beam,B-ZHO18B-089,B-THA21-049,certain,"same study and specimen name, same section; reported loads in ratio 2.07"
+beam,B-ZHO18B-089,B-TWO22-017,probable,same specimen name in kotynia2008 and kotynia2003
+beam,B-ZHO18B-090,B-THA21-050,certain,"same study and specimen name, same section; reported loads in ratio 2.00"
+beam,B-ZHO18B-090,B-TWO22-018,probable,same specimen name in kotynia2008 and kotynia2003
+beam,B-THA21-049,B-TWO22-017,probable,same specimen name in kotynia2008 and kotynia2003
+beam,B-THA21-050,B-TWO22-018,probable,same specimen name in kotynia2008 and kotynia2003
+beam,B-COD23-026,B-ZHO18B-110,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-026,B-TWO22-035,probable,same study and specimen name
+beam,B-COD23-027,B-ZHO18B-111,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-027,B-TWO22-036,probable,same study and specimen name
+beam,B-COD23-028,B-ZHO18B-112,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-028,B-TWO22-037,probable,same study and specimen name
+beam,B-COD23-029,B-ZHO18B-113,certain,"same study and specimen name, same section; reported loads in ratio 0.90"
+beam,B-COD23-029,B-TWO22-038,probable,same study and specimen name
+beam,B-COD23-030,B-ZHO18B-114,certain,"same study and specimen name, same section; reported loads in ratio 0.29"
+beam,B-COD23-030,B-TWO22-039,probable,same study and specimen name
+beam,B-COD23-031,B-ZHO18B-115,certain,"same study and specimen name, same section; reported loads in ratio 0.34"
+beam,B-COD23-031,B-TWO22-040,probable,same study and specimen name
+beam,B-COD23-032,B-ZHO18B-116,certain,"same study and specimen name, same section; reported loads in ratio 0.29"
+beam,B-COD23-032,B-TWO22-041,probable,same study and specimen name
+beam,B-COD23-033,B-ZHO18B-117,certain,"same study and specimen name, same section; reported loads in ratio 0.93"
+beam,B-COD23-033,B-TWO22-042,probable,same study and specimen name
+beam,B-COD23-034,B-ZHO18B-118,certain,"same study and specimen name, same section; reported loads in ratio 0.40"
+beam,B-COD23-034,B-TWO22-043,probable,same study and specimen name
+beam,B-COD23-035,B-ZHO18B-119,certain,"same study and specimen name, same section; reported loads in ratio 0.44"
+beam,B-COD23-035,B-TWO22-044,probable,same study and specimen name
+beam,B-COD23-036,B-ZHO18B-120,certain,"same study and specimen name, same section; reported loads in ratio 0.44"
+beam,B-COD23-036,B-TWO22-045,probable,same study and specimen name
+beam,B-ZHO18B-110,B-TWO22-035,probable,same study and specimen name
+beam,B-ZHO18B-111,B-TWO22-036,probable,same study and specimen name
+beam,B-ZHO18B-112,B-TWO22-037,probable,same study and specimen name
+beam,B-ZHO18B-113,B-TWO22-038,probable,same study and specimen name
+beam,B-ZHO18B-114,B-TWO22-039,probable,same study and specimen name
+beam,B-ZHO18B-115,B-TWO22-040,probable,same study and specimen name
+beam,B-ZHO18B-116,B-TWO22-041,probable,same study and specimen name
+beam,B-ZHO18B-117,B-TWO22-042,probable,same study and specimen name
+beam,B-ZHO18B-118,B-TWO22-043,probable,same study and specimen name
+beam,B-ZHO18B-119,B-TWO22-044,probable,same study and specimen name
+beam,B-ZHO18B-120,B-TWO22-045,probable,same study and specimen name
+beam,B-COD23-037,B-ZHO18B-123,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-038,B-ZHO18B-125,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-039,B-ZHO18B-132,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-040,B-ZHO18B-127,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-041,B-ZHO18B-134,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-042,B-ZHO18B-131,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-043,B-ZHO18B-133,certain,"same study and specimen name, same section; reported loads in ratio 2.00"
+beam,B-COD23-044,B-ZHO18B-128,certain,"same study and specimen name, same section; reported loads in ratio 2.00"
+beam,B-COD23-045,B-ZHO18B-124,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-046,B-ZHO18B-126,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-COD23-047,B-ZHO18B-129,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-037,B-ZHB22-005,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18A-029,B-ZHO18C-039,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-080,B-THA21-028,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-081,B-THA21-029,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-082,B-THA21-030,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-083,B-THA21-035,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-084,B-THA21-034,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-085,B-THA21-033,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-086,B-THA21-032,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18A-053,B-THA21-019,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18A-054,B-THA21-018,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18A-055,B-THA21-020,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18A-056,B-THA21-023,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18A-057,B-THA21-021,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18A-058,B-THA21-022,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18A-059,B-THA21-025,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18A-061,B-THA21-024,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-118,B-THA21-011,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-119,B-THA21-013,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-120,B-THA21-010,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-121,B-THA21-014,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-122,B-THA21-012,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-123,B-THA21-016,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-124,B-THA21-017,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-125,B-THA21-015,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18B-143,B-ZHO18C-132,certain,"same specimen name in oh2004 and sim2001, same section; reported loads in ratio 2.00"
+beam,B-ZHO18B-148,B-THA21-009,certain,"same study and specimen name, same section; reported loads in ratio 2.00"
+beam,B-ZHO18A-086,B-ZHO18A-214,certain,"same specimen name in gao_t_2009 and zhu_yp_2010, same section; reported loads in ratio 1.00"
+beam,B-ZHO18A-087,B-ZHO18A-215,certain,"same specimen name in gao_t_2009 and zhu_yp_2010, same section; reported loads in ratio 1.00"
+beam,B-ZHO18A-088,B-ZHO18A-216,certain,"same specimen name in gao_t_2009 and zhu_yp_2010, same section; reported loads in ratio 1.00"
+beam,B-ZHO18A-148,B-ZHO18B-205,certain,"same specimen name in wen_mc_2008 and wang_rj_2004, same section; reported loads in ratio 0.50"
+beam,B-ZHO18B-001,B-TWO22-052,probable,same study and specimen name
+beam,B-ZHO18B-002,B-TWO22-053,probable,same study and specimen name
+beam,B-ZHO18B-003,B-TWO22-056,probable,same study and specimen name
+beam,B-ZHO18B-004,B-TWO22-055,probable,same study and specimen name
+beam,B-ZHO18B-005,B-TWO22-058,probable,same study and specimen name
+beam,B-ZHO18B-006,B-TWO22-057,probable,same study and specimen name
+beam,B-ZHO18B-007,B-TWO22-054,probable,same study and specimen name
+beam,B-ZHO18B-072,B-THA21-006,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-052,B-THA21-005,certain,"same study and specimen name, same section; reported loads in ratio 0.50"
+beam,B-ZHO18C-055,B-THA21-007,certain,"same study and specimen name, same section; reported loads in ratio 0.50"
+beam,B-ZHO18C-056,B-THA21-008,certain,"same study and specimen name, same section; reported loads in ratio 0.50"
+beam,B-ZHO18C-060,B-THA21-004,certain,"same study and specimen name, same section; reported loads in ratio 0.50"
+beam,B-ZHO18C-014,B-THA21-052,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-015,B-THA21-051,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-021,B-THA21-048,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-024,B-THA21-044,certain,"same study and specimen name, same section; reported loads in ratio 0.50"
+beam,B-ZHO18C-043,B-THA21-041,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-044,B-THA21-038,certain,"same study and specimen name, same section; reported loads in ratio 0.99"
+beam,B-ZHO18C-045,B-THA21-036,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-046,B-THA21-037,certain,"same study and specimen name, same section; reported loads in ratio 1.00"
+beam,B-ZHO18C-092,B-ZHB22-013,certain,"same study and specimen name, same section; reported loads in ratio 0.50"

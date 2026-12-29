@@ -1,0 +1,14 @@
+Specimens Group|Notation|Heating Oven Temperature(°C)|Duration of Exposure to Fire(h)|Cooling Method|Average Maximum Pull-Out Test Force (kN)
+Control specimen|Control|20|None|-|27.50
+A|A1a|200|1|air|29.86
+A|A1t|200|1|water|27.72
+A|A2a|200|2|air|33.38
+A|A2t|200|2|water|30.07
+B|B1a|400|1|air|40.16
+B|B1t|400|1|water|39.05
+B|B2a|400|2|air|49.28
+B|B2t|400|2|water|45.74
+C|C1a|600|1|air|38.98
+C|C1t|600|1|water|36.90
+C|C2a|600|2|air|37.91
+C|C2t|600|2|water|43.12

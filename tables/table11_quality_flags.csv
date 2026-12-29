@@ -1,0 +1,46 @@
+flag,severity,meaning,effect,meaning_es,records
+SOURCE_ROW_SHIFT,critical,Values displaced several rows in the published table,P_total_kN and M_u_kNm empty; use canonical record,Valores desplazados varias filas en la tabla publicada,8
+GEOMETRY_IMPOSSIBLE,critical,Effective depth larger than beam depth,Do not use,Canto útil mayor que el canto de la viga,6
+SOURCE_ROWS_SWAPPED,critical,Values exchanged between rows of the published table,P_u_kN empty,Valores intercambiados entre filas de la tabla publicada,4
+DUPLICATE,info,The same physical test is present in another row or source,Filter is_canonical = True,El mismo ensayo aparece en otra fila o fuente,281
+FC_CONVERTED,info,Cube strength converted to cylinder strength,fc_cyl_MPa is derived,Resistencia de cubo convertida a cilindro,103
+MOMENT_ONLY,info,Source gives only the failure moment,Used as independent check,La fuente solo da el momento de rotura,58
+P_HALVED_TWO_FACES,info,Printed load is shared by two bonded faces,P_u_kN is half of the printed value,La carga publicada se reparte entre dos caras,24
+MEAN_VALUE,info,Mean of several specimens,Less scatter than single tests,Media de varias probetas,23
+REFERENCE_RECOVERED,info,Primary reference recovered by matching with a referenced test,study_id assigned,Referencia original recuperada por comparación,20
+FATIGUE_TEST,info,Cyclic test,Use the fatigue columns,Ensayo cíclico,16
+P_BASIS_DEMONSTRATED,info,Per-face basis demonstrated from reported fracture energy,,"Carga por cara, demostrada con la energía de fractura publicada",15
+NO_RESULT,info,Specimen listed without ultimate load,,Probeta sin carga última publicada,7
+PARAM_FROM_TEXT,info,Values read from the running text of the article,Not hash-verified,Valores leídos en el texto del artículo,6
+MECHANICALLY_FASTENED,info,"FRP mechanically fastened, not bonded",Outside the bonded scope,"FRP fijado mecánicamente, no adherido",6
+ANCHORED,info,FRP end anchored,Not a pure bond test,Extremo del FRP anclado,3
+NO_PRIMARY_REFERENCE,major,Source gives no reference for this test,Cannot be traced,La fuente no cita de dónde sale el ensayo,279
+SHEAR_SPAN_PLACEHOLDER,major,Source prints half the span as shear span,"Recovered from the same study when possible, otherwise empty",La fuente publica media luz como luz de cortante,220
+LOAD_BASIS_UNRESOLVED,major,Meaning of the printed load could not be established,P_total_kN empty,No se pudo establecer qué significa la carga publicada,211
+P_GF_MISMATCH,major,Load outside 0.7-1.3 x bf x sqrt(2 Ef tf Gf),"Load, Gf or FRP stiffness of the row is doubtful",Carga incoherente con la energía de fractura y la rigidez de la misma fila,199
+GF_AREA_MISMATCH,major,Reported fracture energy differs by more than 20 % from the bilinear area tau_max x s_ult / 2,Do not use Gf without checking,La energía de fractura no coincide con el área de la ley tensión-deslizamiento (más del 20 %),120
+INCOMPLETE_SECTION_DATA,major,Section or material data missing in the source,Not usable for section analysis,Faltan datos de la sección o de los materiales,73
+STRAIN_ABOVE_2_PERCENT,major,FRP strain at the printed load exceeds 2 %,Load basis or FRP thickness doubtful,La deformación del FRP supera el 2 %,64
+STRESS_ABOVE_STRENGTH,major,FRP stress at the printed load exceeds 1.1 x FRP strength,Load basis or FRP thickness is wrong in the source,La tensión del FRP supera en más del 10 % su resistencia,58
+P_BASIS_NOT_STATED,major,"Double-lap test, basis of the load not stated",P_u_kN empty,Doble solape sin aclarar a qué corresponde la carga,43
+FRP_PROPERTIES_MISSING,major,FRP modulus and thickness not available as text,Not usable for models,Faltan módulo y espesor del FRP,30
+FC_MISSING,major,Concrete strength not found,Not usable for models,Falta la resistencia del hormigón,30
+FRP_BEYOND_RUPTURE,major,The harmonised failure moment would need the FRP strained more than 1.1 x its rupture strain,"Load meaning, section or steel data doubtful",El momento exigiría deformar el FRP más allá de su rotura,30
+SHEAR_SPAN_MISSING,major,Shear span not found,Moment not derived,Falta la luz de cortante,29
+VALUE_CONFLICT,major,Failure moment differs by more than 5 % between sources for the same beam,Check the primary study,El momento de rotura difiere más de un 5 % entre fuentes,22
+LOAD_NOT_INTERFACE_FORCE,major,"Beam-type test, printed load is the applied load",P_u_kN empty,Ensayo tipo viga: la carga publicada no es la fuerza en el FRP,21
+SOURCE_COLUMN_MISLABELLED,major,Column heading of the published table does not match its content,"Content reassigned, see notes",El título de la columna no corresponde a su contenido,13
+FRP_WIDER_THAN_BEAM,major,FRP width larger than beam width,Check whether the sheet is wrapped,FRP más ancho que la viga,11
+STEEL_MODULUS_OUT_OF_RANGE,major,Steel modulus outside 150-235 GPa,Typing error in the source,Módulo del acero fuera de 150-235 GPa,11
+ZERO_IN_SOURCE,major,A physical quantity is printed as zero,Zero treated as missing in harmonised columns,Una magnitud física figura como cero,7
+FAILURE_MODE_CONFLICT,major,Same beam listed with different failure modes,Check the primary study,La misma viga figura con modos de fallo distintos,6
+FRP_AREA_MISMATCH,major,Printed FRP area differs from width x thickness,Check the primary study,El área de FRP no coincide con ancho por espesor,4
+FRP_THICKNESS_CONFLICT,major,FRP thickness differs from the referenced record of the same test,Use canonical record,Espesor distinto del que da la referencia del mismo ensayo,2
+SOURCE_INTERNAL_CONFLICT,major,Two values of the same source disagree,See notes,Dos valores de la misma fuente no coinciden,2
+FRP_STRAIN_OUT_OF_RANGE,major,Ratio strength/modulus of the FRP outside 0.3-3.5 %,Check the primary study,"Cociente resistencia/módulo del FRP fuera de 0,3-3,5 %",2
+FC_TYPE_NOT_STATED,minor,Cube or cylinder strength not stated by the source,fc_cyl_MPa equals the printed value,La fuente no dice si la resistencia es de cubo o de cilindro,1796
+P_BASIS_ASSUMED,minor,Source does not say whether the load is per bonded face,Per-face assumed,La fuente no aclara si la carga es por cara adherida,1154
+LOAD_BASIS_INFERRED,minor,Meaning of the printed load inferred by equilibrium,See load_basis_grade,Significado de la carga deducido por equilibrio,374
+UNITS_INFERRED,minor,The source file does not state units,Units assigned from magnitudes,El fichero original no indica unidades,299
+PARAM_INFERRED,minor,"A parameter was inferred, not stated",See notes,"Un parámetro se ha deducido, no figura en la fuente",30
+STEEL_PROPERTY_ASSUMED_IN_SOURCE,minor,The source marks a steel property as assumed,Low influence,La propia fuente supone una propiedad del acero,18

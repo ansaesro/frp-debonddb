@@ -1,0 +1,326 @@
+{
+ "fields": [
+  {
+   "name": "record_id",
+   "type": "string",
+   "description": "Persistent identifier: level (J joint, B beam), source code, row in the source table",
+   "constraints": {
+    "required": true,
+    "unique": true
+   }
+  },
+  {
+   "name": "source_id",
+   "type": "string",
+   "description": "Extraction source, key to sources.csv"
+  },
+  {
+   "name": "source_table",
+   "type": "string",
+   "description": "Table of the source from which the row was transcribed"
+  },
+  {
+   "name": "source_row",
+   "type": "integer",
+   "description": "Row number inside that table (header rows excluded)"
+  },
+  {
+   "name": "specimen",
+   "type": "string",
+   "description": "Specimen name as printed in the source"
+  },
+  {
+   "name": "study_id",
+   "type": "string",
+   "description": "Primary study in which the test was performed, key to studies.csv"
+  },
+  {
+   "name": "technique",
+   "type": "string",
+   "description": "EBR, NSM, EBR + NSM, mechanically fastened, none (control)"
+  },
+  {
+   "name": "fibre",
+   "type": "string",
+   "description": "carbon, glass, basalt, aramid; 'not stated' when the source does not say it"
+  },
+  {
+   "name": "frp_form",
+   "type": "string",
+   "description": "sheet, plate, strip or bar, as described by the source"
+  },
+  {
+   "name": "anchorage",
+   "type": "string",
+   "description": "none, or type of anchorage as described by the source"
+  },
+  {
+   "name": "is_control",
+   "type": "boolean",
+   "description": "Unstrengthened reference beam",
+   "trueValues": [
+    "True"
+   ],
+   "falseValues": [
+    "False"
+   ]
+  },
+  {
+   "name": "failure_class",
+   "type": "string",
+   "description": "Harmonised failure mode (see README)"
+  },
+  {
+   "name": "failure_reported",
+   "type": "string",
+   "description": "Failure mode as printed"
+  },
+  {
+   "name": "loading",
+   "type": "string",
+   "description": "3-point or 4-point bending"
+  },
+  {
+   "name": "b_mm",
+   "type": "number",
+   "description": "Beam width",
+   "unit": "mm"
+  },
+  {
+   "name": "h_mm",
+   "type": "number",
+   "description": "Beam depth",
+   "unit": "mm"
+  },
+  {
+   "name": "d_mm",
+   "type": "number",
+   "description": "Effective depth of the tension steel",
+   "unit": "mm"
+  },
+  {
+   "name": "L_mm",
+   "type": "number",
+   "description": "Span printed by the source",
+   "unit": "mm"
+  },
+  {
+   "name": "shear_span_mm",
+   "type": "number",
+   "description": "Distance from support to nearest load",
+   "unit": "mm"
+  },
+  {
+   "name": "shear_span_basis",
+   "type": "string",
+   "description": "reported, recovered from same study, derived from text, not usable"
+  },
+  {
+   "name": "cutoff_mm",
+   "type": "number",
+   "description": "Distance from FRP end to support",
+   "unit": "mm"
+  },
+  {
+   "name": "As_mm2",
+   "type": "number",
+   "description": "Tension steel area",
+   "unit": "mm2"
+  },
+  {
+   "name": "Asc_mm2",
+   "type": "number",
+   "description": "Compression steel area",
+   "unit": "mm2"
+  },
+  {
+   "name": "fy_MPa",
+   "type": "number",
+   "description": "Yield strength of the tension steel",
+   "unit": "MPa"
+  },
+  {
+   "name": "fyc_MPa",
+   "type": "number",
+   "description": "Yield strength of the compression steel",
+   "unit": "MPa"
+  },
+  {
+   "name": "Es_GPa",
+   "type": "number",
+   "description": "Elastic modulus of the tension steel",
+   "unit": "GPa"
+  },
+  {
+   "name": "Esc_GPa",
+   "type": "number",
+   "description": "Elastic modulus of the compression steel",
+   "unit": "GPa"
+  },
+  {
+   "name": "fc_reported_MPa",
+   "type": "number",
+   "description": "Concrete compressive strength as printed",
+   "unit": "MPa"
+  },
+  {
+   "name": "fc_type",
+   "type": "string",
+   "description": "cylinder, cube150, cube100 or 'not stated'"
+  },
+  {
+   "name": "fc_cyl_MPa",
+   "type": "number",
+   "description": "Harmonised cylinder strength: 0.80 x cube150, 0.76 x cube100; equal to the reported value when the specimen type is not stated (flag FC_TYPE_NOT_STATED)",
+   "unit": "MPa"
+  },
+  {
+   "name": "ft_MPa",
+   "type": "number",
+   "description": "Concrete tensile strength reported",
+   "unit": "MPa"
+  },
+  {
+   "name": "tf_mm",
+   "type": "number",
+   "description": "FRP thickness (total)",
+   "unit": "mm"
+  },
+  {
+   "name": "bf_mm",
+   "type": "number",
+   "description": "FRP width; for NSM strips, summed strip depth",
+   "unit": "mm"
+  },
+  {
+   "name": "Af_mm2",
+   "type": "number",
+   "description": "FRP area as printed",
+   "unit": "mm2"
+  },
+  {
+   "name": "Ef_GPa",
+   "type": "number",
+   "description": "Elastic modulus of the FRP",
+   "unit": "GPa"
+  },
+  {
+   "name": "ffu_MPa",
+   "type": "number",
+   "description": "FRP tensile strength",
+   "unit": "MPa"
+  },
+  {
+   "name": "test_temperature_C",
+   "type": "number",
+   "description": "Temperature during the test when it was a test variable",
+   "unit": "degC"
+  },
+  {
+   "name": "condition",
+   "type": "string",
+   "description": "Test variable other than strengthening (temperature, preload, pre-damage)"
+  },
+  {
+   "name": "load_reported_kN",
+   "type": "number",
+   "description": "Load exactly as printed",
+   "unit": "kN"
+  },
+  {
+   "name": "load_basis",
+   "type": "string",
+   "description": "Meaning of the printed load: total, half (shear force), quarter, unresolved"
+  },
+  {
+   "name": "load_basis_grade",
+   "type": "string",
+   "description": "A stated or matched one by one with an independent source; B study matched with an independent source or control-beam equilibrium; C strengthened-beam equilibrium only"
+  },
+  {
+   "name": "load_basis_evidence",
+   "type": "string",
+   "description": "Evidence used to assign load_basis"
+  },
+  {
+   "name": "P_total_kN",
+   "type": "number",
+   "description": "Harmonised total applied load at failure",
+   "unit": "kN"
+  },
+  {
+   "name": "M_reported_kNm",
+   "type": "number",
+   "description": "Moment exactly as printed",
+   "unit": "kN m"
+  },
+  {
+   "name": "M_u_kNm",
+   "type": "number",
+   "description": "Bending moment at failure, reported or derived",
+   "unit": "kN m"
+  },
+  {
+   "name": "M_basis",
+   "type": "string",
+   "description": "reported, or derived from load and shear span"
+  },
+  {
+   "name": "gain_percent",
+   "type": "number",
+   "description": "Strength gain over the control beam, as printed or derived",
+   "unit": "%"
+  },
+  {
+   "name": "flags",
+   "type": "string",
+   "description": "Quality flags separated by ';' (see flags.csv)"
+  },
+  {
+   "name": "duplicate_group",
+   "type": "string",
+   "description": "Same value = same physical test present in more than one row or source"
+  },
+  {
+   "name": "is_canonical",
+   "type": "boolean",
+   "description": "True for the one record kept per duplicate group and for all non-duplicated records; filter on True to count each test once",
+   "trueValues": [
+    "True"
+   ],
+   "falseValues": [
+    "False"
+   ]
+  },
+  {
+   "name": "licence",
+   "type": "string",
+   "description": "Licence of the source from which this record was taken"
+  },
+  {
+   "name": "notes",
+   "type": "string",
+   "description": "Free text: assumptions, conflicts, study label printed in the source"
+  }
+ ],
+ "missingValues": [
+  ""
+ ],
+ "primaryKey": "record_id",
+ "foreignKeys": [
+  {
+   "fields": "source_id",
+   "reference": {
+    "resource": "sources",
+    "fields": "source_id"
+   }
+  },
+  {
+   "fields": "study_id",
+   "reference": {
+    "resource": "studies",
+    "fields": "study_id"
+   }
+  }
+ ]
+}

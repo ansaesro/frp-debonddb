@@ -1,0 +1,17 @@
+scenario,model,n,R2,R2_sd,RMSE_kN,MAPE,CoV
+"As published, random split",Random forest,855,0.94,0.002,2.555,10.371,0.144
+"As published, random split",Gradient boosting,855,0.943,0.002,2.489,9.912,0.147
+"As published, random split",Power law,855,0.785,0.001,4.82,20.201,0.266
+"As published, random split",Chen & Teng 2001 (rescaled),855,0.764,0.001,5.052,21.217,0.288
+"Duplicates removed, random split",Random forest,829,0.938,0.003,2.612,10.609,0.146
+"Duplicates removed, random split",Gradient boosting,829,0.942,0.003,2.53,10.165,0.149
+"Duplicates removed, random split",Power law,829,0.794,0.001,4.759,19.936,0.263
+"Duplicates removed, random split",Chen & Teng 2001 (rescaled),829,0.763,0.0,5.102,21.504,0.289
+Replicates kept together,Random forest,829,0.891,0.004,3.457,13.596,0.171
+Replicates kept together,Gradient boosting,829,0.903,0.005,3.266,12.624,0.169
+Replicates kept together,Power law,829,0.79,0.001,4.798,20.091,0.265
+Replicates kept together,Chen & Teng 2001 (rescaled),829,0.762,0.001,5.109,21.523,0.289
+Whole studies held out,Random forest,829,0.651,0.006,6.19,26.984,0.339
+Whole studies held out,Gradient boosting,829,0.671,0.008,6.013,27.017,0.328
+Whole studies held out,Power law,829,0.745,0.007,5.288,22.86,0.297
+Whole studies held out,Chen & Teng 2001 (rescaled),829,0.75,0.0,5.242,22.398,0.301

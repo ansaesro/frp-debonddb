@@ -1,0 +1,296 @@
+{
+ "fields": [
+  {
+   "name": "record_id",
+   "type": "string",
+   "description": "Persistent identifier: level (J joint, B beam), source code, row in the source table",
+   "constraints": {
+    "required": true,
+    "unique": true
+   }
+  },
+  {
+   "name": "source_id",
+   "type": "string",
+   "description": "Extraction source, key to sources.csv"
+  },
+  {
+   "name": "source_table",
+   "type": "string",
+   "description": "Table of the source from which the row was transcribed"
+  },
+  {
+   "name": "source_row",
+   "type": "integer",
+   "description": "Row number inside that table (header rows excluded)"
+  },
+  {
+   "name": "specimen",
+   "type": "string",
+   "description": "Specimen name as printed in the source"
+  },
+  {
+   "name": "study_id",
+   "type": "string",
+   "description": "Primary study in which the test was performed, key to studies.csv"
+  },
+  {
+   "name": "test_setup",
+   "type": "string",
+   "description": "single-lap shear, double-lap shear, beam-type bond test, not stated"
+  },
+  {
+   "name": "fibre",
+   "type": "string",
+   "description": "carbon, glass, basalt, aramid; 'not stated' when the source does not say it"
+  },
+  {
+   "name": "frp_form",
+   "type": "string",
+   "description": "sheet, plate, strip or bar, as described by the source"
+  },
+  {
+   "name": "n_layers",
+   "type": "integer",
+   "description": "Number of FRP layers"
+  },
+  {
+   "name": "anchorage",
+   "type": "string",
+   "description": "none, or type of anchorage as described by the source"
+  },
+  {
+   "name": "surface_prep",
+   "type": "string",
+   "description": "Concrete surface preparation when it was a test variable"
+  },
+  {
+   "name": "bc_mm",
+   "type": "number",
+   "description": "Concrete block width",
+   "unit": "mm"
+  },
+  {
+   "name": "fc_reported_MPa",
+   "type": "number",
+   "description": "Concrete compressive strength as printed",
+   "unit": "MPa"
+  },
+  {
+   "name": "fc_type",
+   "type": "string",
+   "description": "cylinder, cube150, cube100 or 'not stated'"
+  },
+  {
+   "name": "fc_cyl_MPa",
+   "type": "number",
+   "description": "Harmonised cylinder strength: 0.80 x cube150, 0.76 x cube100; equal to the reported value when the specimen type is not stated (flag FC_TYPE_NOT_STATED)",
+   "unit": "MPa"
+  },
+  {
+   "name": "Ef_GPa",
+   "type": "number",
+   "description": "Elastic modulus of the FRP",
+   "unit": "GPa"
+  },
+  {
+   "name": "tf_mm",
+   "type": "number",
+   "description": "FRP thickness (total)",
+   "unit": "mm"
+  },
+  {
+   "name": "ffu_MPa",
+   "type": "number",
+   "description": "FRP tensile strength",
+   "unit": "MPa"
+  },
+  {
+   "name": "bf_mm",
+   "type": "number",
+   "description": "FRP width; for NSM strips, summed strip depth",
+   "unit": "mm"
+  },
+  {
+   "name": "Lb_mm",
+   "type": "number",
+   "description": "Bond length",
+   "unit": "mm"
+  },
+  {
+   "name": "Ea_GPa",
+   "type": "number",
+   "description": "Elastic modulus of the adhesive",
+   "unit": "GPa"
+  },
+  {
+   "name": "fa_MPa",
+   "type": "number",
+   "description": "Tensile strength of the adhesive",
+   "unit": "MPa"
+  },
+  {
+   "name": "exposure",
+   "type": "string",
+   "description": "Conditioning before or during the test; 'none' for reference specimens"
+  },
+  {
+   "name": "exposure_level",
+   "type": "number",
+   "description": "Intensity of the exposure",
+   "unit": "see exposure_unit"
+  },
+  {
+   "name": "exposure_unit",
+   "type": "string",
+   "description": "Unit of exposure_level"
+  },
+  {
+   "name": "test_temperature_C",
+   "type": "number",
+   "description": "Temperature during the test when it was a test variable",
+   "unit": "degC"
+  },
+  {
+   "name": "P_reported_kN",
+   "type": "number",
+   "description": "Ultimate load exactly as printed",
+   "unit": "kN"
+  },
+  {
+   "name": "P_basis",
+   "type": "string",
+   "description": "Meaning of the printed load"
+  },
+  {
+   "name": "P_u_kN",
+   "type": "number",
+   "description": "Harmonised ultimate load per bonded FRP face; empty when the basis cannot be established",
+   "unit": "kN"
+  },
+  {
+   "name": "value_type",
+   "type": "string",
+   "description": "single, mean (of n_replicates) or not stated"
+  },
+  {
+   "name": "n_replicates",
+   "type": "integer",
+   "description": "Number of tests averaged"
+  },
+  {
+   "name": "cov_percent",
+   "type": "number",
+   "description": "Coefficient of variation of the load when reported",
+   "unit": "%"
+  },
+  {
+   "name": "tau_max_MPa",
+   "type": "number",
+   "description": "Peak bond stress reported",
+   "unit": "MPa"
+  },
+  {
+   "name": "s_peak_mm",
+   "type": "number",
+   "description": "Slip at peak bond stress reported",
+   "unit": "mm"
+  },
+  {
+   "name": "s_ult_mm",
+   "type": "number",
+   "description": "Slip at zero bond stress reported",
+   "unit": "mm"
+  },
+  {
+   "name": "Gf_N_mm",
+   "type": "number",
+   "description": "Interfacial fracture energy reported",
+   "unit": "N/mm"
+  },
+  {
+   "name": "eps_f_max_microstrain",
+   "type": "number",
+   "description": "Maximum FRP strain reported",
+   "unit": "1e-6"
+  },
+  {
+   "name": "fatigue_Pmin_kN",
+   "type": "number",
+   "description": "Minimum load of the cycle",
+   "unit": "kN"
+  },
+  {
+   "name": "fatigue_Pmax_kN",
+   "type": "number",
+   "description": "Maximum load of the cycle",
+   "unit": "kN"
+  },
+  {
+   "name": "fatigue_cycles",
+   "type": "number",
+   "description": "Cycles to failure"
+  },
+  {
+   "name": "failure_class",
+   "type": "string",
+   "description": "Harmonised failure mode (see README)"
+  },
+  {
+   "name": "failure_reported",
+   "type": "string",
+   "description": "Failure mode as printed"
+  },
+  {
+   "name": "flags",
+   "type": "string",
+   "description": "Quality flags separated by ';' (see flags.csv)"
+  },
+  {
+   "name": "duplicate_group",
+   "type": "string",
+   "description": "Same value = same physical test present in more than one row or source"
+  },
+  {
+   "name": "is_canonical",
+   "type": "boolean",
+   "description": "True for the one record kept per duplicate group and for all non-duplicated records; filter on True to count each test once",
+   "trueValues": [
+    "True"
+   ],
+   "falseValues": [
+    "False"
+   ]
+  },
+  {
+   "name": "licence",
+   "type": "string",
+   "description": "Licence of the source from which this record was taken"
+  },
+  {
+   "name": "notes",
+   "type": "string",
+   "description": "Free text: assumptions, conflicts, study label printed in the source"
+  }
+ ],
+ "missingValues": [
+  ""
+ ],
+ "primaryKey": "record_id",
+ "foreignKeys": [
+  {
+   "fields": "source_id",
+   "reference": {
+    "resource": "sources",
+    "fields": "source_id"
+   }
+  },
+  {
+   "fields": "study_id",
+   "reference": {
+    "resource": "studies",
+    "fields": "study_id"
+   }
+  }
+ ]
+}

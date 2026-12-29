@@ -1,0 +1,18 @@
+{
+  "title": "FRP-DebondDB: a provenance-tracked database of FRP-to-concrete debonding tests",
+  "upload_type": "dataset",
+  "version": "0.1.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-nc-4.0",
+  "description": "<p>Joint-level bond tests and flexurally strengthened reinforced concrete beams compiled from three open datasets and 24 open-access articles. Every record keeps its source, table and row, the original study, the licence and quality flags. Includes the verbatim transcriptions with SHA-256 hashes, the scripts that build, validate and analyse the database, and an interactive explorer.</p><p>Two sources are CC BY-NC 3.0, so the compilation is offered for non-commercial use; the CC BY 4.0 records are also given apart in data/processed/open.</p><p>Use of AI: The literature search, transcription scripts, database code, analysis, web page and first drafts were prepared with Claude, an AI model by Anthropic, under the direction of the author, who is responsible for the content.</p>",
+  "creators": [{"name": "TO COMPLETE, TO COMPLETE", "affiliation": "Universitat de Girona"}],
+  "notes": "Use of AI: The literature search, transcription scripts, database code, analysis, web page and first drafts were prepared with Claude, an AI model by Anthropic, under the direction of the author, who is responsible for the content.",
+  "keywords": ["fibre-reinforced polymer", "FRP", "CFRP", "concrete", "debonding", "bond strength", "strengthening", "FAIR data", "machine learning"],
+  "related_identifiers": [
+    {"identifier": "10.17632/hfk9syw9v5.1", "relation": "isDerivedFrom", "resource_type": "dataset"},
+    {"identifier": "10.17632/3cfx4vnbym.1", "relation": "isDerivedFrom", "resource_type": "dataset"},
+    {"identifier": "10.5281/zenodo.17524080", "relation": "isDerivedFrom", "resource_type": "dataset"},
+    {"identifier": "10.3390/polym15030769", "relation": "isDerivedFrom", "resource_type": "publication-article"}
+  ]
+}

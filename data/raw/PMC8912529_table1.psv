@@ -1,0 +1,15 @@
+Reference|Specimen|Geometries|Geometries|Geometries|Geometries|Geometries|Geometries|Mechanical Properties of Concrete|Mechanical Properties of Concrete|Mechanical Properties of Concrete
+Reference|Specimen|l0 (mm)|l (mm)|h (mm)|bw (mm)|cb (mm)|a’s (mm)|f’c (MPa)|fct (MPa)|Ec (GPa)
+Smith et al. [9]|1B|25|500|250|205|45|45|31.5|2.4|23.3
+Smith et al. [9]|2B|125|500|250|205|45|45|48.6|3.6|28.8
+Smith et al. [9]|3B|50|500|250|205|45|45|45.3|3.2|29.0
+Smith et al. [9]|6B|75|500|250|205|45|45|41.0|2.9|29.4
+Esfahani et al. [14]|B3|100|600|200|166|34|25|25.2|2.6|23.7
+Yao et al. [16]|CS-L3-B|50|500|253|217|36|35|26.3|3.5|27.2
+Yao et al. [16]|CS-W100-B|50|500|254|214|41|35|30.2|3.3|24.3
+Yao et al. [16]|CP-B|50|500|253|218|35|35|26.2|3.8|27.4
+Sabzi et al. [22]|5D18-F25-G|150|800|300|251|49|41|25.0|2.6|23.7
+Sabzi et al. [22]|5D10-F25-G|150|800|300|267|33|39|25.0|2.6|23.7
+Sabzi et al. [23]|2D22-NSG-G|150|800|300|251|49|44|25.0|2.6|23.7
+Sabzi et al. [23]|5D14-NSC-G|150|800|300|255|45|44|25.0|2.6|23.7
+Pham et al. [27]|E1a|150|700|260|220|40|52|53.7|4.3|34.7

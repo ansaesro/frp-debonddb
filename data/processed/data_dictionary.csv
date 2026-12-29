@@ -1,0 +1,77 @@
+table,column,type,unit,description
+both,record_id,string,,"Persistent identifier: level (J joint, B beam), source code, row in the source table"
+both,source_id,string,,"Extraction source, key to sources.csv"
+both,source_table,string,,Table of the source from which the row was transcribed
+both,source_row,integer,,Row number inside that table (header rows excluded)
+both,specimen,string,,Specimen name as printed in the source
+both,study_id,string,,"Primary study in which the test was performed, key to studies.csv"
+both,fibre,category,,"carbon, glass, basalt, aramid; 'not stated' when the source does not say it"
+both,frp_form,category,,"sheet, plate, strip or bar, as described by the source"
+both,anchorage,category,,"none, or type of anchorage as described by the source"
+both,fc_reported_MPa,number,MPa,Concrete compressive strength as printed
+both,fc_type,category,,"cylinder, cube150, cube100 or 'not stated'"
+both,fc_cyl_MPa,number,MPa,"Harmonised cylinder strength: 0.80 x cube150, 0.76 x cube100; equal to the reported value when the specimen type is not stated (flag FC_TYPE_NOT_STATED)"
+both,Ef_GPa,number,GPa,Elastic modulus of the FRP
+both,tf_mm,number,mm,FRP thickness (total)
+both,ffu_MPa,number,MPa,FRP tensile strength
+both,bf_mm,number,mm,"FRP width; for NSM strips, summed strip depth"
+both,test_temperature_C,number,degC,Temperature during the test when it was a test variable
+both,failure_class,category,,Harmonised failure mode (see README)
+both,failure_reported,string,,Failure mode as printed
+both,flags,string,,Quality flags separated by ';' (see flags.csv)
+both,duplicate_group,string,,Same value = same physical test present in more than one row or source
+both,is_canonical,boolean,,True for the one record kept per duplicate group and for all non-duplicated records; filter on True to count each test once
+both,licence,string,,Licence of the source from which this record was taken
+both,notes,string,,"Free text: assumptions, conflicts, study label printed in the source"
+joints,test_setup,category,,"single-lap shear, double-lap shear, beam-type bond test, not stated"
+joints,n_layers,integer,,Number of FRP layers
+joints,surface_prep,string,,Concrete surface preparation when it was a test variable
+joints,bc_mm,number,mm,Concrete block width
+joints,Lb_mm,number,mm,Bond length
+joints,Ea_GPa,number,GPa,Elastic modulus of the adhesive
+joints,fa_MPa,number,MPa,Tensile strength of the adhesive
+joints,exposure,category,,Conditioning before or during the test; 'none' for reference specimens
+joints,exposure_level,number,see exposure_unit,Intensity of the exposure
+joints,exposure_unit,string,,Unit of exposure_level
+joints,P_reported_kN,number,kN,Ultimate load exactly as printed
+joints,P_basis,category,,Meaning of the printed load
+joints,P_u_kN,number,kN,Harmonised ultimate load per bonded FRP face; empty when the basis cannot be established
+joints,value_type,category,,"single, mean (of n_replicates) or not stated"
+joints,n_replicates,integer,,Number of tests averaged
+joints,cov_percent,number,%,Coefficient of variation of the load when reported
+joints,tau_max_MPa,number,MPa,Peak bond stress reported
+joints,s_peak_mm,number,mm,Slip at peak bond stress reported
+joints,s_ult_mm,number,mm,Slip at zero bond stress reported
+joints,Gf_N_mm,number,N/mm,Interfacial fracture energy reported
+joints,eps_f_max_microstrain,number,1e-6,Maximum FRP strain reported
+joints,fatigue_Pmin_kN,number,kN,Minimum load of the cycle
+joints,fatigue_Pmax_kN,number,kN,Maximum load of the cycle
+joints,fatigue_cycles,number,,Cycles to failure
+beams,technique,category,,"EBR, NSM, EBR + NSM, mechanically fastened, none (control)"
+beams,is_control,boolean,,Unstrengthened reference beam
+beams,loading,category,,3-point or 4-point bending
+beams,b_mm,number,mm,Beam width
+beams,h_mm,number,mm,Beam depth
+beams,d_mm,number,mm,Effective depth of the tension steel
+beams,L_mm,number,mm,Span printed by the source
+beams,shear_span_mm,number,mm,Distance from support to nearest load
+beams,shear_span_basis,category,,"reported, recovered from same study, derived from text, not usable"
+beams,cutoff_mm,number,mm,Distance from FRP end to support
+beams,As_mm2,number,mm2,Tension steel area
+beams,Asc_mm2,number,mm2,Compression steel area
+beams,fy_MPa,number,MPa,Yield strength of the tension steel
+beams,fyc_MPa,number,MPa,Yield strength of the compression steel
+beams,Es_GPa,number,GPa,Elastic modulus of the tension steel
+beams,Esc_GPa,number,GPa,Elastic modulus of the compression steel
+beams,ft_MPa,number,MPa,Concrete tensile strength reported
+beams,Af_mm2,number,mm2,FRP area as printed
+beams,condition,string,,"Test variable other than strengthening (temperature, preload, pre-damage)"
+beams,load_reported_kN,number,kN,Load exactly as printed
+beams,load_basis,category,,"Meaning of the printed load: total, half (shear force), quarter, unresolved"
+beams,load_basis_grade,category,,A stated or matched one by one with an independent source; B study matched with an independent source or control-beam equilibrium; C strengthened-beam equilibrium only
+beams,load_basis_evidence,string,,Evidence used to assign load_basis
+beams,P_total_kN,number,kN,Harmonised total applied load at failure
+beams,M_reported_kNm,number,kN m,Moment exactly as printed
+beams,M_u_kNm,number,kN m,"Bending moment at failure, reported or derived"
+beams,M_basis,category,,"reported, or derived from load and shear span"
+beams,gain_percent,number,%,"Strength gain over the control beam, as printed or derived"

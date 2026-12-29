@@ -1,0 +1,9 @@
+Specimen Designation|Rebar Yielding|Ultimate State|Ultimate State|Failure|Failure Mode a
+Specimen Designation|Load (kN)|Load (kN)|Mid-Span Deflection (mm)|Load (kN)|Failure Mode a
+CB|53.2|63.4|31.9|58.5|SY, CC
+S|59.6|65.0|4.7|52.0|PD + C, CC
+F|118.3|125.9|8.7|100.7|PD
+S-U|81.2|87.7|6.9|70.1|LPD, RU
+S-2A|72.2|78.3|4.7|62.6|PD + C, AP
+S-4A(d)|78.9|84.2|7.5|67.3|PD + C, AP, CC
+S-4A(s)|61.3|75.2|13.3|60.1|PD + C, AP

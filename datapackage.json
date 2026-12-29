@@ -1,0 +1,1964 @@
+{
+ "profile": "tabular-data-package",
+ "name": "frp-debonddb",
+ "version": "0.1.0",
+ "title": "FRP-DebondDB: a provenance-tracked database of FRP-to-concrete debonding tests",
+ "description": "Joint-level bond tests and flexurally strengthened beams compiled from open datasets and open-access articles. Every record keeps its source, table, row, original study, licence and quality flags.",
+ "keywords": [
+  "fibre-reinforced polymer",
+  "FRP",
+  "CFRP",
+  "concrete",
+  "debonding",
+  "bond strength",
+  "externally bonded reinforcement",
+  "near-surface mounted",
+  "strengthening",
+  "experimental database",
+  "FAIR data",
+  "machine learning"
+ ],
+ "created": "2026-12-29",
+ "licenses": [
+  {
+   "name": "CC-BY-NC-4.0",
+   "path": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "title": "Compilation as a whole; the licence column gives the licence of each record"
+  }
+ ],
+ "notes": "The literature search, transcription scripts, database code, analysis, web page and first drafts were prepared with Claude, an AI model by Anthropic, under the direction of the author, who is responsible for the content.",
+ "sources": [
+  {
+   "title": "Huang, Zhenyu; Cheng, Yong; Zheng, Songbin; Sui, Lili; Zhou, Yingwu (2020) Data for: Explicit neural network model for FRP-to-concrete interfacial bond strength based on a large database",
+   "path": "https://doi.org/10.17632/hfk9syw9v5.1"
+  },
+  {
+   "title": "Liu, Shiying; Liang, Wei (2025) FRP-Concrete Interface Bond Performance Dataset",
+   "path": "https://doi.org/10.5281/zenodo.17524080"
+  },
+  {
+   "title": "Zhou, Yingwu; Wu, Yufei; Huang, Xiaoxu; Sui, Lili; Xing, Feng (2018) Data for: Reliability Assessment for Flexural FRP-Strengthened Reinforced Concrete Beams Based on Importance Sampling",
+   "path": "https://doi.org/10.17632/3cfx4vnbym.1"
+  },
+  {
+   "title": "Codina A, Barris C, Jahani Y, Baena M, Torres L (2023) Assessment of fib Bulletin 90 Design Provisions for Intermediate Crack Debonding in Flexural Concrete Elements Strengthened with Externally Bonded FRP",
+   "path": "https://doi.org/10.3390/polym15030769"
+  },
+  {
+   "title": "Thamrin R, Zaidir Z, Desharma S (2021) Debonding Failure Analysis of Reinforced Concrete Beams Strengthened with CFRP Plates",
+   "path": "https://doi.org/10.3390/polym13162738"
+  },
+  {
+   "title": "Tworzewski P, Alexy JK, Barnes RW (2022) Intermediate Crack Debonding of Externally Bonded FRP Reinforcement-Comparison of Methods",
+   "path": "https://doi.org/10.3390/ma15207390"
+  },
+  {
+   "title": "Zhou B, Wu RY, Yin S (2022) Stress Field Approach for Prediction of End Concrete Cover Separation in RC Beams Strengthened with FRP Reinforcement",
+   "path": "https://doi.org/10.3390/polym14050988"
+  },
+  {
+   "title": "Al-Negheimish AI, El-Sayed AK, Al-Saawani MA, Alhozaimy AM (2021) Effect of Stirrups on Plate End Debonding in Reinforced Concrete Beams Strengthened with Fiber Reinforced Polymers",
+   "path": "https://doi.org/10.3390/polym13193322"
+  },
+  {
+   "title": "Baena M, Jahani Y, Torres L, Barris C, Perera R (2023) Flexural Performance and End Debonding Prediction of NSM Carbon FRP-Strengthened Reinforced Concrete Beams under Different Service Temperatures",
+   "path": "https://doi.org/10.3390/polym15040851"
+  },
+  {
+   "title": "Abdalla JA, Mhanna HH, Ali AB, Hawileh RA (2023) CFRP U-Wraps and Spike Anchors for Enhancing the Flexural Performance of CFRP-Plated RC Beams",
+   "path": "https://doi.org/10.3390/polym15071621"
+  },
+  {
+   "title": "Samarakoon SMSMK, Piatek B, De Silva GHMJS (2022) Investigation of the Flexural Behavior of Preloaded and Pre-Cracked Reinforced Concrete Beams Strengthened with CFRP Plates",
+   "path": "https://doi.org/10.3390/ma16010022"
+  },
+  {
+   "title": "Shi C, Jin S, Wang C, Yang Y (2024) Enhancing Flexural Behavior of Reinforced Concrete Beams Strengthened with Basalt Fiber-Reinforced Polymer Sheets Using Carbon Nanotube-Modified Epoxy",
+   "path": "https://doi.org/10.3390/ma17133250"
+  },
+  {
+   "title": "Hamah-Ali BHS, Qadir MRA (2021) The effect of different levels of pre-damage loading on the strength and structural behavior of CFRP strengthened R.C. beams: Experimental and analytical investigation",
+   "path": "https://doi.org/10.1371/journal.pone.0261290"
+  },
+  {
+   "title": "Aziz J, Ragab M, Elgabbas F, Abdel-Latif I (2026) Efficiency of anchorage systems for RC beams strengthened in flexure using basalt fiber reinforced polymers",
+   "path": "https://doi.org/10.1038/s41598-026-52540-5"
+  },
+  {
+   "title": "Darain KMU, Jumaat MZ, Shukri AA, Obaydullah M, Huda MN, Hosen MA, Hoque N (2016) Strengthening of RC Beams Using Externally Bonded Reinforcement Combined with Near-Surface Mounted Technique",
+   "path": "https://doi.org/10.3390/polym8070261"
+  },
+  {
+   "title": "Wang B, Al-Barawi A, Dai Z, Liu K, Mostafa MMA, Ma M (2026) Effect of Cooling Methods on CFRP-Concrete Bond Behavior After High-Temperature Exposure: An Experimental Study",
+   "path": "https://doi.org/10.3390/polym18080939"
+  },
+  {
+   "title": "Guo X, Shu S, Wang Y, Huang P, Lin J, Guo Y (2020) Effect of Subtropical Natural Exposure on the Bond Behavior of FRP-Concrete Interface",
+   "path": "https://doi.org/10.3390/polym12040967"
+  },
+  {
+   "title": "Mensah C, Wang Z, Bonsu AO, Liang W (2020) Effect of Different Bond Parameters on the Mechanical Properties of FRP and Concrete Interface",
+   "path": "https://doi.org/10.3390/polym12112466"
+  },
+  {
+   "title": "Liu S, Li Q, Zhang J, Bai C, Zhao K, Jin G (2022) Investigation of the effect of fly ash content on the bonding performance of CFRP-concrete interface in sulfate environment",
+   "path": "https://doi.org/10.1038/s41598-022-22537-x"
+  },
+  {
+   "title": "Gong Y, Shan Y, Wu Y, Wang L, Liu X, Ding F (2021) Bond Properties of Carbon Fiber Reinforced Polymer and Corrosion-Cracked Reinforced Concrete Interface: Experimental Test and Nonlinear Degenerate Interface Law",
+   "path": "https://doi.org/10.3390/ma14185333"
+  },
+  {
+   "title": "Soares S, Sena-Cruz J, Cruz JR, Fernandes P (2019) Influence of Surface Preparation Method on the Bond Behavior of Externally Bonded CFRP Reinforcements in Concrete",
+   "path": "https://doi.org/10.3390/ma12030414"
+  },
+  {
+   "title": "Liu S, Pan Y, Li H, Xian G (2019) Durability of the Bond between CFRP and Concrete Exposed to Thermal Cycles",
+   "path": "https://doi.org/10.3390/ma12030515"
+  },
+  {
+   "title": "Yin Y, Fan Y (2018) Influence of Roughness on Shear Bonding Performance of CFRP-Concrete Interface",
+   "path": "https://doi.org/10.3390/ma11101875"
+  },
+  {
+   "title": "He J, Lu Z, Tan S, Ueda T, Pan Y, Xie J, Xian G (2020) Effect of Temperature Variation and Pre-Sustained Loading on the Bond between Basalt FRP Sheets and Concrete",
+   "path": "https://doi.org/10.3390/ma13071530"
+  },
+  {
+   "title": "Min X, Zhang J, Wang C, Song S, Yang D (2020) Experimental Investigation of Fatigue Debonding Growth in FRP-Concrete Interface",
+   "path": "https://doi.org/10.3390/ma13061459"
+  },
+  {
+   "title": "Dong K, Zhong C, Li P, Du D (2021) Analytical Model for Bond Behavior Prediction of CFRP-Concrete Joints with End Anchorage",
+   "path": "https://doi.org/10.3390/polym13213684"
+  },
+  {
+   "title": "Li K, Cao S, Yang Y, Zhu J (2018) Bond-Slip Relationship for CFRP Sheets Externally Bonded to Concrete under Cyclic Loading",
+   "path": "https://doi.org/10.3390/ma11030336"
+  }
+ ],
+ "resources": [
+  {
+   "name": "joints",
+   "path": "data/processed/joints.csv",
+   "profile": "tabular-data-resource",
+   "title": "Joint-level bond tests, one row per record",
+   "licenses": [
+    {
+     "name": "CC-BY-NC-4.0"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 432626,
+   "hash": "sha256:41e935c77bf457f3a5d7bf286d14cafd4af0a79b3ba1b3ea00347aca4e72ca20",
+   "rows": 1328,
+   "schema": {
+    "fields": [
+     {
+      "name": "record_id",
+      "type": "string",
+      "description": "Persistent identifier: level (J joint, B beam), source code, row in the source table",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Extraction source, key to sources.csv"
+     },
+     {
+      "name": "source_table",
+      "type": "string",
+      "description": "Table of the source from which the row was transcribed"
+     },
+     {
+      "name": "source_row",
+      "type": "integer",
+      "description": "Row number inside that table (header rows excluded)"
+     },
+     {
+      "name": "specimen",
+      "type": "string",
+      "description": "Specimen name as printed in the source"
+     },
+     {
+      "name": "study_id",
+      "type": "string",
+      "description": "Primary study in which the test was performed, key to studies.csv"
+     },
+     {
+      "name": "test_setup",
+      "type": "string",
+      "description": "single-lap shear, double-lap shear, beam-type bond test, not stated"
+     },
+     {
+      "name": "fibre",
+      "type": "string",
+      "description": "carbon, glass, basalt, aramid; 'not stated' when the source does not say it"
+     },
+     {
+      "name": "frp_form",
+      "type": "string",
+      "description": "sheet, plate, strip or bar, as described by the source"
+     },
+     {
+      "name": "n_layers",
+      "type": "integer",
+      "description": "Number of FRP layers"
+     },
+     {
+      "name": "anchorage",
+      "type": "string",
+      "description": "none, or type of anchorage as described by the source"
+     },
+     {
+      "name": "surface_prep",
+      "type": "string",
+      "description": "Concrete surface preparation when it was a test variable"
+     },
+     {
+      "name": "bc_mm",
+      "type": "number",
+      "description": "Concrete block width",
+      "unit": "mm"
+     },
+     {
+      "name": "fc_reported_MPa",
+      "type": "number",
+      "description": "Concrete compressive strength as printed",
+      "unit": "MPa"
+     },
+     {
+      "name": "fc_type",
+      "type": "string",
+      "description": "cylinder, cube150, cube100 or 'not stated'"
+     },
+     {
+      "name": "fc_cyl_MPa",
+      "type": "number",
+      "description": "Harmonised cylinder strength: 0.80 x cube150, 0.76 x cube100; equal to the reported value when the specimen type is not stated (flag FC_TYPE_NOT_STATED)",
+      "unit": "MPa"
+     },
+     {
+      "name": "Ef_GPa",
+      "type": "number",
+      "description": "Elastic modulus of the FRP",
+      "unit": "GPa"
+     },
+     {
+      "name": "tf_mm",
+      "type": "number",
+      "description": "FRP thickness (total)",
+      "unit": "mm"
+     },
+     {
+      "name": "ffu_MPa",
+      "type": "number",
+      "description": "FRP tensile strength",
+      "unit": "MPa"
+     },
+     {
+      "name": "bf_mm",
+      "type": "number",
+      "description": "FRP width; for NSM strips, summed strip depth",
+      "unit": "mm"
+     },
+     {
+      "name": "Lb_mm",
+      "type": "number",
+      "description": "Bond length",
+      "unit": "mm"
+     },
+     {
+      "name": "Ea_GPa",
+      "type": "number",
+      "description": "Elastic modulus of the adhesive",
+      "unit": "GPa"
+     },
+     {
+      "name": "fa_MPa",
+      "type": "number",
+      "description": "Tensile strength of the adhesive",
+      "unit": "MPa"
+     },
+     {
+      "name": "exposure",
+      "type": "string",
+      "description": "Conditioning before or during the test; 'none' for reference specimens"
+     },
+     {
+      "name": "exposure_level",
+      "type": "number",
+      "description": "Intensity of the exposure",
+      "unit": "see exposure_unit"
+     },
+     {
+      "name": "exposure_unit",
+      "type": "string",
+      "description": "Unit of exposure_level"
+     },
+     {
+      "name": "test_temperature_C",
+      "type": "number",
+      "description": "Temperature during the test when it was a test variable",
+      "unit": "degC"
+     },
+     {
+      "name": "P_reported_kN",
+      "type": "number",
+      "description": "Ultimate load exactly as printed",
+      "unit": "kN"
+     },
+     {
+      "name": "P_basis",
+      "type": "string",
+      "description": "Meaning of the printed load"
+     },
+     {
+      "name": "P_u_kN",
+      "type": "number",
+      "description": "Harmonised ultimate load per bonded FRP face; empty when the basis cannot be established",
+      "unit": "kN"
+     },
+     {
+      "name": "value_type",
+      "type": "string",
+      "description": "single, mean (of n_replicates) or not stated"
+     },
+     {
+      "name": "n_replicates",
+      "type": "integer",
+      "description": "Number of tests averaged"
+     },
+     {
+      "name": "cov_percent",
+      "type": "number",
+      "description": "Coefficient of variation of the load when reported",
+      "unit": "%"
+     },
+     {
+      "name": "tau_max_MPa",
+      "type": "number",
+      "description": "Peak bond stress reported",
+      "unit": "MPa"
+     },
+     {
+      "name": "s_peak_mm",
+      "type": "number",
+      "description": "Slip at peak bond stress reported",
+      "unit": "mm"
+     },
+     {
+      "name": "s_ult_mm",
+      "type": "number",
+      "description": "Slip at zero bond stress reported",
+      "unit": "mm"
+     },
+     {
+      "name": "Gf_N_mm",
+      "type": "number",
+      "description": "Interfacial fracture energy reported",
+      "unit": "N/mm"
+     },
+     {
+      "name": "eps_f_max_microstrain",
+      "type": "number",
+      "description": "Maximum FRP strain reported",
+      "unit": "1e-6"
+     },
+     {
+      "name": "fatigue_Pmin_kN",
+      "type": "number",
+      "description": "Minimum load of the cycle",
+      "unit": "kN"
+     },
+     {
+      "name": "fatigue_Pmax_kN",
+      "type": "number",
+      "description": "Maximum load of the cycle",
+      "unit": "kN"
+     },
+     {
+      "name": "fatigue_cycles",
+      "type": "number",
+      "description": "Cycles to failure"
+     },
+     {
+      "name": "failure_class",
+      "type": "string",
+      "description": "Harmonised failure mode (see README)"
+     },
+     {
+      "name": "failure_reported",
+      "type": "string",
+      "description": "Failure mode as printed"
+     },
+     {
+      "name": "flags",
+      "type": "string",
+      "description": "Quality flags separated by ';' (see flags.csv)"
+     },
+     {
+      "name": "duplicate_group",
+      "type": "string",
+      "description": "Same value = same physical test present in more than one row or source"
+     },
+     {
+      "name": "is_canonical",
+      "type": "boolean",
+      "description": "True for the one record kept per duplicate group and for all non-duplicated records; filter on True to count each test once",
+      "trueValues": [
+       "True"
+      ],
+      "falseValues": [
+       "False"
+      ]
+     },
+     {
+      "name": "licence",
+      "type": "string",
+      "description": "Licence of the source from which this record was taken"
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": "Free text: assumptions, conflicts, study label printed in the source"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": "record_id",
+    "foreignKeys": [
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     },
+     {
+      "fields": "study_id",
+      "reference": {
+       "resource": "studies",
+       "fields": "study_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "beams",
+   "path": "data/processed/beams.csv",
+   "profile": "tabular-data-resource",
+   "title": "Strengthened and control beams, one row per record",
+   "licenses": [
+    {
+     "name": "CC-BY-NC-4.0"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 403391,
+   "hash": "sha256:b257e9f90eea291692368735e0fbbe0d7b7bd28790e2cb5565cc32eaddfae93f",
+   "rows": 901,
+   "schema": {
+    "fields": [
+     {
+      "name": "record_id",
+      "type": "string",
+      "description": "Persistent identifier: level (J joint, B beam), source code, row in the source table",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Extraction source, key to sources.csv"
+     },
+     {
+      "name": "source_table",
+      "type": "string",
+      "description": "Table of the source from which the row was transcribed"
+     },
+     {
+      "name": "source_row",
+      "type": "integer",
+      "description": "Row number inside that table (header rows excluded)"
+     },
+     {
+      "name": "specimen",
+      "type": "string",
+      "description": "Specimen name as printed in the source"
+     },
+     {
+      "name": "study_id",
+      "type": "string",
+      "description": "Primary study in which the test was performed, key to studies.csv"
+     },
+     {
+      "name": "technique",
+      "type": "string",
+      "description": "EBR, NSM, EBR + NSM, mechanically fastened, none (control)"
+     },
+     {
+      "name": "fibre",
+      "type": "string",
+      "description": "carbon, glass, basalt, aramid; 'not stated' when the source does not say it"
+     },
+     {
+      "name": "frp_form",
+      "type": "string",
+      "description": "sheet, plate, strip or bar, as described by the source"
+     },
+     {
+      "name": "anchorage",
+      "type": "string",
+      "description": "none, or type of anchorage as described by the source"
+     },
+     {
+      "name": "is_control",
+      "type": "boolean",
+      "description": "Unstrengthened reference beam",
+      "trueValues": [
+       "True"
+      ],
+      "falseValues": [
+       "False"
+      ]
+     },
+     {
+      "name": "failure_class",
+      "type": "string",
+      "description": "Harmonised failure mode (see README)"
+     },
+     {
+      "name": "failure_reported",
+      "type": "string",
+      "description": "Failure mode as printed"
+     },
+     {
+      "name": "loading",
+      "type": "string",
+      "description": "3-point or 4-point bending"
+     },
+     {
+      "name": "b_mm",
+      "type": "number",
+      "description": "Beam width",
+      "unit": "mm"
+     },
+     {
+      "name": "h_mm",
+      "type": "number",
+      "description": "Beam depth",
+      "unit": "mm"
+     },
+     {
+      "name": "d_mm",
+      "type": "number",
+      "description": "Effective depth of the tension steel",
+      "unit": "mm"
+     },
+     {
+      "name": "L_mm",
+      "type": "number",
+      "description": "Span printed by the source",
+      "unit": "mm"
+     },
+     {
+      "name": "shear_span_mm",
+      "type": "number",
+      "description": "Distance from support to nearest load",
+      "unit": "mm"
+     },
+     {
+      "name": "shear_span_basis",
+      "type": "string",
+      "description": "reported, recovered from same study, derived from text, not usable"
+     },
+     {
+      "name": "cutoff_mm",
+      "type": "number",
+      "description": "Distance from FRP end to support",
+      "unit": "mm"
+     },
+     {
+      "name": "As_mm2",
+      "type": "number",
+      "description": "Tension steel area",
+      "unit": "mm2"
+     },
+     {
+      "name": "Asc_mm2",
+      "type": "number",
+      "description": "Compression steel area",
+      "unit": "mm2"
+     },
+     {
+      "name": "fy_MPa",
+      "type": "number",
+      "description": "Yield strength of the tension steel",
+      "unit": "MPa"
+     },
+     {
+      "name": "fyc_MPa",
+      "type": "number",
+      "description": "Yield strength of the compression steel",
+      "unit": "MPa"
+     },
+     {
+      "name": "Es_GPa",
+      "type": "number",
+      "description": "Elastic modulus of the tension steel",
+      "unit": "GPa"
+     },
+     {
+      "name": "Esc_GPa",
+      "type": "number",
+      "description": "Elastic modulus of the compression steel",
+      "unit": "GPa"
+     },
+     {
+      "name": "fc_reported_MPa",
+      "type": "number",
+      "description": "Concrete compressive strength as printed",
+      "unit": "MPa"
+     },
+     {
+      "name": "fc_type",
+      "type": "string",
+      "description": "cylinder, cube150, cube100 or 'not stated'"
+     },
+     {
+      "name": "fc_cyl_MPa",
+      "type": "number",
+      "description": "Harmonised cylinder strength: 0.80 x cube150, 0.76 x cube100; equal to the reported value when the specimen type is not stated (flag FC_TYPE_NOT_STATED)",
+      "unit": "MPa"
+     },
+     {
+      "name": "ft_MPa",
+      "type": "number",
+      "description": "Concrete tensile strength reported",
+      "unit": "MPa"
+     },
+     {
+      "name": "tf_mm",
+      "type": "number",
+      "description": "FRP thickness (total)",
+      "unit": "mm"
+     },
+     {
+      "name": "bf_mm",
+      "type": "number",
+      "description": "FRP width; for NSM strips, summed strip depth",
+      "unit": "mm"
+     },
+     {
+      "name": "Af_mm2",
+      "type": "number",
+      "description": "FRP area as printed",
+      "unit": "mm2"
+     },
+     {
+      "name": "Ef_GPa",
+      "type": "number",
+      "description": "Elastic modulus of the FRP",
+      "unit": "GPa"
+     },
+     {
+      "name": "ffu_MPa",
+      "type": "number",
+      "description": "FRP tensile strength",
+      "unit": "MPa"
+     },
+     {
+      "name": "test_temperature_C",
+      "type": "number",
+      "description": "Temperature during the test when it was a test variable",
+      "unit": "degC"
+     },
+     {
+      "name": "condition",
+      "type": "string",
+      "description": "Test variable other than strengthening (temperature, preload, pre-damage)"
+     },
+     {
+      "name": "load_reported_kN",
+      "type": "number",
+      "description": "Load exactly as printed",
+      "unit": "kN"
+     },
+     {
+      "name": "load_basis",
+      "type": "string",
+      "description": "Meaning of the printed load: total, half (shear force), quarter, unresolved"
+     },
+     {
+      "name": "load_basis_grade",
+      "type": "string",
+      "description": "A stated or matched one by one with an independent source; B study matched with an independent source or control-beam equilibrium; C strengthened-beam equilibrium only"
+     },
+     {
+      "name": "load_basis_evidence",
+      "type": "string",
+      "description": "Evidence used to assign load_basis"
+     },
+     {
+      "name": "P_total_kN",
+      "type": "number",
+      "description": "Harmonised total applied load at failure",
+      "unit": "kN"
+     },
+     {
+      "name": "M_reported_kNm",
+      "type": "number",
+      "description": "Moment exactly as printed",
+      "unit": "kN m"
+     },
+     {
+      "name": "M_u_kNm",
+      "type": "number",
+      "description": "Bending moment at failure, reported or derived",
+      "unit": "kN m"
+     },
+     {
+      "name": "M_basis",
+      "type": "string",
+      "description": "reported, or derived from load and shear span"
+     },
+     {
+      "name": "gain_percent",
+      "type": "number",
+      "description": "Strength gain over the control beam, as printed or derived",
+      "unit": "%"
+     },
+     {
+      "name": "flags",
+      "type": "string",
+      "description": "Quality flags separated by ';' (see flags.csv)"
+     },
+     {
+      "name": "duplicate_group",
+      "type": "string",
+      "description": "Same value = same physical test present in more than one row or source"
+     },
+     {
+      "name": "is_canonical",
+      "type": "boolean",
+      "description": "True for the one record kept per duplicate group and for all non-duplicated records; filter on True to count each test once",
+      "trueValues": [
+       "True"
+      ],
+      "falseValues": [
+       "False"
+      ]
+     },
+     {
+      "name": "licence",
+      "type": "string",
+      "description": "Licence of the source from which this record was taken"
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": "Free text: assumptions, conflicts, study label printed in the source"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": "record_id",
+    "foreignKeys": [
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     },
+     {
+      "fields": "study_id",
+      "reference": {
+       "resource": "studies",
+       "fields": "study_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "sources",
+   "path": "data/processed/sources.csv",
+   "profile": "tabular-data-resource",
+   "title": "Datasets and articles from which records were taken",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 10078,
+   "hash": "sha256:24e46e26356d8c7689c61e8ad791550fc6ad27ca2ce740ef8e00bce5604c24b1",
+   "rows": 27,
+   "schema": {
+    "fields": [
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "level",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "type": "string"
+     },
+     {
+      "name": "authors",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "container",
+      "type": "string"
+     },
+     {
+      "name": "volume",
+      "type": "number"
+     },
+     {
+      "name": "issue",
+      "type": "number"
+     },
+     {
+      "name": "page",
+      "type": "string"
+     },
+     {
+      "name": "doi",
+      "type": "string"
+     },
+     {
+      "name": "pmcid",
+      "type": "string"
+     },
+     {
+      "name": "licence",
+      "type": "string"
+     },
+     {
+      "name": "supplement_to",
+      "type": "string"
+     },
+     {
+      "name": "raw_files",
+      "type": "string"
+     },
+     {
+      "name": "original_file",
+      "type": "string"
+     },
+     {
+      "name": "original_sha256",
+      "type": "string"
+     },
+     {
+      "name": "notes",
+      "type": "string"
+     },
+     {
+      "name": "n_records",
+      "type": "integer"
+     },
+     {
+      "name": "accessed",
+      "type": "string"
+     },
+     {
+      "name": "doi_url",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "open_joints",
+   "path": "data/processed/open/joints.csv",
+   "profile": "tabular-data-resource",
+   "title": "Joint tests under CC BY 4.0 only, usable without the non-commercial condition",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 175009,
+   "hash": "sha256:d2b7136a57d58bfd3421509e48d506219ffb69d5b13edb15dbe27ed26fa9a0d5",
+   "rows": 473,
+   "schema": {
+    "fields": [
+     {
+      "name": "record_id",
+      "type": "string",
+      "description": "Persistent identifier: level (J joint, B beam), source code, row in the source table",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Extraction source, key to sources.csv"
+     },
+     {
+      "name": "source_table",
+      "type": "string",
+      "description": "Table of the source from which the row was transcribed"
+     },
+     {
+      "name": "source_row",
+      "type": "integer",
+      "description": "Row number inside that table (header rows excluded)"
+     },
+     {
+      "name": "specimen",
+      "type": "string",
+      "description": "Specimen name as printed in the source"
+     },
+     {
+      "name": "study_id",
+      "type": "string",
+      "description": "Primary study in which the test was performed, key to studies.csv"
+     },
+     {
+      "name": "test_setup",
+      "type": "string",
+      "description": "single-lap shear, double-lap shear, beam-type bond test, not stated"
+     },
+     {
+      "name": "fibre",
+      "type": "string",
+      "description": "carbon, glass, basalt, aramid; 'not stated' when the source does not say it"
+     },
+     {
+      "name": "frp_form",
+      "type": "string",
+      "description": "sheet, plate, strip or bar, as described by the source"
+     },
+     {
+      "name": "n_layers",
+      "type": "integer",
+      "description": "Number of FRP layers"
+     },
+     {
+      "name": "anchorage",
+      "type": "string",
+      "description": "none, or type of anchorage as described by the source"
+     },
+     {
+      "name": "surface_prep",
+      "type": "string",
+      "description": "Concrete surface preparation when it was a test variable"
+     },
+     {
+      "name": "bc_mm",
+      "type": "number",
+      "description": "Concrete block width",
+      "unit": "mm"
+     },
+     {
+      "name": "fc_reported_MPa",
+      "type": "number",
+      "description": "Concrete compressive strength as printed",
+      "unit": "MPa"
+     },
+     {
+      "name": "fc_type",
+      "type": "string",
+      "description": "cylinder, cube150, cube100 or 'not stated'"
+     },
+     {
+      "name": "fc_cyl_MPa",
+      "type": "number",
+      "description": "Harmonised cylinder strength: 0.80 x cube150, 0.76 x cube100; equal to the reported value when the specimen type is not stated (flag FC_TYPE_NOT_STATED)",
+      "unit": "MPa"
+     },
+     {
+      "name": "Ef_GPa",
+      "type": "number",
+      "description": "Elastic modulus of the FRP",
+      "unit": "GPa"
+     },
+     {
+      "name": "tf_mm",
+      "type": "number",
+      "description": "FRP thickness (total)",
+      "unit": "mm"
+     },
+     {
+      "name": "ffu_MPa",
+      "type": "number",
+      "description": "FRP tensile strength",
+      "unit": "MPa"
+     },
+     {
+      "name": "bf_mm",
+      "type": "number",
+      "description": "FRP width; for NSM strips, summed strip depth",
+      "unit": "mm"
+     },
+     {
+      "name": "Lb_mm",
+      "type": "number",
+      "description": "Bond length",
+      "unit": "mm"
+     },
+     {
+      "name": "Ea_GPa",
+      "type": "number",
+      "description": "Elastic modulus of the adhesive",
+      "unit": "GPa"
+     },
+     {
+      "name": "fa_MPa",
+      "type": "number",
+      "description": "Tensile strength of the adhesive",
+      "unit": "MPa"
+     },
+     {
+      "name": "exposure",
+      "type": "string",
+      "description": "Conditioning before or during the test; 'none' for reference specimens"
+     },
+     {
+      "name": "exposure_level",
+      "type": "number",
+      "description": "Intensity of the exposure",
+      "unit": "see exposure_unit"
+     },
+     {
+      "name": "exposure_unit",
+      "type": "string",
+      "description": "Unit of exposure_level"
+     },
+     {
+      "name": "test_temperature_C",
+      "type": "number",
+      "description": "Temperature during the test when it was a test variable",
+      "unit": "degC"
+     },
+     {
+      "name": "P_reported_kN",
+      "type": "number",
+      "description": "Ultimate load exactly as printed",
+      "unit": "kN"
+     },
+     {
+      "name": "P_basis",
+      "type": "string",
+      "description": "Meaning of the printed load"
+     },
+     {
+      "name": "P_u_kN",
+      "type": "number",
+      "description": "Harmonised ultimate load per bonded FRP face; empty when the basis cannot be established",
+      "unit": "kN"
+     },
+     {
+      "name": "value_type",
+      "type": "string",
+      "description": "single, mean (of n_replicates) or not stated"
+     },
+     {
+      "name": "n_replicates",
+      "type": "integer",
+      "description": "Number of tests averaged"
+     },
+     {
+      "name": "cov_percent",
+      "type": "number",
+      "description": "Coefficient of variation of the load when reported",
+      "unit": "%"
+     },
+     {
+      "name": "tau_max_MPa",
+      "type": "number",
+      "description": "Peak bond stress reported",
+      "unit": "MPa"
+     },
+     {
+      "name": "s_peak_mm",
+      "type": "number",
+      "description": "Slip at peak bond stress reported",
+      "unit": "mm"
+     },
+     {
+      "name": "s_ult_mm",
+      "type": "number",
+      "description": "Slip at zero bond stress reported",
+      "unit": "mm"
+     },
+     {
+      "name": "Gf_N_mm",
+      "type": "number",
+      "description": "Interfacial fracture energy reported",
+      "unit": "N/mm"
+     },
+     {
+      "name": "eps_f_max_microstrain",
+      "type": "number",
+      "description": "Maximum FRP strain reported",
+      "unit": "1e-6"
+     },
+     {
+      "name": "fatigue_Pmin_kN",
+      "type": "number",
+      "description": "Minimum load of the cycle",
+      "unit": "kN"
+     },
+     {
+      "name": "fatigue_Pmax_kN",
+      "type": "number",
+      "description": "Maximum load of the cycle",
+      "unit": "kN"
+     },
+     {
+      "name": "fatigue_cycles",
+      "type": "number",
+      "description": "Cycles to failure"
+     },
+     {
+      "name": "failure_class",
+      "type": "string",
+      "description": "Harmonised failure mode (see README)"
+     },
+     {
+      "name": "failure_reported",
+      "type": "string",
+      "description": "Failure mode as printed"
+     },
+     {
+      "name": "flags",
+      "type": "string",
+      "description": "Quality flags separated by ';' (see flags.csv)"
+     },
+     {
+      "name": "duplicate_group",
+      "type": "string",
+      "description": "Same value = same physical test present in more than one row or source"
+     },
+     {
+      "name": "is_canonical",
+      "type": "boolean",
+      "description": "True for the one record kept per duplicate group and for all non-duplicated records; filter on True to count each test once",
+      "trueValues": [
+       "True"
+      ],
+      "falseValues": [
+       "False"
+      ]
+     },
+     {
+      "name": "licence",
+      "type": "string",
+      "description": "Licence of the source from which this record was taken"
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": "Free text: assumptions, conflicts, study label printed in the source"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "open_beams",
+   "path": "data/processed/open/beams.csv",
+   "profile": "tabular-data-resource",
+   "title": "Beams under CC BY 4.0 only, usable without the non-commercial condition",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 102274,
+   "hash": "sha256:967a661b53094a7cbd803e4c6ace3262c101e6a5be17da19de179c99421cca61",
+   "rows": 277,
+   "schema": {
+    "fields": [
+     {
+      "name": "record_id",
+      "type": "string",
+      "description": "Persistent identifier: level (J joint, B beam), source code, row in the source table",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Extraction source, key to sources.csv"
+     },
+     {
+      "name": "source_table",
+      "type": "string",
+      "description": "Table of the source from which the row was transcribed"
+     },
+     {
+      "name": "source_row",
+      "type": "integer",
+      "description": "Row number inside that table (header rows excluded)"
+     },
+     {
+      "name": "specimen",
+      "type": "string",
+      "description": "Specimen name as printed in the source"
+     },
+     {
+      "name": "study_id",
+      "type": "string",
+      "description": "Primary study in which the test was performed, key to studies.csv"
+     },
+     {
+      "name": "technique",
+      "type": "string",
+      "description": "EBR, NSM, EBR + NSM, mechanically fastened, none (control)"
+     },
+     {
+      "name": "fibre",
+      "type": "string",
+      "description": "carbon, glass, basalt, aramid; 'not stated' when the source does not say it"
+     },
+     {
+      "name": "frp_form",
+      "type": "string",
+      "description": "sheet, plate, strip or bar, as described by the source"
+     },
+     {
+      "name": "anchorage",
+      "type": "string",
+      "description": "none, or type of anchorage as described by the source"
+     },
+     {
+      "name": "is_control",
+      "type": "boolean",
+      "description": "Unstrengthened reference beam",
+      "trueValues": [
+       "True"
+      ],
+      "falseValues": [
+       "False"
+      ]
+     },
+     {
+      "name": "failure_class",
+      "type": "string",
+      "description": "Harmonised failure mode (see README)"
+     },
+     {
+      "name": "failure_reported",
+      "type": "string",
+      "description": "Failure mode as printed"
+     },
+     {
+      "name": "loading",
+      "type": "string",
+      "description": "3-point or 4-point bending"
+     },
+     {
+      "name": "b_mm",
+      "type": "number",
+      "description": "Beam width",
+      "unit": "mm"
+     },
+     {
+      "name": "h_mm",
+      "type": "number",
+      "description": "Beam depth",
+      "unit": "mm"
+     },
+     {
+      "name": "d_mm",
+      "type": "number",
+      "description": "Effective depth of the tension steel",
+      "unit": "mm"
+     },
+     {
+      "name": "L_mm",
+      "type": "number",
+      "description": "Span printed by the source",
+      "unit": "mm"
+     },
+     {
+      "name": "shear_span_mm",
+      "type": "number",
+      "description": "Distance from support to nearest load",
+      "unit": "mm"
+     },
+     {
+      "name": "shear_span_basis",
+      "type": "string",
+      "description": "reported, recovered from same study, derived from text, not usable"
+     },
+     {
+      "name": "cutoff_mm",
+      "type": "number",
+      "description": "Distance from FRP end to support",
+      "unit": "mm"
+     },
+     {
+      "name": "As_mm2",
+      "type": "number",
+      "description": "Tension steel area",
+      "unit": "mm2"
+     },
+     {
+      "name": "Asc_mm2",
+      "type": "number",
+      "description": "Compression steel area",
+      "unit": "mm2"
+     },
+     {
+      "name": "fy_MPa",
+      "type": "number",
+      "description": "Yield strength of the tension steel",
+      "unit": "MPa"
+     },
+     {
+      "name": "fyc_MPa",
+      "type": "number",
+      "description": "Yield strength of the compression steel",
+      "unit": "MPa"
+     },
+     {
+      "name": "Es_GPa",
+      "type": "number",
+      "description": "Elastic modulus of the tension steel",
+      "unit": "GPa"
+     },
+     {
+      "name": "Esc_GPa",
+      "type": "number",
+      "description": "Elastic modulus of the compression steel",
+      "unit": "GPa"
+     },
+     {
+      "name": "fc_reported_MPa",
+      "type": "number",
+      "description": "Concrete compressive strength as printed",
+      "unit": "MPa"
+     },
+     {
+      "name": "fc_type",
+      "type": "string",
+      "description": "cylinder, cube150, cube100 or 'not stated'"
+     },
+     {
+      "name": "fc_cyl_MPa",
+      "type": "number",
+      "description": "Harmonised cylinder strength: 0.80 x cube150, 0.76 x cube100; equal to the reported value when the specimen type is not stated (flag FC_TYPE_NOT_STATED)",
+      "unit": "MPa"
+     },
+     {
+      "name": "ft_MPa",
+      "type": "number",
+      "description": "Concrete tensile strength reported",
+      "unit": "MPa"
+     },
+     {
+      "name": "tf_mm",
+      "type": "number",
+      "description": "FRP thickness (total)",
+      "unit": "mm"
+     },
+     {
+      "name": "bf_mm",
+      "type": "number",
+      "description": "FRP width; for NSM strips, summed strip depth",
+      "unit": "mm"
+     },
+     {
+      "name": "Af_mm2",
+      "type": "number",
+      "description": "FRP area as printed",
+      "unit": "mm2"
+     },
+     {
+      "name": "Ef_GPa",
+      "type": "number",
+      "description": "Elastic modulus of the FRP",
+      "unit": "GPa"
+     },
+     {
+      "name": "ffu_MPa",
+      "type": "number",
+      "description": "FRP tensile strength",
+      "unit": "MPa"
+     },
+     {
+      "name": "test_temperature_C",
+      "type": "number",
+      "description": "Temperature during the test when it was a test variable",
+      "unit": "degC"
+     },
+     {
+      "name": "condition",
+      "type": "string",
+      "description": "Test variable other than strengthening (temperature, preload, pre-damage)"
+     },
+     {
+      "name": "load_reported_kN",
+      "type": "number",
+      "description": "Load exactly as printed",
+      "unit": "kN"
+     },
+     {
+      "name": "load_basis",
+      "type": "string",
+      "description": "Meaning of the printed load: total, half (shear force), quarter, unresolved"
+     },
+     {
+      "name": "load_basis_grade",
+      "type": "string",
+      "description": "A stated or matched one by one with an independent source; B study matched with an independent source or control-beam equilibrium; C strengthened-beam equilibrium only"
+     },
+     {
+      "name": "load_basis_evidence",
+      "type": "string",
+      "description": "Evidence used to assign load_basis"
+     },
+     {
+      "name": "P_total_kN",
+      "type": "number",
+      "description": "Harmonised total applied load at failure",
+      "unit": "kN"
+     },
+     {
+      "name": "M_reported_kNm",
+      "type": "number",
+      "description": "Moment exactly as printed",
+      "unit": "kN m"
+     },
+     {
+      "name": "M_u_kNm",
+      "type": "number",
+      "description": "Bending moment at failure, reported or derived",
+      "unit": "kN m"
+     },
+     {
+      "name": "M_basis",
+      "type": "string",
+      "description": "reported, or derived from load and shear span"
+     },
+     {
+      "name": "gain_percent",
+      "type": "number",
+      "description": "Strength gain over the control beam, as printed or derived",
+      "unit": "%"
+     },
+     {
+      "name": "flags",
+      "type": "string",
+      "description": "Quality flags separated by ';' (see flags.csv)"
+     },
+     {
+      "name": "duplicate_group",
+      "type": "string",
+      "description": "Same value = same physical test present in more than one row or source"
+     },
+     {
+      "name": "is_canonical",
+      "type": "boolean",
+      "description": "True for the one record kept per duplicate group and for all non-duplicated records; filter on True to count each test once",
+      "trueValues": [
+       "True"
+      ],
+      "falseValues": [
+       "False"
+      ]
+     },
+     {
+      "name": "licence",
+      "type": "string",
+      "description": "Licence of the source from which this record was taken"
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": "Free text: assumptions, conflicts, study label printed in the source"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "studies",
+   "path": "data/processed/studies.csv",
+   "profile": "tabular-data-resource",
+   "title": "Original studies in which the tests were performed",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 32138,
+   "hash": "sha256:9e5b1f8792d896298ec58b0fa3d1fd647a719b3c748353d16a7dd8a04ea20922",
+   "rows": 201,
+   "schema": {
+    "fields": [
+     {
+      "name": "study_id",
+      "type": "string"
+     },
+     {
+      "name": "first_author",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "number"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "container",
+      "type": "string"
+     },
+     {
+      "name": "volume",
+      "type": "number"
+     },
+     {
+      "name": "page",
+      "type": "string"
+     },
+     {
+      "name": "doi",
+      "type": "string"
+     },
+     {
+      "name": "doi_basis",
+      "type": "string"
+     },
+     {
+      "name": "cluster",
+      "type": "string"
+     },
+     {
+      "name": "n_joint_records",
+      "type": "integer"
+     },
+     {
+      "name": "n_beam_records",
+      "type": "integer"
+     },
+     {
+      "name": "reference_status",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "duplicates",
+   "path": "data/processed/duplicates.csv",
+   "profile": "tabular-data-resource",
+   "title": "Pairs of records identified as the same physical test, with the evidence",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 18857,
+   "hash": "sha256:f81f04e590b387c1851ea1ce2e70ee14f36b57f0bc0cd8b6ebd32c28c34051ee",
+   "rows": 172,
+   "schema": {
+    "fields": [
+     {
+      "name": "level",
+      "type": "string"
+     },
+     {
+      "name": "record_a",
+      "type": "string"
+     },
+     {
+      "name": "record_b",
+      "type": "string"
+     },
+     {
+      "name": "confidence",
+      "type": "string"
+     },
+     {
+      "name": "evidence",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "load_basis_audit",
+   "path": "data/processed/load_basis_audit.csv",
+   "profile": "tabular-data-resource",
+   "title": "Meaning assigned to the load printed in ZHO18 and THA21, by study, with the equilibrium ratios",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 33472,
+   "hash": "sha256:e38fb127f6999d071debb418b6d85af48a823d4857423b083d84034fec15e28f",
+   "rows": 190,
+   "schema": {
+    "fields": [
+     {
+      "name": "source_table",
+      "type": "string"
+     },
+     {
+      "name": "study_id",
+      "type": "string"
+     },
+     {
+      "name": "shear_span_mm",
+      "type": "number"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "ratio_control",
+      "type": "number"
+     },
+     {
+      "name": "ratio_strengthened",
+      "type": "number"
+     },
+     {
+      "name": "load_basis",
+      "type": "string"
+     },
+     {
+      "name": "evidence",
+      "type": "string"
+     },
+     {
+      "name": "rule_control_beam",
+      "type": "string"
+     },
+     {
+      "name": "rule_two_bounds",
+      "type": "string"
+     },
+     {
+      "name": "independent",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "value_conflicts",
+   "path": "data/processed/value_conflicts.csv",
+   "profile": "tabular-data-resource",
+   "title": "Same beam with different failure moment in two sources",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 1276,
+   "hash": "sha256:4ef18aa1aaed45ed2066f62621b2b8e07b221f3914af64496fb79e481739ce52",
+   "rows": 20,
+   "schema": {
+    "fields": [
+     {
+      "name": "record_a",
+      "type": "string"
+     },
+     {
+      "name": "record_b",
+      "type": "string"
+     },
+     {
+      "name": "specimen",
+      "type": "string"
+     },
+     {
+      "name": "study_id",
+      "type": "string"
+     },
+     {
+      "name": "M_a_kNm",
+      "type": "number"
+     },
+     {
+      "name": "M_b_kNm",
+      "type": "number"
+     },
+     {
+      "name": "ratio",
+      "type": "number"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "dataset_inventory",
+   "path": "data/processed/dataset_inventory.csv",
+   "profile": "tabular-data-resource",
+   "title": "Open datasets located in the search, ingested or not",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 7012,
+   "hash": "sha256:857624cd5075f8f5e449da4aa9c2e25f73926e58c060a02788308626609f422f",
+   "rows": 24,
+   "schema": {
+    "fields": [
+     {
+      "name": "doi",
+      "type": "string"
+     },
+     {
+      "name": "creators",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "repository",
+      "type": "string"
+     },
+     {
+      "name": "licence",
+      "type": "string"
+     },
+     {
+      "name": "content",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "reason",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "raw_manifest",
+   "path": "data/processed/raw_manifest.csv",
+   "profile": "tabular-data-resource",
+   "title": "Verbatim transcriptions and their SHA-256",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 4282,
+   "hash": "sha256:933ca06cf4322def73ffb111d9cd8dc520557556f0e21608e0436eef3306e2ea",
+   "rows": 33,
+   "schema": {
+    "fields": [
+     {
+      "name": "file",
+      "type": "string"
+     },
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "licence",
+      "type": "string"
+     },
+     {
+      "name": "rows",
+      "type": "integer"
+     },
+     {
+      "name": "sha256_text",
+      "type": "string"
+     },
+     {
+      "name": "accessed",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "data_dictionary",
+   "path": "data/processed/data_dictionary.csv",
+   "profile": "tabular-data-resource",
+   "title": "Definition, type and unit of every column",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 5496,
+   "hash": "sha256:e2e65a9715045a7917de195ce30288fbace6676e9f893079d04f7022ec781745",
+   "rows": 76,
+   "schema": {
+    "fields": [
+     {
+      "name": "table",
+      "type": "string"
+     },
+     {
+      "name": "column",
+      "type": "string"
+     },
+     {
+      "name": "type",
+      "type": "string"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "description",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "flags",
+   "path": "data/processed/flags.csv",
+   "profile": "tabular-data-resource",
+   "title": "Definition and effect of every quality flag",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 6583,
+   "hash": "sha256:c0749ca6841349d51ca5b8d6463bc17da3259ce76f3993aa5eb9dc13fb5094db",
+   "rows": 45,
+   "schema": {
+    "fields": [
+     {
+      "name": "flag",
+      "type": "string"
+     },
+     {
+      "name": "severity",
+      "type": "string"
+     },
+     {
+      "name": "meaning",
+      "type": "string"
+     },
+     {
+      "name": "effect",
+      "type": "string"
+     },
+     {
+      "name": "meaning_es",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  }
+ ]
+}

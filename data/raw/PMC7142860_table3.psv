@@ -1,0 +1,11 @@
+Specimen|Pu(kN)|Smin|Pmin(kN)|Smax|Pmax(kN)|ΔS|S¯|Nf
+MT-1|44.9|static tests|static tests|static tests|static tests|static tests|static tests|static tests
+MT-2|45.5|static tests|static tests|static tests|static tests|static tests|static tests|static tests
+MT-3|45.8|static tests|static tests|static tests|static tests|static tests|static tests|static tests
+FT-1|–|0.1|4.5|0.6|26.9|0.25|0.35|190,534
+FT-2|–|0.1|4.5|0.625|28.1|0.2625|0.3625|65,317
+FT-3|–|0.1|4.5|0.65|29.3|0.275|0.375|65,611
+FT-4|–|0.1|4.5|0.7|31.5|0.3|0.4|9443
+FT-5|–|0.1|4.5|0.8|36.5|0.35|0.45|332
+FT-6|–|0.2|9|0.7|31.6|0.25|0.45|13,417
+FT-7|–|0.2|9|0.8|36.0|0.3|0.5|227

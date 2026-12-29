@@ -1,0 +1,15 @@
+Specimen|Tensile Steel Longitudinal Reinforcement|Tensile Steel Longitudinal Reinforcement|Tensile Steel Longitudinal Reinforcement|Tensile Steel Longitudinal Reinforcement|Compressive Steel Longitudinal Reinforcement|Compressive Steel Longitudinal Reinforcement|Compressive Steel Longitudinal Reinforcement|Steel Transverse Reinforcement|Steel Transverse Reinforcement|Steel Transverse Reinforcement|Steel Transverse Reinforcement|Geometries of FRP|Geometries of FRP|Mechanical Properties of FRP|Mechanical Properties of FRP
+Specimen|nb|∅s (mm)|Es (GPa)|fsy (MPa)|A’s (mm2)|E’s (GPa)|f’sy (MPa)|Asv (mm2)|sv (mm)|Esv (GPa)|fyv (MPa)|bf (mm)|tf (mm)|Ef (GPa)|ffu (MPa)
+1B|2|10|207|506|157.1|207|506|157.1|100|207|506|150|1.77|271|3720
+2B|2|10|207|506|157.1|207|506|157.1|100|207|506|148|1.70|271|3720
+3B|2|10|207|506|157.1|207|506|157.1|100|207|506|147|1.87|257|4591
+6B|2|10|207|506|157.1|207|506|157.1|100|207|506|145|1.81|257|4591
+B3|2|12|200|400|157.1|200|365|100.5|80|200|350|150|0.35|237|2845
+CS-L3-B|2|10|199|536|157.1|199|536|157.1|100|199|536|148|2.63|256|4114
+CS-W100-B|2|10|199|536|157.1|199|536|157.1|100|199|536|100|1.95|256|4114
+CP|2|10|199|536|157.1|199|536|157.1|100|199|536|148|1.20|165|2800
+5D18-F25-G|5|18|223|367|226.2|210|412|157.1|80|190|462|160|0.17|240|3600
+5D10-F25-G|5|10|190|462|226.2|210|412|100.5|120|190|462|160|0.17|240|3600
+2D22-NSG-G|2|22|204|376|226.2|210|412|100.5|100|190|462|160|0.17|240|4950
+5D14-NSC-G|5|14|205|423|226.2|210|412|100.5|100|190|462|160|0.17|240|4950
+E1a|3|12|205|551|226.2|205|551|157.1|100|204|334|100|1.06|209|3900

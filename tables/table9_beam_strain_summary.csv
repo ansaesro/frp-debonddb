@@ -1,0 +1,7 @@
+subset,failure,n,median_use,median_vs_aci,p25,p75,below_limit_percent
+"grades A, B and C",IC,210,0.416,0.926,0.675,1.205,60.0
+"grades A, B and C",PE,134,0.436,0.789,0.606,0.951,80.597
+grades A and B,IC,151,0.428,0.962,0.707,1.239,56.291
+grades A and B,PE,117,0.435,0.739,0.599,0.905,85.47
+grade A,IC,74,0.464,1.07,0.935,1.394,37.838
+grade A,PE,2,0.239,0.505,0.496,0.514,100.0
