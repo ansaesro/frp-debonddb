@@ -2,7 +2,7 @@
 
 A database of tests on the debonding of fibre-reinforced polymer (FRP) from concrete: joint-level bond tests and flexurally strengthened beams. **4,695 records, 3,242 unique tests, 29 sources, 241 original studies.** Every value can be traced to a table and a row.
 
-The results are told in an interactive paper: open `docs/index.html`, or the GitHub Pages site once the repository is public (https://ansaesro.github.io/frp-debonddb/).
+The results are told in an interactive paper: open `docs/index.html`, or https://ansaesro.github.io/frp-debonddb/ once GitHub Pages is switched on.
 
 ## What is different here
 

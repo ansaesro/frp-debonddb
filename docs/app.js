@@ -173,7 +173,8 @@ near(s,P,o=>o.id?[`${f3(o.P)} kN measured`,`${stu(o.st)}, ${o.specimen}: ${f3(o.
 /* ---------- tables at the end */
 {const o={critical:0,major:1,minor:2,info:3};$('ft').append(h('thead',{},h('tr',{},h('th',{},'Flag'),h('th',{},'Severity'),h('th',{},'Records'))),h('tbody',{},...[...D.flags].filter(f=>f[3]>0).sort((a,b)=>o[a[1]]-o[b[1]]||b[3]-a[3]).map(f=>h('tr',{},h('td',{},f[2].replace(/ %/g,'%')),h('td',{},f[1]),h('td',{},f[3].toLocaleString('en'))))));
 $('st').append(h('thead',{},h('tr',{},h('th',{},'Source'),h('th',{},'Records'),h('th',{},'Licence'))),h('tbody',{},...[...D.sources].sort((a,b)=>b[7]-a[7]).map(s=>h('tr',{},h('td',{},h('b',{},short(s[0])),`. ${s[3]}. ${s[4]}. `,...doi(s[5])),h('td',{},`${s[7].toLocaleString('en')} ${s[8]}s`),h('td',{},s[6].replace('CC-','CC ').replace(/-(\d)/,' $1'))))))}
-if(self!==top)$('dl').hidden=true; // framed previews block downloads
 show();const ro=new ResizeObserver(E=>{for(const e of E){const f=F.find(x=>x[0]===e.target);if(f&&f.w!==Math.round(e.contentRect.width)){f.w=Math.round(e.contentRect.width);f[1](f[0]);if(f[0]===svg('f19'))plan()}}});for(const f of F)ro.observe(f[0]);
 document.fonts&&document.fonts.ready.then(()=>{for(const f of F)f[1](f[0])});
 }
+/* outside GitHub Pages the CSV links open the copy of the repository */
+if(location.protocol!=='file:'&&!/github\.io$/.test(location.hostname))document.querySelectorAll('a[href^="data/"]').forEach(a=>{a.href='https://github.com/ansaesro/frp-debonddb/blob/main/docs/'+a.getAttribute('href')});
