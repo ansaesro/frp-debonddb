@@ -1,20 +1,20 @@
 {
- "records": 2229,
- "joints": 1328,
+ "records": 4695,
+ "joints": 3794,
  "beams": 901,
- "joints_unique": 1282,
+ "joints_unique": 2444,
  "beams_unique": 798,
- "sources": 27,
- "studies": 200,
- "studies_with_doi": 104,
- "records_with_doi": 1133,
+ "sources": 29,
+ "studies": 241,
+ "studies_with_doi": 141,
+ "records_with_doi": 2982,
  "records_nc": 1479,
- "dup_pairs": 172,
- "dup_groups_joint": 46,
+ "dup_pairs": 1470,
+ "dup_groups_joint": 1051,
  "dup_groups_beam": 86,
- "share_fc_gt_50": 16.6,
- "share_plates": 23.9,
- "share_low_modulus": 21.9,
+ "share_fc_gt_50": 12.5,
+ "share_plates": 25.9,
+ "share_low_modulus": 23.5,
  "audit_groups": 173,
  "rule_agree": 58,
  "rule_total": 65,
@@ -38,46 +38,46 @@
    "total load": 4
   }
  },
- "ct_n": 936,
- "ct_studies": 44,
- "ct_mean": 1.226,
- "ct_cov": 0.282,
- "ct_p5": 0.81,
- "ct_below_mean_fit": 26.9,
- "ct_study_min": 0.86,
- "ct_study_max": 1.77,
- "ct_icc": 0.55,
+ "ct_n": 1259,
+ "ct_studies": 74,
+ "ct_mean": 1.134,
+ "ct_cov": 0.272,
+ "ct_p5": 0.69,
+ "ct_below_mean_fit": 36.8,
+ "ct_study_min": 0.49,
+ "ct_study_max": 1.72,
+ "ct_icc": 0.59,
  "cv": {
   "Chen & Teng 2001 (rescaled)": {
    "As published, random split": 0.764,
    "Duplicates removed, random split": 0.763,
    "Replicates kept together": 0.762,
-   "Whole studies held out": 0.75
+   "Whole studies held out": 0.753
   },
   "Gradient boosting": {
    "As published, random split": 0.943,
    "Duplicates removed, random split": 0.942,
    "Replicates kept together": 0.903,
-   "Whole studies held out": 0.671
+   "Whole studies held out": 0.685
   },
   "Power law": {
    "As published, random split": 0.785,
    "Duplicates removed, random split": 0.794,
    "Replicates kept together": 0.79,
-   "Whole studies held out": 0.745
+   "Whole studies held out": 0.713
   },
   "Random forest": {
    "As published, random split": 0.94,
    "Duplicates removed, random split": 0.938,
    "Replicates kept together": 0.891,
-   "Whole studies held out": 0.651
+   "Whole studies held out": 0.644
   }
  },
- "cv_out_of_range_percent": 9.2,
+ "cv_out_of_range_percent": 10.4,
  "ct_unfitted_R2": 0.707,
  "hua20_unique_inputs": 542,
  "hua20_unique": 829,
- "hua20_clusters": 29,
+ "hua20_clusters": 26,
  "thermal_cycles_plate": {
   "thermal cycles (air)": 110.8,
   "thermal cycles (water)": 91.7
@@ -96,7 +96,7 @@
    90.0
   ],
   "Service temperature (°C)": [
-   40.0,
+   2.0,
    40.0
   ],
   "Steel corrosion (% mass loss)": [
@@ -105,7 +105,7 @@
   ],
   "Fire-damaged concrete (peak °C)": [
    140.0,
-   146.0
+   172.0
   ]
  },
  "beam_strain": {
@@ -130,29 +130,29 @@
   "spearman_cut": -0.45
  },
  "flags": {
-  "DUPLICATE": 281,
+  "DUPLICATE": 2548,
   "FC_TYPE_NOT_STATED": 1796,
-  "FC_CONVERTED": 103,
-  "MEAN_VALUE": 23,
-  "PARAM_INFERRED": 30,
-  "PARAM_FROM_TEXT": 6,
+  "FC_CONVERTED": 2510,
+  "MEAN_VALUE": 147,
+  "PARAM_INFERRED": 45,
+  "PARAM_FROM_TEXT": 65,
   "UNITS_INFERRED": 299,
-  "P_BASIS_ASSUMED": 1154,
-  "P_BASIS_DEMONSTRATED": 15,
+  "P_BASIS_ASSUMED": 1559,
+  "P_BASIS_DEMONSTRATED": 51,
   "P_HALVED_TWO_FACES": 24,
   "P_BASIS_NOT_STATED": 43,
-  "LOAD_NOT_INTERFACE_FORCE": 21,
-  "NO_PRIMARY_REFERENCE": 279,
-  "REFERENCE_RECOVERED": 20,
-  "GF_AREA_MISMATCH": 120,
-  "P_GF_MISMATCH": 199,
-  "STRESS_ABOVE_STRENGTH": 58,
-  "STRAIN_ABOVE_2_PERCENT": 64,
-  "FRP_THICKNESS_CONFLICT": 2,
+  "LOAD_NOT_INTERFACE_FORCE": 36,
+  "NO_PRIMARY_REFERENCE": 173,
+  "REFERENCE_RECOVERED": 126,
+  "GF_AREA_MISMATCH": 336,
+  "P_GF_MISMATCH": 289,
+  "STRESS_ABOVE_STRENGTH": 88,
+  "STRAIN_ABOVE_2_PERCENT": 76,
+  "FRP_THICKNESS_CONFLICT": 353,
   "FRP_PROPERTIES_MISSING": 30,
   "FC_MISSING": 30,
   "ANCHORED": 3,
-  "FATIGUE_TEST": 16,
+  "FATIGUE_TEST": 23,
   "NO_RESULT": 7,
   "ZERO_IN_SOURCE": 7,
   "SOURCE_ROWS_SWAPPED": 4,
@@ -174,10 +174,20 @@
   "FRP_STRAIN_OUT_OF_RANGE": 2,
   "FRP_BEYOND_RUPTURE": 30,
   "STEEL_PROPERTY_ASSUMED_IN_SOURCE": 18,
-  "MECHANICALLY_FASTENED": 6
+  "MECHANICALLY_FASTENED": 6,
+  "FC_CONVERTED_BY_SOURCE": 2407,
+  "FC_CONFLICT": 442,
+  "PARAMETER_CONFLICT": 71,
+  "LOAD_COLUMNS_DISAGREE": 13,
+  "SOURCE_ATTRIBUTION_CONFLICT": 321,
+  "MEAN_OF_LISTED_TESTS": 82,
+  "GAUGED_FACE_LOAD": 48,
+  "IDENTICAL_ROW_IN_STUDY": 94,
+  "INSTALLATION_FAILURE": 4,
+  "FAR_FROM_MODEL": 11
  },
  "liu25_n": 299,
- "liu25_traced": 20,
+ "liu25_traced": 126,
  "liu25_pgf": 199,
  "liu25_area": 120,
  "liu25_stress": 58,

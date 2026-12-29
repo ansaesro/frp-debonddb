@@ -4,230 +4,206 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FRP debonding database</title>
-<meta name="claude:search" content="Interactive explorer of a research database on the debonding of FRP strips bonded to concrete: joint shear tests and strengthened beams. A drawing of the test specimen sets the axes of a scatter chart; filters, a record sheet with the source of every value, findings, data-quality flags and a source list follow. English and Spanish.">
+<meta name="claude:search" content="Interactive scientific paper on the debonding of FRP strips from concrete. It reads as an article with abstract, methods, results, discussion and references, and every figure can be explored: scatter charts of thousands of published tests, comparison of design models, validation on new laboratories, and a calculator that predicts the load of a joint. Any dot opens the record with its source.">
+<meta name="description" content="What 3,276 published tests say about the debonding of FRP from concrete: an interactive paper with its open database.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;1,400&family=Barlow+Semi+Condensed:wght@600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#161718);--ground:light-dark(#d2d0cb,#262726);--ink:light-dark(#15171a,#efefec);--mut:light-dark(#54575c,#a9a9a6);--rule:light-dark(#d9d7d2,#3a3b3b);--soft:light-dark(#f2f1ee,#202122);--acc:light-dark(#1b5fb5,#6aabf1);--crack:light-dark(#d3371a,#ff6a47);--s0:light-dark(#aeaeae,#757575);--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--card:light-dark(#fff,#1b1c1d)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161718);--ground:light-dark(#d2d0cb,#262726);--ink:light-dark(#15171a,#efefec);--mut:light-dark(#54575c,#a9a9a6);--rule:light-dark(#dcdad5,#3a3b3b);--soft:light-dark(#f2f1ee,#202122);--acc:light-dark(#1b5fb5,#6aabf1);--crack:light-dark(#d3371a,#ff6a47);--s0:light-dark(#a5a5a5,#757575);--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--card:light-dark(#fff,#1b1c1d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(4vw,16px)}
+html{scroll-padding-top:68px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(30px,4vw,60px);padding-inline:max(4vw,16px)}
 .in{max-width:1240px;margin-inline:auto}
-h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
-h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:22px}p{margin:.6em 0;max-width:68ch}
-a{color:var(--acc)}small,.mut{color:var(--mut);font-size:14px}
-button,select{font:500 16px/1.2 Barlow,system-ui,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:6px;min-height:44px;padding:8px 12px}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,system-ui,sans-serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(33px,4.7vw,54px);line-height:1.04}
+h2{font-size:clamp(28px,3.2vw,38px);margin-bottom:.5em}h3{font-size:clamp(21px,2vw,25px);margin-bottom:.35em}
+p{margin:.7em 0;max-width:68ch}
+a{color:var(--acc)}.mut{color:var(--mut);font-size:15px}
+sup,sub{line-height:0}sup a{text-decoration:none;font-size:12px}
+button,select,input{font:500 16px/1.2 Barlow,system-ui,sans-serif;color:var(--ink)}
+button,select{background:var(--card);border:1px solid var(--rule);border-radius:6px;min-height:44px;padding:8px 12px;max-width:100%}
 button{cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--rule);vertical-align:top}th{font-weight:600;color:var(--mut);font-size:14px}
-svg text{font-family:Barlow,system-ui,sans-serif;fill:var(--mut);font-size:13px}svg .ink{fill:var(--ink)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px;line-height:1.4}th,td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid var(--rule);vertical-align:top}th{font-weight:600;color:var(--mut)}
+svg{display:block;width:100%}svg text{font-family:Barlow,system-ui,sans-serif;fill:var(--mut);font-size:13px}svg .ink{fill:var(--ink)}svg .b{font-weight:600}
 #tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);padding:7px 10px;border-radius:6px;font-size:14px;line-height:1.35;max-width:250px;opacity:0}#tip b{display:block;font-size:15px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);display:flex;gap:4px;overflow-x:auto;padding-inline:max(4vw,16px);scrollbar-width:none}
+nav a{flex:none;padding:13px 10px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap}nav a:hover{color:var(--acc)}
+#top{background:var(--ground)}
+.hero{display:grid;gap:clamp(22px,4vw,56px);grid-template-columns:minmax(0,1fr);align-items:center}
+.by{font-size:16px;margin:.9em 0 0}
+.keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px 26px;margin:clamp(20px,3vw,38px) 0 0}.keys div{border-top:3px solid var(--ink);padding-top:7px;line-height:1.3;font-size:15px}.keys b{display:block;font:600 34px/1.1 "Barlow Semi Condensed",Barlow,sans-serif}
+.r{display:grid;gap:14px clamp(26px,4vw,60px);grid-template-columns:minmax(0,1fr);padding-block:clamp(26px,3.4vw,46px);border-top:1px solid var(--rule)}.r:first-of-type{border-top:0;padding-top:8px}
+@media(min-width:940px){.hero{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}.r{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.r.w{grid-template-columns:minmax(0,1fr)}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(26px,4vw,60px)}.r.w>div:first-child{max-width:74ch}}
+figure{margin:0 0 22px}figure:last-child{margin-bottom:0}
+figcaption{font-size:15px;line-height:1.45;color:var(--mut);margin-top:8px;max-width:76ch}figcaption b{color:var(--ink)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:end;margin-bottom:10px}.ctl label{display:grid;gap:3px;font-size:14px;color:var(--mut);flex:1 1 150px;max-width:290px}.ctl select{width:100%}
+.seg{display:flex;flex-wrap:nowrap}.seg button{border-radius:0;border-right-width:0;padding-inline:12px}.seg button:first-child{border-radius:6px 0 0 6px}.seg button:last-child{border-radius:0 6px 6px 0;border-right-width:1px}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--mut);margin:4px 0}.key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px}.key i.l{height:3px;width:18px;border-radius:0;vertical-align:4px}
+.read{font-size:16px;margin:6px 0 0;min-height:1.6em}.read b{font-weight:600}
+details{margin-top:6px;font-size:15px}summary{cursor:pointer;color:var(--acc);min-height:32px;padding-top:4px}details .scroll{max-height:340px;overflow:auto}
+.bars{display:grid;gap:9px;margin-top:4px}.bars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;font-size:15px;line-height:1.35}.bars b{font-variant-numeric:tabular-nums}.bars i{grid-column:1/-1;height:9px;border-radius:0 4px 4px 0;background:var(--s1)}
+.pt{touch-action:pan-y;cursor:crosshair}
+ul.c{padding-left:1.15em;margin:.6em 0;max-width:70ch}ul.c li{margin:.45em 0}
+.eq{font-size:18px;margin:1em 0;overflow-x:auto;white-space:nowrap}.eq i{font-family:Georgia,serif}
+#try{background:light-dark(#15171a,#0e0f10);color:#f3f2ef;--ink:#f3f2ef;--mut:#b3b2ae;--rule:#3a3c3f;--bg:#15171a;--card:#1f2124;--acc:#84b9f3;--s0:#8a8a8a;--s1:#338ced;--s2:#e76624;--s3:#00a888;--crack:#ff6a47}
+.sl{display:grid;gap:12px}.sl label{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;font-size:15px}.sl output{font-weight:600;font-variant-numeric:tabular-nums}.sl input{grid-column:1/-1;width:100%;height:32px;accent-color:var(--s2);margin:0}
+dialog{border:0;border-radius:10px;padding:0;width:min(760px,calc(100vw - 24px));max-height:min(86vh,900px);background:var(--card);color:var(--ink)}dialog::backdrop{background:rgba(0,0,0,.55)}
+.sheet{padding:20px clamp(16px,3vw,28px) 26px}.sheet .x{float:right}
+.vals{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:12px 16px;margin:14px 0}.vals div{border-top:2px solid var(--ink);padding-top:5px;line-height:1.3}.vals b{display:block;font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}.vals span{color:var(--mut);font-size:14px}
+.trail{margin:0;padding:0;list-style:none;font-size:15px}.trail li{padding:8px 0;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}.trail li li{border:0;padding:2px 0}.trail span{display:block;color:var(--mut);font-size:14px}
+.sm{display:grid;gap:20px 28px;grid-template-columns:minmax(0,1fr)}@media(min-width:560px){.sm{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:940px){.sm{grid-template-columns:repeat(3,minmax(0,1fr))}}.sm h4{margin:0;font-size:16px;font-weight:600}
+ol.refs{padding-left:1.7em;font-size:15px;line-height:1.45;columns:2 380px;column-gap:48px}ol.refs li{margin:0 0 .6em;break-inside:avoid;overflow-wrap:anywhere}
+#end{background:var(--ground)}
+@media print{nav,.ctl,details,#try{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+@media(max-width:899px){.r>div:first-child:has(>h2:only-child),.r>div:first-child:has(>h3:only-child){margin-bottom:-18px}}</style>
 </head>
 <body>
 <div id="tip" role="status"></div>
 
-<style>
-#top{background:var(--ground);padding-top:14px}
-#top .bar{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
-#top h1{font-size:clamp(32px,5vw,52px);padding-top:10px}
-#top .lede{font-size:clamp(17px,1.6vw,19px);max-width:62ch;margin:.5em 0 1em}
-.lang{display:flex;gap:4px;flex:none}.lang button{padding:8px 10px;background:none;border-color:transparent}.lang button[aria-pressed=true]{background:var(--ink)}
-.fil{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;align-items:end;margin-bottom:14px}
-.fil label{display:grid;gap:3px;font-size:14px;color:var(--mut)}.fil select{width:100%}
-.lev{display:flex;gap:0}.lev button{flex:1;border-radius:0;white-space:nowrap}.lev button:first-child{border-radius:6px 0 0 6px}.lev button:last-child{border-radius:0 6px 6px 0;border-left:0}
-.work{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
-@media(min-width:900px){.work{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:stretch}}
-.spec{align-self:center}.spec p{margin:0 0 4px}#spec{position:relative}.spec svg{width:100%;height:auto;display:block}
-.dim{position:absolute;transform:translate(-50%,-50%);min-height:36px;padding:3px 9px;font-size:15px;border-radius:5px;white-space:nowrap}
-.dim::after{content:"";position:absolute;inset:-5px}
-.dim[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
-.dim.y{box-shadow:inset 0 0 0 2px var(--ink)}
-.plot{background:var(--card);border-radius:8px;padding:14px 14px 8px;display:flex;flex-direction:column}
-.axes{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:end}.axes label{display:grid;gap:2px;font-size:14px;color:var(--mut);flex:1 1 170px}.axes select{width:100%}
-#sc{width:100%;height:clamp(300px,42vw,430px);display:block;touch-action:pan-y;cursor:crosshair}
-.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--mut);margin:8px 0 2px}.key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px}
-.act{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}.act b{margin-right:auto}
-</style>
 <header id="top" class="band"><div class="in">
-<div class="bar"><h1 data-t="h1">FRP–concrete debonding tests</h1><div class="lang" role="group" aria-label="Language"><button id="en" aria-pressed="true">EN</button><button id="es" aria-pressed="false">ES</button></div></div>
-<p class="lede" data-t="lede">Bond tests and strengthened beams gathered from open databases and articles. Every record keeps its source table and row, its original study and its licence.</p>
-<div class="fil">
-<div class="lev" role="group" aria-label="Test level"><button id="lvJ" aria-pressed="true" data-t="joints">Joints</button><button id="lvB" aria-pressed="false" data-t="beams">Beams</button></div>
-<label><span data-t="fsrc">Source</span><select id="fsrc"></select></label>
-<label><span id="fgl">Conditions</span><select id="fgr"></select></label>
-<label><span data-t="fq">Quality</span><select id="fq"></select></label>
-</div>
-<div class="work">
-<div class="spec"><p class="mut" data-t="hint">Touch a dimension to put it on the horizontal axis.</p><div id="spec"></div></div>
-<div class="plot"><div class="axes"><label><span data-t="yax">Vertical axis</span><select id="sy"></select></label><label><span data-t="xax">Horizontal axis</span><select id="sx"></select></label></div>
-<div class="key" id="key"></div><svg id="sc" role="img" aria-label="Scatter chart of the filtered tests"></svg></div>
-</div>
-<div class="act"><b id="cnt"></b><button id="cp" data-t="copy">Copy these rows as CSV</button><span id="dl"><a href="data/joints.csv" download data-t="dlj">Joints CSV</a> · <a href="data/beams.csv" download data-t="dlb">Beams CSV</a></span></div>
+<div class="hero"><div>
+<h1>What <span data-n="tests_u">3,242</span> published tests say about the debonding of FRP from concrete</h1>
+<p class="by">Author name to be added, Universitat de Girona<br>Working paper with open data, version 0.2.0, 29 December 2026. Not peer reviewed.</p>
+</div><svg id="spec" viewBox="0 0 700 330" role="img" aria-label="Drawing of a single-lap joint: an FRP strip bonded to a concrete block and pulled from one end, where the debonding crack starts"></svg></div>
+<div class="keys"><div><b data-n="records">4,695</b>published records from <span data-n="sources">29</span> open sources</div><div><b data-n="tests_u">3,242</b>different tests once repeats are removed</div><div><b data-n="studies">241</b>original studies identified</div><div><b data-n="ref">1,259</b>joints clean enough to compare</div></div>
 </div></header>
 
-<style>
-.rec{display:grid;gap:clamp(20px,4vw,48px);grid-template-columns:minmax(0,1fr)}@media(min-width:900px){.rec{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
-.vals{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:12px 16px;margin:14px 0}.vals div{border-top:2px solid var(--ink);padding-top:5px}.vals b{display:block;font-size:21px;font-weight:600;font-variant-numeric:tabular-nums}.vals span{color:var(--mut);font-size:14px}
-.trail{margin:0;padding:0;list-style:none}.trail li{padding:9px 0;border-bottom:1px solid var(--rule)}.trail span{display:block;color:var(--mut);font-size:14px}
-.fl{padding:0;margin:10px 0;list-style:none}.fl li{padding:3px 0 3px 20px;position:relative}.fl li::before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--s0)}.fl .major::before,.fl .critical::before{background:var(--crack)}
-#rows tr{cursor:pointer}#rows tr[aria-selected=true] td{background:var(--soft)}
-</style>
-<section class="band"><div class="in rec">
-<div><h2 data-t="hrec">Where each value comes from</h2><p class="mut" data-t="prec">Touch a point in the chart or a row in the list.</p><div id="sheet"></div></div>
-<div><h3 data-t="hlist">Tests in view</h3><div class="scroll"><table><thead><tr id="rh"></tr></thead><tbody id="rows"></tbody></table></div><div class="act"><button id="more" data-t="more">Show 15 more</button></div></div>
+<nav aria-label="Sections"><a href="#abstract">Abstract</a><a href="#intro">Introduction</a><a href="#methods">Methods</a><a href="#quality">Quality</a><a href="#space">Range</a><a href="#controls">Controls</a><a href="#models">Models</a><a href="#labs">New labs</a><a href="#cases">Grooves, heat</a><a href="#beams">Beams</a><a href="#try">Try a joint</a><a href="#discussion">Discussion</a><a href="#end">Data</a><a href="#refs">References</a></nav>
+
+<main>
+<section class="band" id="abstract"><div class="in"><div class="r"><div>
+<h2>Abstract</h2></div><div>
+<p>Fibre-reinforced polymer (FRP) bonded to concrete usually fails by separating from it, and the rules that predict that load rest on small laboratory tests. We gathered <span data-n="records">4,695</span> published records from <span data-n="sources">29</span> open sources, traced them to <span data-n="studies">241</span> original studies and removed the repeats. That left <span data-n="joints_u">2,444</span> joint tests and <span data-n="beams_u">798</span> beams.</p>
+<p>On <span data-n="ref">1,259</span> comparable joints, the load grows with the square root of FRP stiffness, as current models assume (exponent <span data-n="exp_K">0.51</span>, 95% interval <span data-n="exp_K_lo">0.48</span> to <span data-n="exp_K_hi">0.53</span>). The tests depart from those models in three ways: laminates of 1 mm or more carry <span data-n="pl_less">14</span>% less than thinner strips of the same stiffness, concrete strength counts for less, and long bonds keep gaining a little. Six published models differ in their average but scatter alike, and <span data-n="share_between">66</span>% of that variance lies between groups of studies. Gradient boosting misses by <span data-n="gb_rand">11</span>% when tests are split at random and by <span data-n="gb_out">29</span>% on studies that it has not seen, worse than a mechanical model with one factor (<span data-n="ct_out">23</span>%).</p>
+<p>A single test made in the reader’s own laboratory cuts the error of that model from <span data-n="own0">29</span>% to <span data-n="own1">20</span>%. Local tests help more than a larger compilation.</p>
+</div></div></div></section>
+
+<section class="band" id="intro" style="padding-top:0"><div class="in"><div class="r"><div><h2>1. Introduction</h2></div><div>
+<p>A thin FRP strip glued to the tension face of a concrete beam raises its strength, but the strip tends to peel off with a layer of concrete long before the fibres break. The phenomenon is studied with bonded joints: a strip is pulled along a concrete block until it debonds. Design rules<sup><a href="#r6">6</a></sup> and machine-learning models<sup><a href="#r16">16</a></sup> are both fitted to collections of those tests.</p>
+<p>The collections have grown by copying one another, and few of them say where each value comes from. One recent database does trace its values, organised by strengthening configuration<sup><a href="#r15">15</a></sup>. This paper works with single tests, treats the published record itself as the object of study, and asks four questions.</p>
+<ul class="c"><li>How reliable are the compilations that everyone uses?</li><li>What controls the debonding load when each laboratory is compared only with itself?</li><li>How well do design models and algorithms predict a test from a laboratory that they have not seen?</li><li>Which conditions are still untested?</li></ul>
+</div></div></div></section>
+
+<section class="band" id="methods" style="background:var(--soft)"><div class="in"><h2>2. Data and methods</h2>
+<div class="r"><div><h3>2.1 Sources and tracing</h3>
+<p>Five open datasets<sup><a href="#r1">1</a>–<a href="#r5">5</a></sup> and 24 open-access articles were read cell by cell and stored without changes. Every record keeps its source, table and row, the original study, the licence and a list of quality flags.</p>
+<p>Repeated tests were found by comparing load, geometry and materials, and specimen names when they exist. Chance was measured with decoys: after shifting the loads by a few hundredths of a kilonewton, <span data-n="decoy">2.9</span> false matches appear on average against <span data-n="liu_exact">123</span> real ones.</p>
+<p>Models are compared on the reference joints: unique, bonded on a flat surface, pulled monotonically at room temperature, failed by debonding, traceable and free of major flags.</p></div>
+<div><figure id="f1"><div class="bars" id="b1"></div><figcaption><b>Figure 1.</b> From published joint records to the reference set. Each step keeps the tests that pass the condition.</figcaption></figure>
+<figure id="f2"><div class="key" id="k2"></div><svg class="pt" height="210"></svg><figcaption><b>Figure 2.</b> Unique tests by year of the original study. <span data-n="no_year">217</span> tests have no known year.</figcaption></figure></div></div>
+<div class="r"><div><h3>2.2 Statistical analysis</h3>
+<p>Studies that share specimens are treated as one group, <span data-n="groups">53</span> in the reference set. Exponents come from a mixed-effects model in which each group has its own level, so that they reflect only what changes inside a group. They are checked against series in which one study varies a single variable.</p></div>
+<div><p class="eq"><i>P</i> = <i>C</i><sub>group</sub> · <i>f<sub>c</sub></i><sup> a</sup> · (<i>E<sub>f</sub>t<sub>f</sub></i>)<sup> b</sup> · <i>b<sub>f</sub></i><sup> c</sup> · <i>β<sub>w</sub></i><sup> d</sup> · <i>β<sub>L</sub></i><sup> e</sup> · <i>λ</i><sup> f</sup> · <i>k</i></p>
+<p class="mut"><i>P</i> is the load on one bonded face, <i>f<sub>c</sub></i> the cylinder strength, <i>E<sub>f</sub>t<sub>f</sub></i> the FRP stiffness, <i>b<sub>f</sub></i> its width, and <i>β<sub>w</sub></i> and <i>β<sub>L</sub></i> the width and length factors of Chen and Teng<sup><a href="#r6">6</a></sup>. Two terms are added to theirs: <i>λ</i>, the bond length over the effective one and never below 1, and <i>k</i>, a factor for laminates of 1 mm or more. They lower the Akaike criterion by <span data-n="aic_gain">51</span> points. Prediction is tested with ten folds and ten repetitions, with random folds, with replicates kept together, and with whole groups held out.</p></div></div>
 </div></section>
 
-<style>
-#find{background:light-dark(#15171a,#0e0f10);color:#f3f2ef;--ink:#f3f2ef;--mut:#b3b2ae;--rule:#3a3c3f;--bg:#15171a;--card:#15171a;--acc:#84b9f3;--s0:#7c7c7c;--s1:#338ced;--s2:#e76624;--s3:#00a888;--crack:#ff6a47}
-#find h2{max-width:22ch}
-.fg{display:grid;gap:clamp(36px,5vw,64px) clamp(28px,4vw,56px);grid-template-columns:minmax(0,1fr);margin-top:28px}@media(min-width:900px){.fg{grid-template-columns:repeat(2,minmax(0,1fr))}.wide{grid-column:1/-1}}
-.fg svg{width:100%;display:block;margin-top:10px}.fg p{color:var(--mut);margin:.4em 0}
-.sm{display:grid;gap:22px 28px;grid-template-columns:minmax(0,1fr)}@media(min-width:560px){.sm{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:900px){.sm{grid-template-columns:repeat(3,minmax(0,1fr))}}.sm h4{margin:0;font-size:16px;font-weight:600}.sm svg{margin-top:4px}
-details{margin-top:8px}summary{cursor:pointer;color:var(--acc);min-height:32px}
-</style>
-<section class="band" id="find"><div class="in">
-<h2 data-t="hfind">What the data show once they are cleaned</h2>
-<div class="fg">
-<article class="wide"><h3 data-t="f1h">One load column holds three different loads</h3><p data-t="f1p">The largest beam compilation prints one figure per test without saying what it is. Comparing the control beam with its calculated capacity shows that it is the total load, half of it or a quarter. Each dot is one study.</p><div class="key" id="k1"></div><svg id="c1" height="250"></svg></article>
-<article><h3 data-t="f2h">Machine learning loses its lead on new studies</h3><p data-t="f2p">Share of variance explained (R²) for the 855-test set. With a random split, models see tests from the same study they are asked to predict.</p><div class="key" id="k2"></div><svg id="c2" height="320"></svg></article>
-<article><h3 data-t="f3h">The design model errs study by study</h3><p data-t="f3p">Measured load divided by the Chen and Teng (2001) mean prediction. Each dot is the average of one study with five tests or more.</p><svg id="c3" height="320"></svg></article>
-<article class="wide"><h3 data-t="f4h">What each environment leaves of the bond</h3><p data-t="f4p">Load retained against the reference specimens of the same series. Concrete burnt before bonding gained load, a result of a single article.</p><div class="sm" id="c4"></div></article>
-<article class="wide"><h3 data-t="f5h">The farther the FRP stops from the support, the less of it is used</h3><p data-t="f5p">Plate-end debonding: FRP strain at failure, back-calculated from the failure moment, against the distance from the FRP end to the support.</p><svg id="c5" height="300"></svg></article>
-</div></div></section>
+<section class="band" id="quality"><div class="in"><h2>3. Results</h2>
+<div class="r"><div><h3>3.1 The same tests circulate under several names</h3>
+<p><span data-n="hua">852</span> of the 855 joints of a widely used compilation<sup><a href="#r1">1</a></sup> are also in the larger one from Auckland<sup><a href="#r2">2</a></sup>. For the same test, the two almost always agree on the load and the geometry, but give a different FRP stiffness in <span data-n="dis_K">14</span>% of the cases and a different concrete strength in <span data-n="dis_fc">26</span>%. The usual ratios, 0.80 and 0.83, are those of a cube-to-cylinder conversion made in one file and not in the other.</p>
+<p>The tracing also found:</p>
+<ul class="c"><li>36 double-lap tests that count twice because two papers describe them<sup><a href="#r17">17</a>,<a href="#r18">18</a></sup>; 15 of them appear again in a third paper, with another width and another concrete, and their averages under a fourth name;</li><li>30 rows that are the averages of 90 others listed just above, with an FRP three times as thick; the comparisons leave out both;</li>
+<li>751 of the 3,162 rows announced by one dataset that hold only an author and a number;</li><li>13 loads displaced by one row, and 59 tests entered twice with a strip width that grows 1 mm per row;</li><li>the origin of <span data-n="liu">126</span> of 299 joints published without references<sup><a href="#r5">5</a></sup>.</li></ul></div>
+<div><figure id="f3"><div class="bars" id="b3"></div><figcaption><b>Figure 3.</b> Share of repeated tests for which the two compilations give the same value (<span data-n="pairs">835</span> tests; tolerance 2% for lengths, 6% for stiffness and strength).</figcaption></figure>
+<figure id="f4"><div class="key" id="k4"></div><svg class="pt" height="264"></svg><figcaption><b>Figure 4.</b> The largest beam compilation<sup><a href="#r4">4</a></sup> prints one load per test without saying which. Comparing the control beam with its calculated capacity shows that it is the total load, half of it or a quarter. Each dot is one study.</figcaption></figure></div></div>
 
-<style>
-.q{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-top:18px}.q div{display:grid;grid-template-columns:minmax(0,1fr) 58px;gap:2px 14px;padding:9px 0;border-bottom:1px solid var(--rule)}.q b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}.q i{grid-column:1/-1;height:6px;border-radius:0 4px 4px 0;background:var(--s0)}.q .critical i,.q .major i{background:var(--crack)}
-@media(min-width:900px){.q{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}}
-</style>
-<section class="band"><div class="in"><h2 data-t="hq">Problems found and marked, not hidden</h2><p data-t="pq">Published numbers are never changed. When a value is doubtful the record carries a flag and the harmonised column stays empty. In red, flags that rule a value out or call for a check against the original paper.</p><div class="q" id="ql"></div><div class="act"><button id="qa" data-t="qall">Show all flags</button></div></div></section>
+<div class="r w" id="space"><div><h3>3.2 Most tests share a narrow corner of the possible joints</h3>
+<p>The median reference joint has an FRP <span data-n="med_tf">0.19</span> mm thick bonded over <span data-n="med_L">200</span> mm. Real strengthening is often stiffer and longer. Explore the range below: choose the axes, colour the tests or highlight one study. Touch any dot, here or in the other figures, to open its record and see where the values come from.</p></div>
+<div><figure id="f5"><div class="ctl"><label>Test level<select id="xl"><option value="joints">Joints</option><option value="beams">Beams</option></select></label><label>Records<select id="xq"></select></label><label>Vertical axis<select id="xy"></select></label><label>Horizontal axis<select id="xx"></select></label><label>Colour<select id="xc"></select></label><label>Highlight a study<select id="xs"></select></label></div>
+<div class="key" id="k5"></div><svg class="pt" height="460"></svg><p class="read" id="t5"></p><figcaption><b>Figure 5.</b> Explorer of the database. Loads are per bonded face for joints and total for beams.</figcaption></figure></div></div>
+<div class="r"><div><h3>What is missing</h3><p>Stiff and long strips, like those that strengthen floor diaphragms, are <span data-n="gap_sl">5.1</span>% of the reference joints. Marine conditions are almost absent: only 7 joints were kept in a saline environment, all from one study and under sustained load.</p>
+<p>Reports are incomplete too. Only <span data-n="rep_sp">46</span>% of the unique joints say how the concrete surface was prepared, and <span data-n="rep_ea">66</span>% give the modulus of the adhesive.</p></div>
+<div><figure id="f6"><div class="bars" id="b6"></div><figcaption><b>Figure 6.</b> Share of the reference joints in each region of practical interest, with the number of studies behind it.</figcaption></figure></div></div>
 
-<section class="band" style="background:var(--soft)"><div class="in"><h2 data-t="hs">Sources</h2><p data-t="ps">Two of them, which hold two thirds of the records, only allow non-commercial use.</p><div class="scroll"><table><thead><tr><th data-t="t1">Source</th><th data-t="t2">Records</th><th data-t="t3">Licence</th></tr></thead><tbody id="src"></tbody></table></div></div></section>
+<div class="r" id="controls"><div><h3>3.3 Thick laminates carry less than their stiffness suggests</h3>
+<p>Models based on fracture energy make the load proportional to the square root of the FRP stiffness, and the tests agree: inside a group of studies the exponent is <span data-n="exp_K">0.51</span>. But laminates of 1 mm or more, mostly plates, carry <span data-n="pl_less">14</span>% less (95% interval <span data-n="pl_lo">8</span> to <span data-n="pl_hi">19</span>%) than thinner strips of the same stiffness. The gap is not general. It shows in <span data-n="pl_dn">4</span> of the <span data-n="pl_g">7</span> groups that tested both.</p>
+<p>Concrete strength has an exponent of <span data-n="exp_fc">0.15</span> (<span data-n="exp_fc_lo">0.11</span> to <span data-n="exp_fc_hi">0.19</span>), against 0.25 in the models. Below 35 MPa it reaches <span data-n="exp_fc_weak">0.25</span>; above, it stays at <span data-n="exp_fc_strong">0.15</span>. Uncertain conversions of strength would also lower it. Width acts almost in proportion.</p></div>
+<div><figure id="f7"><div class="ctl"><div class="seg" role="group" aria-label="View"><button id="v7a" aria-pressed="true">Variables</button><button id="v7b" aria-pressed="false">Subsets</button><button id="v7c" aria-pressed="false">Thin and thick</button></div></div><div class="key" id="k7"></div><svg class="pt" height="300"></svg><figcaption id="c7"></figcaption></figure></div></div>
+<div class="r"><div><h3>3.4 Beyond the effective length, load still creeps up</h3>
+<p>Joints shorter than the effective length <i>L<sub>e</sub></i> of Chen and Teng carry less, close to the sine curve of the model. Beyond it, the model predicts a plateau, but the load keeps growing with the <span data-n="exp_x">0.09</span> power of the length (<span data-n="exp_x_lo">0.06</span> to <span data-n="exp_x_hi">0.12</span>), about <span data-n="dbl_L">7</span>% each time it doubles. It rises in <span data-n="grow_up">18</span> of the <span data-n="grow_n">24</span> studies with series that change only the length.</p></div>
+<div><figure id="f8"><svg class="pt" height="320"></svg><figcaption><b>Figure 8.</b> Load divided by the average of the long joints of the same group, against bond length. Black: median and middle half of the tests. Orange: length factor of the model. Values over 2 are drawn at the edge.</figcaption></figure></div></div>
 
-<style>#use{background:var(--ground)}#use .rec p{margin-top:.4em}#use h2+p+h3{margin-top:1.2em}</style>
-<footer class="band" id="use"><div class="in rec"><div><h2 data-t="hu">Using the data</h2><p data-t="pu1">Cite this database and the original studies behind the tests you use. The full set is for non-commercial use, because two of its sources require it. The CC BY 4.0 records are also offered apart, without that condition.</p><h3 data-t="hai">Use of AI</h3><p data-t="pai">The search, the transcription scripts, the code, the analysis and this page were prepared with Claude, an AI model by Anthropic, under the direction of the author, who is responsible for the content.</p></div><div><h3 data-t="hl">Limits</h3><p data-t="pu2">Three more open sets, two from the University of Auckland and one from Karunya University, are located but not yet included. Many sources do not say whether concrete strength is cube or cylinder, nor whether a joint load is per bonded face; those records are flagged. The meaning of a load was often inferred, with the evidence stored in the record.</p></div></div></footer>
+<div class="r w" id="models"><div><h3>3.5 Six models, one scatter</h3>
+<p>Six models that give a mean load were compared<sup><a href="#r6">6</a>–<a href="#r11">11</a></sup>, with the formulas collected by D’Antino and Pellegrino<sup><a href="#r12">12</a></sup>. The average ratio of measured to predicted load goes from <span data-n="m_min">0.68</span> to <span data-n="m_max">1.15</span> depending on the model, but the coefficients of variation stay between <span data-n="cov_min">27</span> and <span data-n="cov_max">35</span>%. The equation proposed in 2023<sup><a href="#r11">11</a></sup> is, algebraically, that of Chen and Teng without its width and length factors (0.452 against 0.427).</p>
+<p>What separates one test from another is mainly who made it. Of the variance of the error, <span data-n="share_between1">66.3</span>% lies between groups of studies, <span data-n="share_fit1">22.7</span>% is misfit inside them and <span data-n="share_rep1">10.9</span>% is the scatter of identical specimens. A perfect formula would remove only the second part.</p></div>
+<div class="two"><figure id="f9"><div class="ctl"><label style="flex-basis:200px">Model<select id="mm"></select></label><label>Colour<select id="mc"><option value="fib">FRP fibre</option><option value="set">Test set-up</option></select></label></div><div class="key" id="k9"></div><svg class="pt" height="380"></svg><p class="read" id="t9"></p><figcaption><b>Figure 9.</b> Measured load against the prediction of the chosen model, reference joints. The line marks equality.</figcaption></figure>
+<figure id="f10"><div class="ctl"><label>Order<select id="mo"><option value="m">By ratio</option><option value="n">By number of tests</option></select></label></div><div class="key" id="k10"></div><svg class="pt" height="380"></svg><p class="read" id="t10"></p><figcaption><b>Figure 10.</b> Measured over predicted load for the same model, study by study: mean and standard deviation of the studies with five joints or more.</figcaption></figure></div></div>
+<div class="r"><div><h3>Design equations are less safe for thick and long strips</h3>
+<p>Two equations were proposed so that 95% of the tests exceed them. Over the whole set, <span data-n="d_ct">6.2</span>% of the joints fall below the one of Chen and Teng, close to the target, but the share rises to <span data-n="d_ct_thick">9.6</span>% for laminates of 1 mm or more and to <span data-n="d_ct_long">11.3</span>% over 300 mm of bond length. The other equation has no length factor and fails in <span data-n="d_z_short">24.9</span>% of the short joints.</p></div>
+<div><figure><div class="scroll"><table id="dt"></table></div><figcaption><b>Table 1.</b> Joints below each design equation, in percent. The target is 5%.</figcaption></figure></div></div>
 
+<div class="r w" id="labs"><div><h3>3.6 Algorithms do not travel to new laboratories</h3>
+<p>With random folds, a model is trained on tests from the same series that it must predict, and it learns the laboratory. When whole groups are held out, the error of gradient boosting goes from <span data-n="gb_rand">11</span> to <span data-n="gb_out">29</span>%. A power law with six exponents (<span data-n="pl_out">22</span>%) and the mechanical model with one factor (<span data-n="ct_out">23</span>%) barely change and end up ahead. The same drop has been reported for shear strengthening<sup><a href="#r14">14</a></sup>.</p></div>
+<div class="two"><figure id="f11"><div class="ctl"><div class="seg" role="group" aria-label="Measure"><button id="v11a" aria-pressed="true">Mean error</button><button id="v11b" aria-pressed="false">R²</button></div></div><div class="key" id="k11"></div><svg class="pt" height="290"></svg><figcaption><b>Figure 11.</b> Performance on the reference joints under three ways of splitting the data.</figcaption></figure>
+<figure id="f12"><div class="key" id="k12"></div><svg class="pt" height="290"></svg><figcaption><b>Figure 12.</b> Error on eight unseen groups as more groups are used for training (median of 80 draws). The mechanical model needs almost no training.</figcaption></figure></div></div>
+<div class="r"><div><h3>One own test is worth more than a larger compilation</h3>
+<p>If the difference is the laboratory, a few tests in it should correct the model. They do. With no local test, the mechanical model misses by <span data-n="own0">29</span>%; with one, by <span data-n="own1">20</span>%; with three, by <span data-n="own3">17</span>%. After five there is little left to gain.</p></div>
+<div><figure id="f13"><svg class="pt" height="240"></svg><figcaption><b>Figure 13.</b> Mean error of the Chen and Teng model on a new group, after correcting it with some of the group’s own tests (<span data-n="own_g">31</span> groups with 12 tests or more).</figcaption></figure></div></div>
+
+<div class="r" id="cases"><div><h3>3.7 Grooves raise the load by half</h3>
+<p>Some joints are bonded over shallow grooves cut in the concrete. Compared with flat joints of the same study and geometry, the median gain is <span data-n="gr_gain">47</span>%, from <span data-n="gr_2">16</span>% with grooves of 2 mm to <span data-n="gr_10">58</span>% with 10 mm. In <span data-n="gr_rup">50</span> of the <span data-n="gr_n">129</span> comparisons the FRP broke, so the real gain is higher.</p></div>
+<div><figure id="f14"><div class="key" id="k14"></div><svg class="pt" height="290"></svg><figcaption><b>Figure 14.</b> Load of grooved joints over that of the matching flat joints, <span data-n="gr_s">6</span> studies. Black: median. Values over 2.4 are drawn at the edge.</figcaption></figure></div></div>
+<div class="r"><div><h3>Fast loading strengthens the joint</h3><p>In three studies, every test loaded faster than the slowest one carried more. At 8 m/s, about a million times the static rate, it was 56 to 82% higher.</p></div>
+<div><figure id="f15"><div class="key" id="k15"></div><svg class="pt" height="280"></svg><figcaption><b>Figure 15.</b> Load over that of the slowest test of the same series, against the ratio of loading rates.</figcaption></figure></div></div>
+<div class="r w"><div><h3>Warm adhesive lets go; burnt concrete still holds</h3><p>A plate tested at 65 °C keeps 59% of its load and at 165 °C, 2%. Concrete that was heated first and strengthened later behaves in the opposite way: in two independent studies the load rose with peaks of 400 °C. Sulfate attack and freeze-thaw take away up to about half of the load.</p></div>
+<div><figure id="f16"><div class="sm" id="s16"></div><figcaption><b>Figure 16.</b> Load retained against the reference specimens of the same series, in percent.</figcaption></figure></div></div>
+
+<div class="r w" id="beams"><div><h3>3.8 A strip on a beam strains twice as much as on a block</h3>
+<p>For <span data-n="bj_n">210</span> beams that failed by cracks in the span, the FRP strain at failure, back-calculated from the bending moment, has a median of <span data-n="bj_ic">2.4</span> times the strain that debonds a joint with the same materials. For that reason design guides give beams a strain limit of their own<sup><a href="#r13">13</a></sup>.</p>
+<p>The margin is lost when debonding starts at the end of the strip. The farther the FRP stops from the support, the less of it is used: <span data-n="cut1">57</span>% of the rupture strain with a gap under 5% of the shear span, <span data-n="cut4">20</span>% over 20%.</p></div>
+<div class="two"><figure id="f17"><div class="key" id="k17"></div><svg class="pt" height="310"></svg><figcaption><b>Figure 17.</b> FRP strain in strengthened beams over the debonding strain of a joint with the same materials (Chen and Teng), against FRP stiffness. Values over 6 are drawn at the edge.</figcaption></figure>
+<figure id="f18"><svg class="pt" height="310"></svg><figcaption><b>Figure 18.</b> Debonding at the end of the strip: share of the rupture strain in use at failure. Black: median of each interval.</figcaption></figure></div></div>
+</div></section>
+
+<section class="band" id="try"><div class="in"><h2>4. Try a joint</h2><p>Set a joint and compare what the models predict with the closest tests of the database. The band is the 90% interval of the refitted law for a laboratory not seen before.</p>
+<div class="r"><div><div class="ctl" id="pre"></div><div class="sl" id="sl"></div></div>
+<div><svg id="plan" height="170" role="img" aria-label="Plan of the joint, to scale"></svg><figure id="f19"><svg class="pt" height="330"></svg><p class="read" id="t19"></p><figcaption><b>Figure 19.</b> Predicted load of the joint and measured load of the eight closest tests. For research only: these are mean predictions without safety factors.</figcaption></figure></div></div></div></section>
+
+<section class="band" id="discussion"><div class="in"><h2>5. Discussion</h2>
+<div class="r"><div><h3>For design</h3></div><div><p>The choice among published models matters less than knowing the laboratory, the surface and the adhesive. A design value based on three to five tests with the real materials removes more uncertainty than a change of formula. Design equations deserve a review for laminates of 1 mm or more and for bonds over 300 mm, where more joints than intended fall below them and where the evidence is thinnest.</p></div></div>
+<div class="r"><div><h3>For data-driven models</h3></div><div><p>An R² near 0.95 with random splitting describes the memory of the model, not its use in practice. Results should be reported with whole studies held out. The error of boosting still falls as groups are added, but with 46 of them it has not reached that of a mechanical model with one factor. Describing the surface and the adhesive may help more than adding similar tests.</p></div></div>
+<div class="r"><div><h3>For the next experiments</h3></div><div><ul class="c"><li>Strips stiffer than 100 kN/mm bonded over more than 300 mm.</li><li>Marine exposure without sustained load, and with it, with references from the same batch.</li><li>Basalt and aramid fibre, with <span data-n="gap_ba">45</span> comparable joints in all.</li><li>The same joint made in several laboratories, to find out what the laboratory changes.</li></ul></div></div>
+<div class="r"><div><h3>Limitations</h3></div><div><ul class="c"><li>Only open sources were searched, and most joints come from one compilation whose original papers were not read again.</li><li>Concrete strength is uncertain: a quarter of the repeated tests differ between compilations.</li><li>Many double-lap loads are assumed to be per bonded face.</li><li>Groups are defined by shared tests or authors, which is not always the same as a laboratory.</li><li>The analysis is observational. It describes associations inside each study, not proven causes.</li></ul></div></div>
+<div class="r"><div><h2>6. Conclusions</h2></div><div><ul class="c"><li>Published compilations repeat one another. Removing repeats and tracing sources is needed before fitting any model.</li><li>The debonding load grows with the square root of FRP stiffness, as models assume, but laminates of 1 mm or more carry <span data-n="pl_less">14</span>% less and concrete strength counts for less than assumed.</li><li>Differences between groups of studies explain about two thirds of the error, whatever the model.</li><li>Machine learning loses its advantage on studies that it has not seen, and a few local tests recover much of the accuracy.</li><li>Stiff, long and marine joints are the largest gaps.</li></ul></div></div>
+</div></section>
+
+<section class="band" id="end"><div class="in"><h2>Data, licence and use of AI</h2>
+<div class="r"><div><h3>Data and code</h3><p>The database, the scripts that rebuild every number and this page are in the repository <a href="https://github.com/ansaesro/frp-debonddb">github.com/ansaesro/frp-debonddb</a>. A DOI will be added with the first release.</p><p id="dl"><a href="data/joints.csv" download>Joints, CSV</a> · <a href="data/beams.csv" download>Beams, CSV</a> · <a href="data/sources.csv" download>Sources, CSV</a></p></div>
+<div><h3>Licence</h3><p>The full set is for non-commercial use (CC BY-NC 4.0), because two sources require it. The records under CC BY 4.0, <span data-n="open_joints">2,939</span> joints and <span data-n="open_beams">277</span> beams, are also offered apart without that condition. Leaving out the rest loses only <span data-n="only_nc">3</span> different joints, but <span data-n="nc_beams">539</span> beams. Cite this work and the original studies behind the tests that you use.</p></div></div>
+<div class="r"><div><h3>Use of AI</h3><p>The literature search, the transcription scripts, the code, the analysis, this page and its first draft were prepared with Claude, an AI model by Anthropic, under the direction of the author, who is responsible for the content.</p></div>
+<div><h3>Quality flags</h3><p>Published numbers are never changed. Doubtful values carry a flag, and the harmonised column stays empty when the meaning of a number could not be shown.</p><details id="fd"><summary>All flags and the records that carry them</summary><div class="scroll"><table id="ft"></table></div></details><details id="sd"><summary>All sources</summary><div class="scroll"><table id="st"></table></div></details></div></div>
+</div></section>
+
+<section class="band" id="refs"><div class="in"><h2>References</h2><ol class="refs">
+<li id="r1">Huang Z, Cheng Y, Zheng S, Sui L, Zhou Y. Data for: Explicit neural network model for FRP-to-concrete interfacial bond strength based on a large database. Mendeley Data, 2020. <a href="https://doi.org/10.17632/hfk9syw9v5.1">10.17632/hfk9syw9v5.1</a></li>
+<li id="r2">Zhang J, Del Rey Castillo E, Rajendran R, Borwankar A. Experimental Database of 3162 Unanchored FRP Bonded Strips/Ties Tests (1994-2024). The University of Auckland, 2026. <a href="https://doi.org/10.17608/k6.auckland.24190647.v6">10.17608/k6.auckland.24190647.v6</a></li>
+<li id="r3">Zhang J, Del Rey Castillo E, Borwankar A. Test Data of 131 Large-Scale and 2501 Collected Unanchored, Isolated Anchored, and Strip-Anchored EB-FRP Systems for RC Axial Tension Strengthening. The University of Auckland, 2026. <a href="https://doi.org/10.17608/k6.auckland.30944225.v5">10.17608/k6.auckland.30944225.v5</a></li>
+<li id="r4">Zhou Y, Wu Y, Huang X, Sui L, Xing F. Data for: Reliability assessment for flexural FRP-strengthened reinforced concrete beams based on importance sampling. Mendeley Data, 2018. <a href="https://doi.org/10.17632/3cfx4vnbym.1">10.17632/3cfx4vnbym.1</a></li>
+<li id="r5">Liu S, Liang W. FRP-Concrete Interface Bond Performance Dataset. Zenodo, 2025. <a href="https://doi.org/10.5281/zenodo.17524080">10.5281/zenodo.17524080</a></li>
+<li id="r6">Chen JF, Teng JG. Anchorage strength models for FRP and steel plates bonded to concrete. Journal of Structural Engineering 2001;127(7):784-791. <a href="https://doi.org/10.1061/(ASCE)0733-9445(2001)127:7(784)">10.1061/(ASCE)0733-9445(2001)127:7(784)</a></li>
+<li id="r7">Lu XZ, Teng JG, Ye LP, Jiang JJ. Bond-slip models for FRP sheets/plates bonded to concrete. Engineering Structures 2005;27:920-937. <a href="https://doi.org/10.1016/j.engstruct.2005.01.014">10.1016/j.engstruct.2005.01.014</a></li>
+<li id="r8">Neubauer U, Rostásy FS. Design aspects of concrete structures strengthened with externally bonded CFRP plates. 7th International Conference on Structural Faults and Repair, Edinburgh, 1997.</li>
+<li id="r9">Dai J, Ueda T, Sato Y. Development of the nonlinear bond stress-slip model of fiber reinforced plastics sheet-concrete interfaces with a simple method. Journal of Composites for Construction 2005;9:52-62. <a href="https://doi.org/10.1061/(ASCE)1090-0268(2005)9:1(52)">10.1061/(ASCE)1090-0268(2005)9:1(52)</a></li>
+<li id="r10">Maeda T, Asano Y, Sato Y, Ueda T, Kakuta Y. A study on bond mechanism of carbon fiber sheet. 3rd International Symposium on Non-Metallic (FRP) Reinforcement for Concrete Structures, 1997.</li>
+<li id="r11">Zhang J, Del Rey Castillo E, Kanitkar R, Borwankar AD, Ramprasath R. Proposed design method for EB-FRP ties debond strain encompassing short/long and thin/thick ties. Manuscript distributed with reference 2, 2023.</li>
+<li id="r12">D’Antino T, Pellegrino C. Bond between FRP composites and concrete: assessment of design procedures and analytical models. Accepted manuscript, <a href="https://re.public.polimi.it/bitstream/11311/975667/5/Bond%20between%20FRP%20composites%20and%20concrete_11311-975667_D%27Antino.pdf">Politecnico di Milano repository</a>. </li>
+<li id="r13">ACI Committee 440. Guide for the design and construction of externally bonded FRP systems for strengthening concrete structures (ACI 440.2R-17). American Concrete Institute, 2017.</li>
+<li id="r14">Rasheed SE, Zainy HA. Cross-database validation and calibrated uncertainty for machine learning models of the shear capacity of FRP-strengthened RC beams. Civil and Environmental Engineering, 2026. <a href="https://doi.org/10.2478/cee-2027-0026">10.2478/cee-2027-0026</a></li>
+<li id="r15">Vincent Sam Jebadurai S, Godson Caleb J, Hemalatha G. A provenance-traced database of fibre-reinforced polymer retrofitting systems for civil engineering structures, extracted from open-access literature. Mendeley Data, 2026. <a href="https://doi.org/10.17632/t4v2rhm5jx.1">10.17632/t4v2rhm5jx.1</a>. Not used here; organised by strengthening configuration.</li>
+<li id="r16">Chen Y, Zhang Y, Li C, Zhou J. Application of XGBoost model optimized by multi-algorithm ensemble in predicting FRP-concrete interfacial bond strength. Materials 2025;18(12):2868. <a href="https://doi.org/10.3390/ma18122868">10.3390/ma18122868</a></li>
+<li id="r17">Nakaba K, Kanakubo T, Furuta T, Yoshizawa H. Bond behavior between fiber-reinforced polymer laminates and concrete. ACI Structural Journal 2001;98(3):359-367. <a href="https://doi.org/10.14359/10224">10.14359/10224</a></li>
+<li id="r18">Kanakubo T, Nakaba K, Furuta T, Yoshizawa H. A proposal of local stress-slippage relationship between fiber sheet and concrete. Concrete Research and Technology 2001;12(1):33-43. <a href="https://doi.org/10.3151/crt1990.12.1_33">10.3151/crt1990.12.1_33</a></li>
+</ol></div></section>
+</main>
+<dialog id="dlg" aria-label="Record"><div class="sheet"><button class="x" id="dx">Close</button><div id="sheet"></div></div></dialog>
+
+<script src="data/results.js"></script>
 <script src="data/db.js"></script>
-<script>
-{
-const $=i=>document.getElementById(i),D=window.FDB,NS='http://www.w3.org/2000/svg';
-const ES={hint:'Toca una cota para llevarla al eje horizontal.',h1:'Ensayos de despegue FRP–hormigón',lede:'Ensayos de adherencia y vigas reforzadas reunidos de bases de datos abiertas y artículos. Cada registro conserva la tabla y la fila de origen, el estudio original y su licencia.',joints:'Juntas',beams:'Vigas',fsrc:'Fuente',fq:'Calidad',yax:'Eje vertical',xax:'Eje horizontal',copy:'Copiar estas filas en CSV',dlj:'Juntas CSV',dlb:'Vigas CSV',hrec:'De dónde sale cada valor',prec:'Toca un punto del gráfico o una fila de la lista.',hlist:'Ensayos a la vista',more:'Ver 15 más',hfind:'Qué muestran los datos una vez depurados',
-f1h:'Una sola columna guarda tres cargas distintas',f1p:'La mayor recopilación de vigas publica una cifra por ensayo sin aclarar qué es. Al comparar la viga de control con su capacidad calculada se ve que es la carga total, la mitad o la cuarta parte. Cada punto es un estudio.',f2h:'El aprendizaje automático pierde su ventaja con estudios nuevos',f2p:'Varianza explicada (R²) en el conjunto de 855 ensayos. Si se reparte al azar, el modelo ya ha visto ensayos del mismo estudio que debe predecir.',f3h:'El modelo de diseño falla estudio a estudio',f3p:'Carga medida entre la predicción media de Chen y Teng (2001). Cada punto es la media de un estudio con cinco ensayos o más.',f4h:'Qué deja cada ambiente de la adherencia',f4p:'Carga conservada respecto a las probetas de referencia de la misma serie. El hormigón quemado antes de pegar ganó carga, resultado de un único artículo.',f5h:'Cuanto más lejos del apoyo acaba el FRP, menos se aprovecha',f5p:'Despegue en el extremo: deformación del FRP en el fallo, calculada a partir del momento de rotura, frente a la distancia del extremo del FRP al apoyo.',
-hq:'Problemas encontrados y señalados, no escondidos',pq:'Los números publicados no se modifican. Si un valor es dudoso, el registro lleva una marca y la columna armonizada queda vacía. En rojo, las marcas que descartan un valor o piden contrastarlo con el artículo original.',qall:'Ver todas las marcas',hs:'Fuentes',ps:'Dos de ellas, que reúnen dos tercios de los registros, solo permiten un uso no comercial.',t1:'Fuente',t2:'Registros',t3:'Licencia',hu:'Uso de los datos',pu1:'Cita esta base y los estudios originales de los ensayos que utilices. El conjunto completo es de uso no comercial, porque dos de sus fuentes lo exigen. Los registros CC BY 4.0 se ofrecen también aparte, sin esa condición.',hai:'Uso de IA',pai:'La búsqueda, los programas de transcripción, el código, el análisis y esta página se han preparado con Claude, un modelo de IA de Anthropic, bajo la dirección de la autora, que responde del contenido.',hl:'Límites',pu2:'Hay tres conjuntos abiertos más, dos de la Universidad de Auckland y uno de la Universidad Karunya, localizados pero aún sin incluir. Muchas fuentes no dicen si la resistencia del hormigón es de cubo o de cilindro, ni si la carga de una junta es por cara adherida; esos registros van marcados. El significado de una carga se ha deducido a menudo, y la prueba se guarda en el registro.'};
-const EN={};document.querySelectorAll('[data-t]').forEach(e=>EN[e.dataset.t]=e.textContent);
-let es=/^(es|ca)/.test(navigator.language||'');try{const s=localStorage.getItem('fdb-lang');if(s)es=s==='es'}catch(e){}
-const t=(a,b)=>es?b:a;
-// variables: [english, spanish, unit, log axis]
-const V={joints:{Lb:['Bond length','Longitud adherida','mm',0],bf:['FRP width','Ancho del FRP','mm',0],bc:['Block width','Ancho del bloque','mm',0],fc:['Concrete strength','Resistencia del hormigón','MPa',0],Ef:['FRP modulus','Módulo del FRP','GPa',0],tf:['FRP thickness','Espesor del FRP','mm',1],Kf:['FRP stiffness Ef·tf','Rigidez del FRP Ef·tf','kN/mm',1],P:['Load per face','Carga por cara','kN',1],eps:['FRP strain at failure','Deformación del FRP en el fallo','%',1],ct:['Load ÷ Chen & Teng 2001','Carga ÷ Chen y Teng 2001','',0],Gf:['Fracture energy','Energía de fractura','N/mm',0],tau:['Peak bond stress','Tensión de adherencia máxima','MPa',0]},
-beams:{cut:['FRP end to support','Extremo del FRP al apoyo','% a',0],a:['Shear span','Luz de cortante','mm',0],L:['Span','Luz','mm',0],b:['Beam width','Ancho de la viga','mm',0],h:['Beam depth','Canto de la viga','mm',0],As:['Tension steel','Acero de tracción','mm²',0],fc:['Concrete strength','Resistencia del hormigón','MPa',0],bf:['FRP width','Ancho del FRP','mm',0],Kf:['FRP stiffness Ef·tf','Rigidez del FRP Ef·tf','kN/mm',1],P:['Total load','Carga total','kN',1],M:['Failure moment','Momento de rotura','kN·m',1],use:['FRP strain used','Deformación del FRP usada','% r',0],gain:['Strength gain','Ganancia de resistencia','%',0]}};
-const DIM={joints:[['Lb',46,8,'Lb'],['bf',12,31,'bf'],['bc',84,86,'bc'],['tf',27,47,'tf'],['Kf',61,34,'Ef·tf'],['fc',34,78,'fc'],['P',92,18,'P']],beams:[['P',50,7,'P'],['fc',50,27,'fc'],['a',22,45,'a'],['cut',14,63,'cut'],['L',52,55,'L'],['Kf',77,46,'Ef·tf'],['b',74,62,'b'],['h',91,78,'h'],['As',55,85,'As'],['bf',74,97,'bf']]};
-const G={joints:{lab:['Conditions','Condiciones'],of:r=>r.expo==='none'?0:1,names:[['Reference','Referencia'],['Exposed, heated or fatigued','Con exposición, calor o fatiga']],col:['--s1','--s2']},
-beams:{lab:['Failure','Fallo'],of:r=>r.fail==='IC'?0:/^(PE|PEI|CCS|CDC)$/.test(r.fail)?1:r.fail==='FR'?2:3,names:[['Intermediate crack','Fisura intermedia'],['Plate end','Extremo del FRP'],['FRP rupture','Rotura del FRP'],['Other or control','Otros o control']],col:['--s1','--s2','--s3','--s0']}};
-const EX={'none':'referencia','freeze-thaw':'hielo-deshielo','sulfate wet-dry':'sulfato, humedad-secado','fire-damaged concrete':'hormigón dañado por fuego','corroded reinforcement':'armadura corroída','service temperature':'temperatura de servicio','natural outdoor (subtropical)':'exterior, subtropical','thermal cycles (air)':'ciclos térmicos (aire)','thermal cycles (water)':'ciclos térmicos (agua)','fatigue':'fatiga'};
-// rebuild rows from the column arrays
-const SEV=Object.fromEntries(D.flags.map(f=>[f[0],{info:0,minor:1,major:2,critical:3}[f[1]]]));
-const R={};for(const lv of ['joints','beams']){const c=D[lv],k=Object.keys(c),n=(c.id.i).length;R[lv]=Array.from({length:n},(_,i)=>{const o={};for(const x of k)o[x]=c[x].d?c[x].d[c[x].i[i]]:c[x][i];o.g=G[lv].of(o);o.bad=o.flags.split(';').some(f=>SEV[f]>1);return o})}
-const SRC=Object.fromEntries(D.sources.map(s=>[s[0],s]));
-const short=s=>{let a=SRC[s][1].split(';')[0].split(',')[0].trim();if(/\s[A-Z]+$/.test(a))a=a.replace(/\s[A-Z]+$/,'');return a+' '+SRC[s][2]};
-let lv='joints',AX={joints:['Kf','eps'],beams:['cut','use']},view=[],shown=12,cur=null,allq=false;
-const el=(p,n,a={},s)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(s!=null)e.textContent=s;p&&p.appendChild(e);return e};
-const h=(n,a={},...c)=>{const e=document.createElement(n);for(const k in a)k==='class'?e.className=a[k]:e.setAttribute(k,a[k]);e.append(...c);return e};
-const css=v=>`var(${v})`,f3=x=>x==null?'–':(Math.abs(x)>=1000?Math.round(x).toLocaleString('en'):String(+(+x).toPrecision(3)));
-const name=k=>{const v=V[lv][k];return v[es?1:0]+(v[2]?` (${v[2]==='% a'?t('% of shear span','% de la luz de cortante'):v[2]==='% r'?t('% of rupture','% de la rotura'):v[2]})`:'')};
-const tip=(e,b,s)=>{const T=$('tip');if(!e){T.style.opacity=0;return}T.replaceChildren(h('b',{},b),s);T.style.opacity=1;const w=T.offsetWidth,H=T.offsetHeight;T.style.left=Math.max(8,Math.min(innerWidth-w-8,e.clientX+14))+'px';T.style.top=(e.clientY-H-14<4?e.clientY+18:e.clientY-H-14)+'px'};
-const ticks=(a,b,n)=>{const s=(b-a)/n,p=10**Math.floor(Math.log10(s)),q=s/p,st=(q<1.5?1:q<3.5?2:q<7.5?5:10)*p,o=[];for(let x=Math.ceil(a/st)*st;x<=b+st*1e-6;x+=st)o.push(+x.toPrecision(12));return o};
-const lticks=(a,b)=>{const o=[];for(let d=Math.floor(Math.log10(a));d<=Math.ceil(Math.log10(b));d++)for(const m of [1,2,5]){const x=m*10**d;if(x>=a*.999&&x<=b*1.001)o.push(x)}return o};
-const axis=(a,b,p,q,log,n)=>{if(!(b>a)){a=a*.9;b=b*1.1+1e-6}const f=log?x=>p+(Math.log(x/a)/Math.log(b/a))*(q-p):x=>p+(x-a)/(b-a)*(q-p);f.t=log?lticks(a,b):ticks(a,b,n);while(f.t.length>n+2)f.t=f.t.filter((_,i)=>i%2===0);return f};
-const near=(svg,pts,cb)=>{const m=e=>{const r=svg.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let b=null,d=900;for(const p of pts){const q=(p[0]-x)**2+(p[1]-y)**2;if(q<d){d=q;b=p}}return b};svg.onpointermove=e=>cb(m(e),e,0);svg.onpointerdown=e=>cb(m(e),e,1);svg.onpointerleave=()=>cb(null,null,0)};
-
-function joint(s){ // concrete block, strip and debonding crack
-const g=el(s,'g');el(g,'path',{d:'M36 300 40 296H470L540 226 548 232 476 306H40Z',fill:'#000',opacity:.16});
-el(g,'path',{d:'M40 150H470V296H40Z',fill:'light-dark(#a9a6a0,#4a4a48)'});el(g,'path',{d:'M40 150 110 80H540L470 150Z',fill:'light-dark(#c3c0ba,#5c5c59)'});el(g,'path',{d:'M470 150 540 80V226L470 296Z',fill:'light-dark(#8d8a84,#3a3a39)'});
-for(const [x,y,r] of [[90,200,9],[150,262,6],[215,188,7],[288,250,10],[352,196,6],[410,262,8],[440,186,5],[120,235,4],[330,280,5],[250,225,4]])el(g,'ellipse',{cx:x,cy:y,rx:r*1.35,ry:r,fill:'light-dark(#928f89,#5b5b58)'});
-el(g,'path',{d:'M116 132 152 96H410C450 96 480 88 512 84H640L604 120H476C445 123 420 132 380 132Z',fill:'#17181a'});el(g,'path',{d:'M116 132H380C420 132 445 123 476 120H604V127H478C447 130 422 138 380 138H116Z',fill:'#000'});
-for(let i=0;i<5;i++)el(g,'path',{d:`M${124+i*6} ${124-i*6}H${388+i*6}`,stroke:'#3b3d40','stroke-width':1.2});
-el(g,'path',{d:'M380 138C424 138 448 131 478 128L472 143 452 138 436 144 418 139 402 143Z',fill:'var(--crack)'});
-el(g,'path',{d:'M612 101H684M668 90 686 101 668 112',stroke:'var(--ink)','stroke-width':4,fill:'none'});
-const l=(d)=>el(g,'path',{d,stroke:'var(--ink)','stroke-width':1.4,fill:'none'});l('M152 36H506M152 28V90M506 28V76');l('M104 130 140 94');l('M560 228 490 298');l('M190 138V166')}
-function beam(s){const g=el(s,'g'),l=d=>el(g,'path',{d,stroke:'var(--ink)','stroke-width':1.4,fill:'none'});
-el(g,'path',{d:'M30 70H670V142H30Z',fill:'light-dark(#b4b1ab,#50504e)'});el(g,'path',{d:'M30 122H670V142H30Z',fill:'light-dark(#a29f99,#434341)'});
-el(g,'path',{d:'M64 146 50 172H78ZM636 146 622 172H650Z',fill:'var(--ink)'});
-el(g,'path',{d:'M250 142C246 128 254 118 249 100M290 142C296 124 288 112 292 96M340 142C336 126 344 114 340 98M400 142C396 128 404 116 400 100M440 142C446 128 438 120 442 108M212 142C222 130 226 124 232 114',stroke:'var(--crack)','stroke-width':2.2,fill:'none'});
-el(g,'path',{d:'M108 142H590V149H108Z',fill:'#111'});el(g,'path',{d:'M108 142H214L200 146 176 143 150 147 128 143Z',fill:'var(--crack)'});
-for(const x of [232,468])el(g,'path',{d:`M${x} 14V62M${x-9} 48 ${x} 66 ${x+9} 48`,stroke:'var(--ink)','stroke-width':4,fill:'none'});
-l('M64 178V206M232 74V206M64 190H232');l('M108 152V262M64 206V262M64 250H108');l('M636 178V240M64 232H636');l('M556 150 544 180');
-el(g,'path',{d:'M452 282H584V384H452Z',fill:'light-dark(#b4b1ab,#50504e)'});el(g,'path',{d:'M466 384H570V392H466Z',fill:'#111'});for(const x of [476,518,560])el(g,'circle',{cx:x,cy:364,r:8,fill:'var(--ink)'});
-l('M452 268H584M452 262V276M584 262V276');l('M602 282V384M596 282H610M596 384H610');l('M414 362H468')}
-function specimen(){const b=$('spec');b.replaceChildren();const s=el(b,'svg',{viewBox:lv==='joints'?'0 0 700 320':'0 0 700 420','aria-hidden':'true'});(lv==='joints'?joint:beam)(s);
-for(const [k,x,y,l] of DIM[lv]){const q=h('button',{class:'dim'+(AX[lv][1]===k?' y':''),style:`left:${x}%;top:${y}%`,'aria-pressed':AX[lv][0]===k,'aria-label':name(k),title:name(k)},l==='cut'?t('to support','al apoyo'):l);q.onclick=()=>{if(AX[lv][1]===k)AX[lv][1]=AX[lv][0];AX[lv][0]=k;axes();specimen();draw()};b.append(q)}}
-
-function axes(){for(const [id,i] of [['sx',0],['sy',1]])$(id).replaceChildren(...Object.keys(V[lv]).map(k=>{const o=h('option',{value:k},name(k));o.selected=AX[lv][i]===k;return o}))}
-function filters(){const S=[...new Set(R[lv].map(r=>r.src))],keep=$('fsrc').value,kg=$('fgr').value,kq=$('fq').value||'2';
-const opt=(id,a,k)=>{$(id).replaceChildren(...a.map(([v,x])=>h('option',{value:v},x)));if(a.some(z=>z[0]===k))$(id).value=k};
-opt('fsrc',[['',t('All','Todas')],...S.map(s=>[s,short(s)])],keep);
-const gs=lv==='joints'?[...new Set(R.joints.map(r=>r.expo))].map(e=>[e,es?EX[e]:e==='none'?'reference':e]):G.beams.names.map((n,i)=>[String(i),n[es?1:0]]);opt('fgr',[['',t('All','Todos')],...gs],kg);$('fgl').textContent=G[lv].lab[es?1:0];
-opt('fq',[['0',t('All records','Todos')],['1',t('Unique tests','Ensayos únicos')],['2',t('Unique, reliable','Únicos y fiables')]],kq)}
-function pick(){const s=$('fsrc').value,g=$('fgr').value,q=+$('fq').value;view=R[lv].filter(r=>(!s||r.src===s)&&(!g||(lv==='joints'?r.expo===g:r.g===+g))&&(q<1||r.uniq)&&(q<2||!r.bad))}
-function draw(){const s=$('sc'),W=s.clientWidth,H=s.clientHeight,[kx,ky]=AX[lv];s.replaceChildren();const lx=V[lv][kx][3],ly=V[lv][ky][3],ok=(v,l)=>v!=null&&(!l||v>0),P=view.filter(r=>ok(r[kx],lx)&&ok(r[ky],ly));
-$('key').replaceChildren(...G[lv].names.map((n,i)=>[n,i]).filter(([,i])=>P.some(r=>r.g===i)).map(([n,i])=>h('span',{},h('i',{style:`background:${css(G[lv].col[i])}`}),n[es?1:0])));
-$('cnt').textContent=t(`${view.length.toLocaleString('en')} of ${R[lv].length.toLocaleString('en')} records, ${P.length.toLocaleString('en')} with both values`,`${view.length} de ${R[lv].length} registros, ${P.length} con los dos valores`);
-if(!P.length){el(s,'text',{x:W/2,y:H/2,'text-anchor':'middle'},t('No test has both values. Change an axis or a filter.','Ningún ensayo tiene los dos valores. Cambia un eje o un filtro.'));near(s,[],()=>{});return}
-const ext=(k,l)=>{const v=P.map(r=>r[k]);let a=Math.min(...v),b=Math.max(...v);return l?[a*.88,b*1.12]:[Math.min(0,a),b*1.05]};
-const [ax,bx]=ext(kx,lx),[ay,by]=ext(ky,ly),X=axis(ax,bx,46,W-10,lx,W<420?5:8),Y=axis(ay,by,H-40,12,ly,6);
-for(const v of Y.t){el(s,'path',{d:`M46 ${Y(v)}H${W-10}`,stroke:'var(--rule)'});el(s,'text',{x:40,y:Y(v)+4,'text-anchor':'end'},f3(v))}
-for(const v of X.t)el(s,'text',{x:X(v),y:H-22,'text-anchor':'middle'},f3(v));el(s,'text',{x:(W+36)/2,y:H-4,'text-anchor':'middle',class:'ink'},name(kx));
-const pts=P.map(r=>[X(r[kx]),Y(r[ky]),r]);for(const i of [3,0,1,2]){const d=pts.filter(p=>p[2].g===i).map(p=>`M${(p[0]-3.6).toFixed(1)} ${p[1].toFixed(1)}a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0-7.2 0`).join('');if(d)el(s,'path',{d,fill:css(G[lv].col[i]),'fill-opacity':.6})}
-const ring=el(s,'circle',{r:8,fill:'none',stroke:'var(--ink)','stroke-width':2.4,visibility:'hidden'}),put=p=>{if(!p){ring.setAttribute('visibility','hidden');return}ring.setAttribute('cx',p[0]);ring.setAttribute('cy',p[1]);ring.setAttribute('visibility','visible')};
-const here=()=>pts.find(p=>p[2]===cur);put(here());
-near(s,pts,(p,e,click)=>{if(!p){tip();put(here());return}put(p);tip(e,`${f3(p[2][ky])} · ${f3(p[2][kx])}`,`${D.studies[p[2].st][0]}, ${p[2].specimen}`);if(click){cur=p[2];sheet();list()}})}
-function list(){const [kx,ky]=AX[lv];$('rh').replaceChildren(...[t('Study','Estudio'),t('Specimen','Probeta'),V[lv][kx][es?1:0],V[lv][ky][es?1:0]].map(x=>h('th',{},x)));
-$('rows').replaceChildren(...view.slice(0,shown).map(r=>{const q=h('tr',{tabindex:0,'aria-selected':r===cur},h('td',{},D.studies[r.st][0]),h('td',{},r.specimen),h('td',{},f3(r[kx])),h('td',{},f3(r[ky])));q.onclick=()=>{cur=r;sheet();list();draw();$('sheet').scrollIntoView({block:'nearest'})};q.onkeydown=e=>{if(e.key==='Enter')q.onclick()};return q}));$('more').hidden=shown>=view.length}
-const doi=d=>d?d.split(';').flatMap((x,i)=>[i?' · ':'',h('a',{href:'https://doi.org/'+x},x)]):[t('no DOI found','sin DOI localizado')];
-function sheet(){const r=cur;if(!r)return;const s=SRC[r.src],st=D.studies[r.st],b=$('sheet');b.replaceChildren(h('h3',{},r.id));
-const keys=lv==='joints'?['fc','bc','Ef','tf','bf','Lb','P','eps','ct']:['fc','b','h','As','a','Kf','bf','P','M','use'];
-b.append(h('div',{class:'vals'},...keys.filter(k=>r[k]!=null).map(k=>h('div',{},h('b',{},f3(r[k])),h('span',{},name(k))))));
-const li=(a,...c)=>h('li',{},h('span',{},a),...c),T=[li(t('Original study','Estudio original'),`${st[0]}${st[1]?'. '+st[1]:''} `,...doi(st[2])),li(t('Taken from','Tomado de'),`${short(r.src)}, ${r.tab}, ${t('row','fila')} ${r.row} `,...doi(s[5])),li(t('Printed load','Carga publicada'),r.Prep!=null?`${r.Prep} kN: ${r.basis||t('not stated','sin aclarar')}${r.grade?` (${t('evidence grade','grado de evidencia')} ${r.grade})`:''}`:t('not printed','no publicada'))];
-if(r.dup)T.push(li(t('Same test also in','El mismo ensayo está en'),R[lv].filter(x=>x.dup===r.dup&&x!==r).map(x=>x.id).join(', ')));T.push(li(t('Licence','Licencia'),r.licence));if(r.notes)T.push(li(t('Notes','Notas'),r.notes));b.append(h('ul',{class:'trail'},...T));
-const F=r.flags.split(';').filter(Boolean).map(f=>D.flags.find(x=>x[0]===f)).sort((a,c)=>SEV[c[0]]-SEV[a[0]]);if(F.length)b.append(h('ul',{class:'fl'},...F.map(f=>h('li',{class:f[1]},es?f[3]:f[2]))))}
-
-const LG=(id,a)=>$(id).replaceChildren(...a.map(([c,x])=>h('span',{},h('i',{style:`background:${css(c)}`}),x)));
-function c1(){const s=$('c1'),W=s.clientWidth,H=250,l=W<560?66:150;s.replaceChildren();const X=axis(0,2.4,l,W-12,0,6),col=['--s1','--s2','--s3','--s0'],m=[t('total load','carga total'),t('half','la mitad'),t('a quarter','la cuarta parte'),t('not resolved','sin resolver')];LG('k1',col.map((c,i)=>[c,m[i]]));
-const Y=[0,58,128,198],n=['',t('flexural failure','fallo por flexión'),t('crack debonding','despegue por fisura'),t('end debonding','despegue en extremo')];
-for(const [v,x] of [[.25,'¼'],[.5,'½'],[1,t('total','total')]]){el(s,'path',{d:`M${X(v)} 26V222`,stroke:'var(--mut)','stroke-dasharray':'6 4','stroke-width':1.5});el(s,'text',{x:X(v),y:18,'text-anchor':'middle'},x)}
-for(const i of [1,2,3]){el(s,'text',{x:0,y:Y[i]-(W<560?0:2),class:'ink'},t('Table ','Tabla ')+i);if(W>=560)el(s,'text',{x:0,y:Y[i]+15},n[i])}
-const pts=[],seen={};for(const d of [...D.find.load].sort((a,b)=>b[2]-a[2])){const k=d[0]+'|'+Math.round(d[1]*25),j=seen[k]=(seen[k]||0)+1,y=Y[d[0]]+(j%2?-1:1)*Math.floor(j/2)*11,x=X(d[1]);el(s,'circle',{cx:x,cy:y,r:4+Math.sqrt(d[2]),fill:css(col[d[3]]),stroke:'var(--bg)','stroke-width':1.6});pts.push([x,y,d])}
-for(const v of [0,.5,1,1.5,2])el(s,'text',{x:X(v),y:240,'text-anchor':'middle'},v);near(s,pts,(p,e)=>p?tip(e,f3(p[2][1]),`${p[2][4]}: ${p[2][2]} ${t('beams','vigas')}, ${m[p[2][3]]}`):tip())}
-function c2(){const s=$('c2'),W=s.clientWidth,H=320,sc=['As published, random split','Duplicates removed, random split','Replicates kept together','Whole studies held out'],lb=es?[['al azar'],['sin','duplicados'],['réplicas','juntas'],['estudios','nuevos']]:[['random'],['without','duplicates'],['replicates','together'],['new','studies']],M=[['Gradient boosting','--s1'],['Random forest','--s2'],['Power law','--s3']],nm={'Gradient boosting':t('Gradient boosting','Potenciación de gradiente'),'Random forest':t('Random forest','Bosque aleatorio'),'Power law':t('Power law','Ley potencial')};s.replaceChildren();
-const get=(a,m)=>D.find.cv.find(r=>r[0]===a&&r[1]===m)[2],X=i=>54+i*(W-104)/3,Y=axis(.6,1,H-48,14,0,4);LG('k2',M.map(([m,c])=>[c,nm[m]]));for(const v of [.6,.7,.8,.9,1]){el(s,'path',{d:`M36 ${Y(v)}H${W-4}`,stroke:'var(--rule)'});el(s,'text',{x:30,y:Y(v)+4,'text-anchor':'end'},v.toFixed(1))}
-sc.forEach((a,i)=>lb[i].forEach((x,j)=>el(s,'text',{x:X(i),y:H-26+j*16,'text-anchor':'middle',class:'ink'},x)));const c=get(sc[3],'Chen & Teng 2001 (rescaled)');el(s,'path',{d:`M36 ${Y(c)}H${W-4}`,stroke:'var(--mut)','stroke-dasharray':'6 4','stroke-width':1.5});el(s,'text',{x:42,y:Y(c)+17},`Chen & Teng 2001: ${c.toFixed(2)}`);
-const pts=[];for(const [m,k] of M){const v=sc.map(a=>get(a,m));el(s,'path',{d:'M'+v.map((y,i)=>`${X(i)} ${Y(y)}`).join('L'),stroke:css(k),'stroke-width':2,fill:'none'});v.forEach((y,i)=>{el(s,'circle',{cx:X(i),cy:Y(y),r:5.5,fill:css(k),stroke:'var(--bg)','stroke-width':2});pts.push([X(i),Y(y),m,y])})}
-el(s,'text',{x:X(0),y:Y(get(sc[0],'Gradient boosting'))-12,'text-anchor':'middle',class:'ink'},get(sc[0],'Gradient boosting').toFixed(2));el(s,'text',{x:X(3)+12,y:Y(get(sc[3],'Random forest'))+14,class:'ink'},get(sc[3],'Random forest').toFixed(2));near(s,pts,(p,e)=>p?tip(e,p[3].toFixed(2),nm[p[2]]):tip())}
-function c3(){const s=$('c3'),W=s.clientWidth,H=320,B=D.find.bias;s.replaceChildren();const X=axis(.7,2.15,14,W-14,0,6),pts=[],by=170;el(s,'path',{d:`M${X(1)} 30V244`,stroke:'var(--mut)','stroke-dasharray':'6 4','stroke-width':1.5});el(s,'text',{x:X(1),y:20,'text-anchor':'middle'},t('exact','exacto'));
-const on=[];for(const b of [...B].sort((a,c)=>c[1]-a[1])){const r=4+Math.sqrt(b[1])*.95,x=X(b[2]);let y=by,k=0;while(on.some(o=>(o[0]-x)**2+(o[1]-y)**2<(o[2]+r+1.5)**2)){k++;y=by+(k%2?-1:1)*Math.ceil(k/2)*4}on.push([x,y,r]);el(s,'circle',{cx:x,cy:y,r,fill:'var(--s1)',stroke:'var(--bg)','stroke-width':1.5});pts.push([x,y,b])}
-for(const v of [.75,1,1.25,1.5,1.75,2])el(s,'text',{x:X(v),y:284,'text-anchor':'middle'},v);el(s,'text',{x:W/2,y:308,'text-anchor':'middle'},t('dot size: number of tests','tamaño: número de ensayos'));const a=B[0],z=B[B.length-1],pa=pts.find(p=>p[2]===a),pz=pts.find(p=>p[2]===z);for(const [q,v] of [[pa,a],[pz,z]]){el(s,'path',{d:`M${q[0]} ${q[1]+9}V244`,stroke:'var(--mut)'});el(s,'text',{x:q[0],y:259,'text-anchor':'middle',class:'ink','font-weight':600},v[2].toFixed(2))}near(s,pts,(p,e)=>p?tip(e,p[2][2].toFixed(2),`${p[2][0]}, ${p[2][1]} ${t('tests','ensayos')}`):tip())}
-const EL={'Freeze-thaw (cycles)':'Hielo-deshielo (ciclos)','Sulfate wet-dry (days)':'Sulfato, humedad-secado (días)','Outdoor, subtropical (days)':'Exterior subtropical (días)','Service temperature (°C)':'Temperatura de servicio (°C)','Steel corrosion (% mass loss)':'Corrosión del acero (% de masa)','Fire-damaged concrete (peak °C)':'Hormigón quemado (°C máx.)'};
-function c4(){const b=$('c4');b.replaceChildren();const E=[...new Set(D.find.env.map(r=>r[0]))].map(e=>{const x=h('div',{},h('h4',{},es?EL[e]:e));b.append(x);return [e,el(x,'svg',{height:170})]});for(const [e,s] of E){const d=D.find.env.filter(r=>r[0]===e),W=s.clientWidth||230,X=axis(Math.min(...d.map(r=>r[2])),Math.max(...d.map(r=>r[2])),40,W-12,0,4),Y=axis(0,175,144,8,0,4),pts=[];for(const v of [0,50,100,150]){el(s,'path',{d:`M34 ${Y(v)}H${W}`,stroke:'var(--rule)'});el(s,'text',{x:28,y:Y(v)+4,'text-anchor':'end'},v)}el(s,'path',{d:`M34 ${Y(100)}H${W}`,stroke:'var(--mut)','stroke-dasharray':'6 4','stroke-width':1.5});for(const v of X.t)el(s,'text',{x:X(v),y:163,'text-anchor':'middle'},v);
-for(const n of [...new Set(d.map(r=>r[1]))]){const q=d.filter(r=>r[1]===n);el(s,'path',{d:'M'+q.map(r=>`${X(r[2])} ${Y(r[3])}`).join('L'),stroke:'var(--s1)','stroke-width':2,'stroke-opacity':.55,fill:'none'});for(const r of q){el(s,'circle',{cx:X(r[2]),cy:Y(r[3]),r:4,fill:'var(--s1)',stroke:'var(--bg)','stroke-width':1.4});pts.push([X(r[2]),Y(r[3]),r])}}near(s,pts,(p,ev)=>p?tip(ev,Math.round(p[2][3])+' %',`${p[2][1]}, ${t('level','nivel')} ${p[2][2]}`):tip())}}
-function c5(){const s=$('c5'),W=s.clientWidth,H=300,X=axis(0,55,42,W-10,0,6),Y=axis(0,112,H-44,10,0,5);s.replaceChildren();for(const v of [0,25,50,75,100]){el(s,'path',{d:`M42 ${Y(v)}H${W-10}`,stroke:'var(--rule)'});el(s,'text',{x:36,y:Y(v)+4,'text-anchor':'end'},v+'%')}for(const v of [0,10,20,30,40,50])el(s,'text',{x:X(v),y:H-26,'text-anchor':'middle'},v+'%');el(s,'text',{x:(W+30)/2,y:H-6,'text-anchor':'middle'},t('gap, % of shear span','distancia, % de la luz de cortante'));
-const pts=D.find.cut.filter(c=>c[0]<=55).map(c=>[X(c[0]),Y(c[1]),c]);for(const p of pts)el(s,'circle',{cx:p[0],cy:p[1],r:4.5,fill:'var(--s2)','fill-opacity':.75,stroke:'var(--bg)','stroke-width':1});
-const md=D.key.beam_strain.cutoff,E=[[0,5,'0-5 %'],[5,10,'5-10 %'],[10,20,'10-20 %'],[20,55,'> 20 %']];for(const [a,b,k] of E){el(s,'path',{d:`M${X(a)+2} ${Y(md[k]*100)}H${X(b)-2}`,stroke:'var(--ink)','stroke-width':3});el(s,'text',{x:X((a+b)/2),y:Y(md[k]*100)-8,'text-anchor':'middle',class:'ink','font-weight':600,stroke:'var(--bg)','stroke-width':4,'paint-order':'stroke'},(k==='> 20 %'?t('median ','mediana '):'')+Math.round(md[k]*100)+'%')}near(s,pts,(p,e)=>p?tip(e,Math.round(p[2][1])+'% · '+Math.round(p[2][0])+'%',p[2][2]):tip())}
-function qual(){const o={critical:0,major:1,minor:2,info:3},F=[...D.flags].filter(f=>f[4]>0&&(allq||o[f[1]]<2)).sort((a,b)=>o[a[1]]-o[b[1]]||b[4]-a[4]).slice(0,allq?99:18),m=Math.max(...F.map(f=>f[4]));$('ql').replaceChildren(...F.map(f=>h('div',{class:f[1]},h('span',{},(es?f[3]:f[2]).replace(/ %/g,'\u00a0%')),h('b',{},f[4].toLocaleString('en')),h('i',{style:`width:${Math.max(.6,100*f[4]/m)}%`}))));$('qa').hidden=allq}
-function srcs(){$('src').replaceChildren(...[...D.sources].sort((a,b)=>b[7]-a[7]).map(s=>h('tr',{},h('td',{},h('b',{},short(s[0])),'. '+s[3]+'. '+s[4]+'. ',h('a',{href:'https://doi.org/'+s[5]},s[5])),h('td',{style:'white-space:nowrap'},s[7]+' '+(s[8]==='joint'?t('joints','juntas'):t('beams','vigas'))),h('td',{style:'white-space:nowrap'},s[6].replaceAll('-',' ').replace('CC ','CC-').replace('BY NC','BY-NC')))))}
-function find(){c1();c2();c3();c4();c5()}
-function lang(){document.documentElement.lang=es?'es':'en';document.querySelectorAll('[data-t]').forEach(e=>{const k=e.dataset.t;e.textContent=es?ES[k]:EN[k]});$('en').setAttribute('aria-pressed',!es);$('es').setAttribute('aria-pressed',es);filters();axes();specimen();draw();list();sheet();find();qual();srcs()}
-function level(x){lv=x;$('lvJ').setAttribute('aria-pressed',x==='joints');$('lvB').setAttribute('aria-pressed',x==='beams');$('fsrc').value='';$('fgr').value='';filters();pick();shown=12;cur=R[lv].find(r=>r.id===(x==='joints'?'J-SOA19-006':'B-ZHO18C-124'))||view[0];axes();specimen();draw();list();sheet()}
-$('lvJ').onclick=()=>level('joints');$('lvB').onclick=()=>level('beams');
-for(const i of ['fsrc','fgr','fq'])$(i).onchange=()=>{pick();shown=12;draw();list()};
-$('sx').onchange=e=>{AX[lv][0]=e.target.value;specimen();draw();list()};$('sy').onchange=e=>{AX[lv][1]=e.target.value;specimen();draw();list()};
-$('more').onclick=()=>{shown+=15;list()};$('qa').onclick=()=>{allq=true;qual()};
-$('en').onclick=()=>{es=false;try{localStorage.setItem('fdb-lang','en')}catch(e){}lang()};$('es').onclick=()=>{es=true;try{localStorage.setItem('fdb-lang','es')}catch(e){}lang()};
-$('cp').onclick=async()=>{const k=Object.keys(D[lv]),q=v=>v==null?'':/[",\n]/.test(v)?'"'+String(v).replace(/"/g,'""')+'"':v,c=[k.join(','),...view.map(r=>k.map(x=>q(r[x])).join(','))].join('\n');try{await navigator.clipboard.writeText(c);$('cp').textContent=t('Copied','Copiado')+` (${view.length})`}catch(e){$('cp').textContent=t('Copy blocked by the browser','El navegador bloquea la copia')}setTimeout(()=>{$('cp').textContent=es?ES.copy:EN.copy},2500)};
-if(self!==top)$('dl').hidden=true; // framed previews block downloads
-level('joints');lang();const ro=new ResizeObserver(()=>{draw();find()});ro.observe($('sc'));ro.observe($('c1'));document.fonts&&document.fonts.ready.then(()=>{draw();find()});
-}
-</script>
+<script src="app.js"></script>
 </body>
 </html>

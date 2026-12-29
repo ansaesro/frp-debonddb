@@ -2,14 +2,14 @@
 
 A database of tests on the debonding of fibre-reinforced polymer (FRP) from concrete: joint-level bond tests and flexurally strengthened beams. **{records:,} records, {unique:,} unique tests, {sources} sources, {studies} original studies.** Every value can be traced to a table and a row.
 
-*Base de datos de ensayos de despegue FRP–hormigón, con el origen de cada valor. Página interactiva en `docs/`.*
+The results are told in an interactive paper: open `docs/index.html`, or the GitHub Pages site once the repository is public (https://ansaesro.github.io/frp-debonddb/).
 
 ## What is different here
 
-Larger compilations of joint tests exist ([Auckland, 3,162 tests](https://doi.org/10.17608/k6.auckland.24190647.v6)), and a provenance-traced database of FRP retrofitting systems appeared in October 2026 ([10.17632/t4v2rhm5jx.1](https://doi.org/10.17632/t4v2rhm5jx.1)). This one works at the level of the individual test, is limited to debonding, and brings together:
+The largest compilation of joint tests ([Auckland, 3,162 rows](https://doi.org/10.17608/k6.auckland.24190647.v6)) is included here, traced and cleaned. A provenance-traced database of FRP retrofitting systems appeared in October 2026 ([10.17632/t4v2rhm5jx.1](https://doi.org/10.17632/t4v2rhm5jx.1)). This one works at the level of the individual test, is limited to debonding, and brings together:
 
 - **Provenance per record**: source, table, row, original study, DOI when it exists, licence.
-- **A cross-source audit**: {dup_pairs} pairs of repeated tests identified, the meaning of each printed load established or marked as unresolved, {flag_n} documented quality flags.
+- **A cross-source audit**: {dup_pairs:,} pairs of repeated tests identified, the meaning of each printed load established or marked as unresolved, {flag_n} documented quality flags.
 - **Joints, beams and environmental exposure in one schema**, with the scripts that rebuild everything from verbatim transcriptions.
 
 ## Files
@@ -40,10 +40,10 @@ j = j[j.is_canonical & (j.exposure == "none") & j.P_u_kN.notna()]
 Three things to know before fitting anything:
 
 1. **Filter `is_canonical`**, or repeated tests are counted twice.
-2. **Validate by study.** On the 855-test set, gradient boosting falls from R² = {gb_a:.2f} with a random split to {gb_d:.2f} when whole studies are held out, below the {ct_d:.2f} of a one-parameter mechanical model. Use `study_id`, or `cluster` in `studies.csv`, as the group.
+2. **Validate by study.** On the {ref_n:,} reference joints (`scripts/subsets.py`), the error of gradient boosting goes from {r_gb_a:.0f} % with a random split to {r_gb_d:.0f} % when whole studies are held out, more than the {r_ct_d:.0f} % of a one-parameter mechanical model. Use `study_id`, or `cluster` in `studies.csv`, as the group.
 3. **Read the flags.** `P_u_kN`, `P_total_kN` and `M_u_kNm` are harmonised; they are empty when the meaning of the printed value could not be established.
 
-![Cross-validation](figures/fig6_cross_validation.png)
+![Error on new laboratories](figures/fig9_new_laboratories.png)
 
 ## Rebuild and check
 
@@ -62,7 +62,8 @@ The literature search, transcription scripts, database code, analysis, web page 
 
 ## Limits
 
-- Three relevant CC BY 4.0 datasets are located but not yet ingested: two from the University of Auckland (3,162 and 2,632 tests) and 10.17632/t4v2rhm5jx.1.
+- The 741 joints with fibre anchors of 10.17608/k6.auckland.30944225.v5 and the database 10.17632/t4v2rhm5jx.1 are not included.
+- Most joints come from one compilation whose original papers were not read again; a quarter of the tests that two compilations share have different concrete strengths.
 - {fc_ns:,} records do not say whether concrete strength is cube or cylinder.
 - {author_year} of the {studies} original studies are known only by author and year.
 - Data typed in article text (widths, thicknesses, material properties) were read once and are not hash-verified.

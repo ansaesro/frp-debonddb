@@ -5,7 +5,7 @@ title: "FRP-DebondDB: a provenance-tracked database of FRP-to-concrete debonding
 abstract: >-
   Joint-level FRP-to-concrete bond tests and strengthened beams with the source, original study, licence and
   quality flags of every record. The literature search, transcription scripts, database code, analysis, web page and first drafts were prepared with Claude, an AI model by Anthropic, under the direction of the author, who is responsible for the content.
-version: 0.1.0
+version: 0.2.0
 date-released: 2026-12-29
 license: CC-BY-NC-4.0
 repository-code: "https://github.com/ansaesro/frp-debonddb"

@@ -21,7 +21,7 @@ import numpy as np
 import pandas as pd
 
 from common import CUR, OUT, RAW, bars_area, label_key, num, read_psv, sha256_text, slug, specimen_key
-from models import frp_strain_at_moment
+from models import chen_teng_2001, frp_strain_at_moment
 
 ACCESSED = "2026-12-29"
 NAN = None
@@ -53,7 +53,7 @@ def study(code: str, label: str) -> str:
 
 
 # --------------------------------------------------------------------------- record factories
-J_COLS = ["record_id", "source_id", "source_table", "source_row", "specimen", "study_id", "test_setup", "fibre", "frp_form",
+J_COLS = ["record_id", "source_id", "source_table", "source_row", "specimen", "study_id", "test_setup", "technique", "loading_type", "fibre", "frp_form",
           "n_layers", "anchorage", "surface_prep", "bc_mm", "fc_reported_MPa", "fc_type", "fc_cyl_MPa", "Ef_GPa", "tf_mm", "ffu_MPa",
           "bf_mm", "Lb_mm", "Ea_GPa", "fa_MPa", "exposure", "exposure_level", "exposure_unit", "test_temperature_C",
           "P_reported_kN", "P_basis", "P_u_kN", "value_type", "n_replicates", "cov_percent", "tau_max_MPa", "s_peak_mm",
@@ -104,6 +104,8 @@ def joint(source, table, row, **kw):
     kw.setdefault("value_type", "single")
     kw.setdefault("exposure", "none")
     kw.setdefault("anchorage", "none")
+    kw.setdefault("technique", "EBR")
+    kw.setdefault("loading_type", "fatigue" if kw["exposure"] == "fatigue" else "monotonic")
     return rec(J_COLS, JOINTS, f"J-{source}", source, table, row, **kw)
 
 
@@ -305,6 +307,135 @@ def build_lik18():
 
 
 # =========================================================================== BEAMS
+FAIL_AKL = {"debonding": "debonding (unspecified)", "ic debonding": "debonding (unspecified)", "end peeling debonding": "debonding (unspecified)",
+            "dc": "cohesive in concrete", "debonding in concrete": "cohesive in concrete", "concrete substrate debonding": "cohesive in concrete", "debonding + deep failure in groove": "cohesive in concrete",
+            "concrete failure": "concrete failure", "concrete failure + debonding": "concrete failure", "concrete failure (splitting)": "concrete failure", "concrete cone failure": "concrete failure",
+            "rupture of cfrp sheet": "FRP rupture", "fracture": "FRP rupture", "rupture": "FRP rupture", "frp rupture": "FRP rupture", "frp fracture": "FRP rupture", "rupture of frp": "FRP rupture", "fracture (manipulation)": "FRP rupture",
+            "rupture of frp sheet followed by debonding in concrete": "mixed", "rf-dc": "mixed", "frp rupture-dig": "mixed", "frp rupture-dig-csf": "mixed", "debonding and rupture": "mixed", "dc-frp rupture": "mixed",
+            "adhesive delamination": "adhesive/interface", "debonding (interface)": "adhesive/interface", "dig": "adhesive/interface", "debonding at frp-adhesive interface over the grooves": "adhesive/interface",
+            "dc-faif": "adhesive/interface", "dc-faif (frp adhesive interface fracture)": "adhesive/interface", "dig (debonding at frp-adhesive interface over the grooves)": "adhesive/interface", "debonding (within adhesive)": "adhesive/interface"}
+FIBRE_AKL = {"carbon": "carbon", "cfrp": "carbon", "graphite": "carbon", "glass": "glass", "aramid": "aramid", "basalt": "basalt", "bfrp": "basalt", "polyacetal": "polyacetal",
+             "carbon and basalt": "carbon/basalt hybrid", "1c1b": "carbon/basalt hybrid", "1b1c": "carbon/basalt hybrid"}
+SETUP_AKL = {"Single-lap shear tests": "single-lap shear", "Double-lap shear tests": "double-lap shear", "Direct tension tests": "direct tension member", "Single pull-push tests": "single-lap shear"}
+
+
+def build_akl23():
+    """University of Auckland compilation, sheet All_dataset. Rows without a load are not ingested."""
+    raw = read_psv(RAW / "auckland2026_all_dataset.psv")
+    H = {h: k for k, h in enumerate(raw[0])}
+    lab = {}
+    for r in read_psv(CUR / "auckland_labels.psv")[1:]:
+        for i in range(int(r[1]), int(r[2]) + 1):
+            lab[i] = (r[0], r[3], r[4])
+    for i, r in enumerate(raw[1:], 1):
+        g = lambda h: r[H[h]].strip()
+        P = num(g("Nd_exp_N"))
+        if P is None:
+            continue
+        label, sid, why = lab[i]
+        assert label == g("author")
+        if sid == "savoia2006" and not g("test_type"):
+            sid = "savoia_rr"  # the 20 round-robin rows are the ones without a test type
+        spec, note, rate = g("specimen"), g("notes"), g("loading_rate")
+        fl, nt = {"FC_CONVERTED_BY_SOURCE"}, [f"study label in source: {label}"]
+        if why:
+            nt.append(why)
+            fl.add("SOURCE_ATTRIBUTION_CONFLICT")
+        P /= 1e3
+        kn = num(g("Nd_exp_kN"))
+        if kn and abs(P / kn - 1) > .01:
+            fl.add("LOAD_COLUMNS_DISAGREE")
+            nt.append(f"the source prints {kn} kN in one column and {P * 1e3:.0f} N in the next; the kN column is displaced by one row, the N column agrees with the total loads and with the means published by the same authors")
+        setup = SETUP_AKL.get(g("test_type"), "not stated")
+        kw = dict(technique="EBR", loading_type="monotonic", exposure="none")
+        if re.search(r"EBROG|EBRIG|\bGM\b|roove", f"{g('surface_prep')} {spec} {note}"):
+            kw["technique"] = "EBROG"
+        if sid == "ohu2013":
+            kw["technique"] = "embedded plate"
+        m = re.search(r"\u03b1\s*=\s*(-?[\d.]+)", note)
+        if sid == "alam2012" or (m and float(m.group(1))):
+            kw["loading_type"] = "shear and peeling"
+            nt.append(f"peeling angle: tan = {g('tan_theta')}" if sid == "alam2012" else f"angle {m.group(1)} degrees")
+        elif rate.startswith("Cyclic"):
+            kw["loading_type"] = "cyclic"
+        elif "atigue" in note:
+            kw.update(loading_type="fatigue", exposure="fatigue")
+            fl.add("FATIGUE_TEST")
+        elif "Dynamic" in note or (sid == "salimian2019" and rate in ("40", "60")) or (sid == "zhangzh2019" and rate != "200N/s"):
+            kw["loading_type"] = "high rate"
+        if sid == "carlos2018":
+            T = float(re.search(r"is (\d+)", note).group(1))
+            kw.update(test_temperature_C=T, **(dict(exposure="service temperature", exposure_level=T, exposure_unit="degC") if T > 15 else {}))
+        if sid == "tajmir2019heat":
+            T = float(re.search(r"=(\d+)", note).group(1))
+            if T > 25:
+                kw.update(exposure="fire-damaged concrete", exposure_level=T, exposure_unit="degC peak")
+        if sid == "altamimi2015":
+            kw["exposure"] = "sustained load, " + {"Lab": "laboratory", "sun": "outdoor", "saline": "saline"}[re.search(r"in (Lab|sun|saline)", note).group(1)]
+        if rate and kw["loading_type"] in ("high rate", "cyclic") or sid in ("zhangzh2019", "salimian2019", "yuan2020dyn"):
+            nt.append(f"loading rate in source: {rate}")
+        Pu, basis = P, "per bonded face"
+        if setup == "direct tension member" and sid != "ohu2013":
+            Pu, basis = None, "load of the tension member, not the FRP force"
+            fl.add("LOAD_NOT_INTERFACE_FORCE")
+        elif sid == "ohu2013":
+            basis = "half of the member load (the source notes give the total)"
+        elif sid == "kanakubo2001" and setup == "double-lap shear":
+            basis = "load of the instrumented face of a double-lap joint"
+            fl.add("GAUGED_FACE_LOAD")
+            nt.append(f"total load of the two faces {note} kN")
+        elif sid == "nakaba2001" and setup == "double-lap shear":
+            basis = "half of the total load of a double-lap joint"
+            fl.add("P_BASIS_DEMONSTRATED")
+        elif setup != "single-lap shear":
+            basis = "per bonded face (assumed; not stated in source)"
+            fl.add("P_BASIS_ASSUMED")
+        val = {}
+        if "are the means" in why:
+            val = dict(value_type="mean", n_replicates=None)
+            fl |= {"MEAN_VALUE", "MEAN_OF_LISTED_TESTS"}
+        elif sid == "fu2001":
+            val = dict(value_type="mean", n_replicates=3)
+            fl.add("MEAN_VALUE")
+        elif sid == "soares2019":
+            val = dict(value_type="mean", n_replicates=4)
+            fl.add("MEAN_VALUE")
+        Ea = num(g("Ea_MPa"))
+        Ef, tf, bf, tm, su, Gf = num(g("Ef_MPa")), num(g("tf_mm")), num(g("bf_mm")), num(g("tau_f_MPa")), num(g("sf_mm")), num(g("Gf_N_mm"))
+        nl = num(g("n_layers"))
+        if sid == "toutanji2012":  # A-2L-F3-Ep1: two layers; kf = layers x one-ply stiffness, but the thickness printed is that of one ply
+            nl, kf = float(re.search(r"(\d)L", spec).group(1)), num(g("kf_GPa_mm"))
+            nt.append(f"the source prints {tf} mm; total fibre thickness obtained from its own stiffness column ({kf:g} kN/mm, {nl:.0f} layers)")
+            fl.add("PARAM_INFERRED")
+            tf = round(kf * 1e3 / Ef, 4)
+        if Gf and tm and su and not .8 <= Gf / (tm * su / 2) <= 1.2:
+            fl.add("GF_AREA_MISMATCH")
+        if Gf and Pu and not .7 <= Pu * 1e3 / (bf * math.sqrt(2 * Ef * tf * Gf)) <= 1.3:
+            fl.add("P_GF_MISMATCH")
+        f = g("failure_mode").lower()
+        if f == "fracture (manipulation)":
+            fl.add("INSTALLATION_FAILURE")
+        extra = "" if re.fullmatch(r"[\d.]+", note) else note
+        rr = joint("AKL23", "All_dataset", i, specimen=spec or f"row {i}", study_id=sid, test_setup=setup, fibre=FIBRE_AKL.get(g("fibre").lower()), n_layers=nl,
+              surface_prep=g("surface_prep")[:160] or None, bc_mm=num(g("bc_mm")), fc_reported_MPa=num(g("fc_MPa")), fc_type="cylinder (converted by the source)", Ef_GPa=round(Ef / 1e3, 3), tf_mm=tf,
+              ffu_MPa=num(g("ft_FRP_MPa")), bf_mm=bf, Lb_mm=num(g("lf_mm")), Ea_GPa=None if Ea is None else round(Ea / 1e3, 3) if Ea > 50 else Ea, fa_MPa=num(g("ft_a_MPa")), P_reported_kN=round(P, 4), P_basis=basis,
+              P_u_kN=None if Pu is None else round(Pu, 4), tau_max_MPa=tm, s_peak_mm=num(g("s1_mm")), s_ult_mm=su, Gf_N_mm=Gf, failure_class=FAIL_AKL[f] if f else None, failure_reported=g("failure_mode") or None,
+              flags=fl, notes="; ".join(nt + ([extra] if extra else [])), **kw, **val)
+        rr["_label"], rr["_total"] = label, num(note)
+
+
+def build_akl25():
+    """Tests made by the Auckland group itself: first 59 rows of 2501_tests, joints without anchors."""
+    for i, r in enumerate(read_psv(RAW / "auckland2026_2501_tests.psv")[1:60], 1):
+        assert num(r[8]) == 0
+        ok = r[16] == "DB"
+        nominal = r[3] in ("20.7", "27.6", "41.4")
+        joint("AKL25", "2501_tests", i, specimen=r[0], study_id="auckland2023", test_setup="single-lap shear", fibre="carbon", frp_form="sheet", n_layers=num(r[4]), surface_prep="as specified by the supplier", bc_mm=457.2,
+              fc_reported_MPa=num(r[3]), fc_type="cylinder", Ef_GPa=num(r[1]), tf_mm=num(r[6]), ffu_MPa=1363.5, bf_mm=num(r[2]), Lb_mm=num(r[7]), P_reported_kN=num(r[15]), P_u_kN=num(r[15]), P_basis="per bonded face",
+              failure_class="debonding (unspecified)" if ok else None, failure_reported=r[16], flags={"PARAM_FROM_TEXT"} | (set() if ok else {"INSTALLATION_FAILURE"}),
+              notes="block width and coupon strength from the manuscript FRPRCS-418 distributed with 10.17608/k6.auckland.24190647, which also gives a measured modulus of 105.4 GPa" + ("; concrete strength is the nominal class" if nominal else ""))
+
+
 def build_zho18():
     spec = (("zhou2018_table1_flexural_failure.psv", "A", "Table 1", "T1"), ("zhou2018_table2_ic_debonding.psv", "B", "Table 2", "T2"),
             ("zhou2018_table3_end_debonding.psv", "C", "Table 3", "T3"))
@@ -540,6 +671,202 @@ class Groups:
 DUP_LOG: list[dict] = []
 
 
+PJ = (("bc_mm", .02), ("fc_reported_MPa", .06), ("Ef_GPa", .06), ("tf_mm", .06), ("bf_mm", .02), ("Lb_mm", .02))
+# pairs of papers of the same group, or a model paper that reuses tests of others, that list the same specimens
+SHARED = [("moghaddas2019a", "moghaddas2019b"), ("mostofinejad2019", "sanginabadi2021"), ("dai2002", "dai2005"), ("ueda1999", "sato2000"), ("tan2002", "lu2004"), ("tan2002", "lu2005"), ("lu2004", "lu2005"),
+          ("hosseini2014", "hosseini2013"), ("kamiharako1999", "kamiharako2003"), ("taljsten1994", "taljsten1997"), ("maeda1997", "ueda1999"), ("maeda1997", "sato2000"),
+          ("aliahmad2006", "subramaniam2007"), ("tajmir2019groove", "tajmir2019heat"), ("ueda1999", "lu2005"), ("sato2000", "lu2005"), ("yuan2001", "lu2005")]
+
+
+def agree(x, y):
+    return sum(near(x[c], y[c], t) for c, t in PJ)
+
+
+def joint_key(r):
+    return re.sub(r"[^a-z0-9.]", "", str(r["specimen"]).lower())
+
+
+def explained(x, y):
+    """One mismatch is accepted when it is a one-ply thickness printed for n plies, or a modulus within 15 %."""
+    return any(near(x["tf_mm"] * n, y["tf_mm"], .02) for n in (2, 3)) or (near(x["tf_mm"], y["tf_mm"], .06) and near(x["Ef_GPa"], y["Ef_GPa"], .15) and not near(x["Ef_GPa"], y["Ef_GPa"], .06))
+
+
+def pair_up(X, Y, kmin, tol, abs_tol=0., rule=None, shift=0., typical=None):
+    """One-to-one pairs of records with the same load; same specimen name first, then the best agreement.
+
+    ``shift`` displaces the loads of X and is used only to estimate how many pairs appear by chance.
+    ``typical`` is the usual ratio between the concrete strengths of the two lists, which often differ by a conversion factor:
+    among tests with equal loads, the pair closest to that ratio is taken, and then the one that keeps the order of the rows."""
+    c = []
+    for i, x in enumerate(X):
+        for j, y in enumerate(Y):
+            d = abs(x["P_reported_kN"] + shift - y["P_reported_kN"])
+            if d <= max(tol * x["P_reported_kN"], abs_tol) and x["technique"] == y["technique"]:
+                k = agree(x, y)
+                if k >= kmin and (rule is None or rule(k, x, y)):
+                    f = near(x["fc_reported_MPa"], y["fc_reported_MPa"], .06) if typical else 0
+                    far = round(abs(np.log(x["fc_reported_MPa"] / y["fc_reported_MPa"] / typical)) / .05) if typical else 0
+                    c.append((joint_key(x) != joint_key(y), f - k, far, round(d / x["P_reported_kN"], 5), abs(i - j), i, j, k))
+    a, b, out = set(), set(), []
+    for *_, i, j, k in sorted(c):
+        if i not in a and j not in b:
+            a.add(i)
+            b.add(j)
+            out.append((X[i], Y[j], k))
+    return out
+
+
+def liu_rule(k, x, y):
+    return k == 6 or explained(x, y)
+
+
+def match_auckland(g):
+    A = [r for r in JOINTS if r["source_id"] == "AKL23"]
+    single = [r for r in A if "MEAN_OF_LISTED_TESTS" not in r["_flags"]]
+    by = defaultdict(list)
+    for r in single:
+        by[r["study_id"]].append(r)
+    H = [r for r in JOINTS if r["source_id"] == "HUA20"]
+
+    def log(x, y, conf, why):
+        g.join(x["record_id"], y["record_id"])
+        DUP_LOG.append(dict(level="joint", record_a=x["record_id"], record_b=y["record_id"], confidence=conf, evidence=why))
+
+    # (a) one paper listed under two labels
+    for sid, L in by.items():
+        labels = sorted({r["_label"] for r in L})
+        for p, q in itertools.combinations(labels, 2):
+            for x, y, k in pair_up([r for r in L if r["_label"] == p], [r for r in L if r["_label"] == q], 5, .0015, .006):
+                log(x, y, "certain", f"the source lists the same tests under two labels, {p} and {q}; same load and {k} of 6 parameters")
+    # (b) papers that share specimens
+    for p, q in SHARED:
+        for x, y, k in pair_up(by[p], by[q], 4 if p == "taljsten1994" else 5, .0015, .006):
+            log(x, y, "certain" if k == 6 or joint_key(x) == joint_key(y) else "probable", f"two papers with the same authors, or one that reuses the tests of the other; same load and {k} of 6 parameters")
+    # (c) Nakaba et al. and Kanakubo et al. 2001: same specimen names, half of the total load
+    used = set()
+    for x in by["kanakubo2001"]:
+        for y in by["nakaba2001"]:
+            if y["record_id"] not in used and y["specimen"].rsplit("-", 1)[0] == x["specimen"] and x["_total"] and abs(x["_total"] / 2 - y["P_reported_kN"]) <= .0051:
+                used.add(y["record_id"])
+                log(y, x, "certain", f"same specimen name; {y['P_reported_kN']} kN is half of the total load of {x['_total']} kN that the source gives for {x['record_id']}")
+                break
+    assert len(used) == 36
+    # ... and the 15 double-lap tests of Wu et al. 2001 are the C5 series of Nakaba et al., rounded to 0.05 kN and with other width and concrete
+    W, N, used = [r for r in by["wu2001"] if r["test_setup"] == "double-lap shear"], [r for r in by["nakaba2001"] if r["specimen"].startswith("C5-")], set()
+    for x in W:
+        y = min((r for r in N if r["record_id"] not in used), key=lambda r: abs(r["P_reported_kN"] - x["P_reported_kN"]))
+        assert abs(y["P_reported_kN"] - x["P_reported_kN"]) <= .03
+        used.add(y["record_id"])
+        x["_flags"].add("PARAMETER_CONFLICT")
+        log(y, x, "certain", f"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP {x['bf_mm']:.0f} mm wide instead of {y['bf_mm']:.0f} mm")
+    assert len(used) == 15
+    for x, y, k in pair_up([r for r in by["wu2001"] if r["test_setup"] == "single-lap shear"], [r for r in by["nakaba2001"] if r["test_setup"] == "not stated"], 5, .0015, .006):
+        log(x, y, "certain", f"plate tests listed again under a second paper; same load and {k} of 6 parameters")
+    # ... and the 30 DLUT rows of Ren 2003 are the means of 90 tests listed one by one, with three times the FRP thickness
+    one = defaultdict(list)
+    for r in by["ren2003"]:
+        one[r["specimen"].rsplit("-", 1)[0]].append(r)
+    means = [r for r in by["ren2003"] if r["specimen"].startswith("DLUT")]
+    for x in means:
+        t = one["-".join(re.fullmatch(r"DLUT(\d\d)-(\d)([CG])", x["specimen"]).groups())]
+        assert len(t) == 3 and abs(np.mean([r["P_reported_kN"] for r in t]) - x["P_reported_kN"]) <= .0051
+        x["_flags"] |= {"MEAN_OF_LISTED_TESTS", "MEAN_VALUE", "FRP_THICKNESS_CONFLICT"}
+        x.update(value_type="mean", n_replicates=3)
+        x["notes"] += f"; mean of {', '.join(r['record_id'] for r in t)}, listed with an FRP {t[0]['tf_mm']} mm thick instead of {x['tf_mm']} mm"
+    assert len(means) == 30
+    for r in by["ren2003"]:
+        if r not in means:
+            r["_flags"].add("FRP_THICKNESS_CONFLICT")
+            r["notes"] += f"; the source lists this sheet as {r['tf_mm']} mm thick here and as {r['tf_mm'] * 3:.3f} mm in the rows that give the means of its tests (one or three plies)"
+    for p, q in (("24s1", "30-4-G-1"), ("24s2", "30-4-G-3"), ("24s3", "30-4-G-2")):
+        x, y = (next(r for r in by["ren2003"] if r["specimen"] == k) for k in (q, p))
+        assert x["P_reported_kN"] == y["P_reported_kN"]
+        log(x, y, "certain", "reference specimens of one series listed again in another series of the same study; same load, geometry and materials")
+    # (d) the compilation of Huang et al. against the one of Auckland
+    left = []
+    for sid in sorted({r["study_id"] for r in H}):
+        X = [r for r in H if r["study_id"] == sid]
+        Y = [r for r in A if r["study_id"] == sid and (sid not in ("kanakubo2001", "ren2003") or "MEAN_OF_LISTED_TESTS" in r["_flags"])]
+        P = pair_up(X, Y, 3, 0., .0051)  # equal loads first, rounded ones afterwards
+        q = float(np.median([x["fc_reported_MPa"] / y["fc_reported_MPa"] for x, y, _ in P])) if P else None
+        P = pair_up(X, Y, 3, 0., .0051, typical=q)
+        a, b = {x["record_id"] for x, *_ in P}, {y["record_id"] for _, y, _ in P}
+        P += pair_up([r for r in X if r["record_id"] not in a], [r for r in Y if r["record_id"] not in b], 3, .006, .051, typical=q)
+        for x, y, k in P:
+            log(y, x, "certain" if k >= 5 else "probable", f"same study in both compilations; same load and {k} of 6 parameters")
+            if sid in ("kanakubo2001", "ren2003"):
+                x["_flags"] |= {"MEAN_OF_LISTED_TESTS", "MEAN_VALUE"}
+                x["notes"] += "; mean of specimens of the same study, which AKL23 lists one by one"
+        done = {x["record_id"] for x, *_ in P}
+        left += [r for r in X if r["record_id"] not in done]
+    near_ = ("kamiharako1999", "lu2005", "sato2000", "taljsten1997", "adhikary2001")
+    for x, y, k in pair_up(left, [r for s in near_ for r in by[s]], 5, .003):
+        log(y, x, "certain" if k == 6 else "probable", f"same tests listed under a related paper; same load and {k} of 6 parameters")
+    # (e) unreferenced records of Liu and Liang traced to a referenced test
+    L = [r for r in JOINTS if r["source_id"] == "LIU25"]
+    P = pair_up(L, A, 5, 0., .0051, liu_rule)
+    done = {x["record_id"] for x, *_ in P}
+    P += pair_up([r for r in L if r["record_id"] not in done], H, 5, .004, 0., liu_rule)
+    for x, y, k in P:
+        x["study_id"] = y["study_id"]
+        x["_flags"].discard("NO_PRIMARY_REFERENCE")
+        x["_flags"].add("REFERENCE_RECOVERED")
+        if not near(x["tf_mm"], y["tf_mm"], .06):
+            x["_flags"].add("FRP_THICKNESS_CONFLICT")
+            x["notes"] = f"thickness {x['tf_mm']} mm here, {y['tf_mm']} mm in {y['record_id']}: one-ply thickness probably printed for a multi-ply joint"
+        log(y, x, "certain" if k == 6 else "probable", f"load and {k} of 6 parameters coincide; primary reference recovered")
+    # (f) the articles that are also in the compilation
+    for x, y, k in pair_up([r for r in JOINTS if r["source_id"] == "SOA19"], by["soares2019"], 4, .01):
+        log(x, y, "certain", f"same article; same load and {k} of 6 parameters")
+
+
+def joint_conflicts(groups):
+    """Differences between compilations for the same test. Stiffness Ef*tf is compared, not thickness alone."""
+    byid = {r["record_id"]: r for r in JOINTS}
+    out = []
+    for grp in groups.groups():
+        R = [byid[i] for i in grp]
+        for x, y in itertools.product([r for r in R if r["source_id"] == "HUA20"], [r for r in R if r["source_id"] == "AKL23"]):
+            if x["study_id"] != y["study_id"] or ("MEAN_VALUE" in x["_flags"]) != ("MEAN_VALUE" in y["_flags"]):
+                continue
+            kx, ky = x["Ef_GPa"] * x["tf_mm"], y["Ef_GPa"] * y["tf_mm"]
+            # the thickness of these two studies is settled: a second paper of the same tests, and the number of plies in the source notes
+            settled = x["study_id"] in ("nakaba2001", "pham2007")
+            for name, a, b, t, flag in (("fc_reported_MPa", x["fc_reported_MPa"], y["fc_reported_MPa"], .06, "FC_CONFLICT"), ("Ef_tf_kN_mm", kx, ky, .06, "FRP_THICKNESS_CONFLICT"),
+                                        ("bc_mm", x["bc_mm"], y["bc_mm"], .02, "PARAMETER_CONFLICT"), ("bf_mm", x["bf_mm"], y["bf_mm"], .02, "PARAMETER_CONFLICT"), ("Lb_mm", x["Lb_mm"], y["Lb_mm"], .02, "PARAMETER_CONFLICT")):
+                if not near(a, b, t):
+                    x["_flags"].add(flag)
+                    if not (settled and flag == "FRP_THICKNESS_CONFLICT"):
+                        y["_flags"].add(flag)
+                    out.append(dict(level="joint", study_id=y["study_id"], specimen=y["specimen"], variable=name, record_a=y["record_id"], value_a=round(b, 3), record_b=x["record_id"], value_b=round(a, 3), ratio_b_a=round(a / b, 3)))
+    return out
+
+
+def far_from_model():
+    """Studies whose median load is more than 2.5 times away from Chen & Teng (2001): some dimension or load is probably mis-entered."""
+    by = defaultdict(list)
+    for r in JOINTS:
+        if r["source_id"] == "AKL23" and r["technique"] == "EBR" and r["loading_type"] == "monotonic" and r["exposure"] == "none" and r["P_u_kN"]:
+            p = float(chen_teng_2001(r["fc_cyl_MPa"], r["Ef_GPa"], r["tf_mm"], r["bf_mm"], r["bc_mm"], r["Lb_mm"])[0])
+            by[r["study_id"]].append((r["P_u_kN"] / p, r))
+    for v in by.values():
+        if len(v) >= 5 and not .4 <= np.median([a for a, _ in v]) <= 2.5:
+            for a, r in v:
+                r["_flags"].add("FAR_FROM_MODEL")
+                r["notes"] += f"; load {a:.2f} times the Chen and Teng (2001) mean prediction"
+
+
+def identical_rows():
+    seen = defaultdict(list)
+    for r in JOINTS:
+        if r["source_id"] in ("AKL23", "AKL25") and "MEAN_OF_LISTED_TESTS" not in r["_flags"]:
+            seen[(r["_label"] if "_label" in r else "", r["study_id"], *(r[c] for c, _ in PJ), r["P_reported_kN"], r["technique"], r["loading_type"], r["exposure"], r["exposure_level"])].append(r)
+    for v in seen.values():
+        if len(v) > 1:
+            for r in v:
+                r["_flags"].add("IDENTICAL_ROW_IN_STUDY")
+
+
 def match_joints():
     g = Groups()
     by = defaultdict(list)
@@ -579,25 +906,7 @@ def match_joints():
         if x["notes"] != y["notes"] and near(x["P_reported_kN"], y["P_reported_kN"], .002) and near(x["Lb_mm"], y["Lb_mm"], .05):
             g.join(x["record_id"], y["record_id"])
             DUP_LOG.append(dict(level="joint", record_a=x["record_id"], record_b=y["record_id"], confidence="probable", evidence="same thesis entered under two spellings; same load and bond length"))
-    # (4) unreferenced records of LIU25 traced to a referenced test
-    par = (("bc_mm", .02), ("fc_reported_MPa", .06), ("Ef_GPa", .06), ("tf_mm", .06), ("bf_mm", .02), ("Lb_mm", .02))
-    H = [r for r in JOINTS if r["source_id"] == "HUA20"]
-    for x in (r for r in JOINTS if r["source_id"] == "LIU25"):
-        c = [(sum(near(x[p], y[p], t) for p, t in par), y) for y in H if near(x["P_reported_kN"], y["P_reported_kN"], .004)]
-        # 5 of 6 is accepted only when the mismatch is explainable: one-ply thickness printed for n plies, or modulus within 15 %
-        c = [z for z in c if z[0] == 6 or (z[0] == 5 and (any(near(x["tf_mm"] * n, z[1]["tf_mm"], .02) for n in (2, 3)) or (
-            near(x["tf_mm"], z[1]["tf_mm"], .06) and near(x["Ef_GPa"], z[1]["Ef_GPa"], .15) and not near(x["Ef_GPa"], z[1]["Ef_GPa"], .06))))]
-        if c:
-            k, y = max(c, key=lambda z: z[0])
-            x["study_id"] = y["study_id"]
-            x["_flags"].discard("NO_PRIMARY_REFERENCE")
-            x["_flags"].add("REFERENCE_RECOVERED")
-            if not near(x["tf_mm"], y["tf_mm"], .06):
-                x["_flags"].add("FRP_THICKNESS_CONFLICT")
-                x["notes"] = f"thickness {x['tf_mm']} mm here, {y['tf_mm']} mm in {y['record_id']}: one-ply thickness probably printed for a multi-ply joint"
-            g.join(y["record_id"], x["record_id"])
-            DUP_LOG.append(dict(level="joint", record_a=y["record_id"], record_b=x["record_id"], confidence="certain" if k == 6 else "probable",
-                                evidence=f"load and {k} of 6 parameters coincide; primary reference recovered"))
+    match_auckland(g)
     return g
 
 
@@ -835,30 +1144,30 @@ def open_subset(df):
     """Records under CC BY 4.0 only, with one canonical record per group chosen again inside the subset."""
     d = df[df.licence == "CC-BY-4.0"].copy()
     for _, x in d[d.duplicate_group.notna()].groupby("duplicate_group"):
-        if not x.is_canonical.any():
+        if not x.is_canonical.any() and not x["flags"].str.contains("MEAN_OF_LISTED_TESTS").all():
             bad = x["flags"].map(lambda f: bool(set(f.split(";")) & ERR))
             best = x.assign(_e=bad, _p=x.source_id.map(PRIORITY).fillna(1), _n=-x.notna().sum(axis=1)).sort_values(["_e", "_p", "_n", "record_id"]).index[0]
             d.loc[best, "is_canonical"] = True
     return d
 
 
-PRIORITY = {"COD23": 1, "BAE23": 1, "ZHO18": 2, "HUA20": 2, "THA21": 3, "ZHB22": 4, "TWO22": 5, "LIU25": 6}
+PRIORITY = {"COD23": 1, "BAE23": 1, "AKL23": 2, "ZHO18": 2, "HUA20": 3, "THA21": 3, "ZHB22": 4, "TWO22": 5, "LIU25": 6}
 ERR = {"SOURCE_ROW_SHIFT", "SOURCE_ROWS_SWAPPED", "GEOMETRY_IMPOSSIBLE"}
 
 
 def assign_groups(groups, store, prefix):
     byid = {r["record_id"]: r for r in store}
     for r in store:
-        r["is_canonical"] = True
+        r["is_canonical"] = "MEAN_OF_LISTED_TESTS" not in r["_flags"]
     order = sorted(groups.groups(), key=lambda g: g[0])
     for n, grp in enumerate(order, 1):
         def rank(i):
             r = byid[i]
-            return (bool(r["_flags"] & ERR), PRIORITY.get(r["source_id"], 1), "LOAD_BASIS_UNRESOLVED" in r["_flags"], -sum(v is not None for v in r.values()), i)
+            return ("MEAN_OF_LISTED_TESTS" in r["_flags"], bool(r["_flags"] & ERR), "STRESS_ABOVE_STRENGTH" in r["_flags"] and r["source_id"] == "AKL23", "GAUGED_FACE_LOAD" in r["_flags"], "PARAMETER_CONFLICT" in r["_flags"] and r["study_id"] == "wu2001", PRIORITY.get(r["source_id"], 1), "LOAD_BASIS_UNRESOLVED" in r["_flags"], -sum(v is not None for v in r.values()), i)
         best = min(grp, key=rank)
         for i in grp:
             byid[i]["duplicate_group"] = f"{prefix}{n:03d}"
-            byid[i]["is_canonical"] = i == best
+            byid[i]["is_canonical"] = i == best and "MEAN_OF_LISTED_TESTS" not in byid[i]["_flags"]
             byid[i]["_flags"].add("DUPLICATE")
 
 
@@ -879,7 +1188,7 @@ def beam_conflicts(groups):
             if not near(a, b, .05):
                 byid[i]["_flags"].add("VALUE_CONFLICT")
                 byid[j]["_flags"].add("VALUE_CONFLICT")
-                out.append(dict(record_a=i, record_b=j, specimen=byid[i]["specimen"], study_id=byid[i]["study_id"], M_a_kNm=a, M_b_kNm=b, ratio=round(max(a, b) / min(a, b), 2)))
+                out.append(dict(study_id=byid[i]["study_id"], specimen=byid[i]["specimen"], variable="M_u_kNm", record_a=i, value_a=a, record_b=j, value_b=b, ratio_b_a=round(b / a, 3)))
     return out
 
 
@@ -921,7 +1230,7 @@ def beam_plausibility():
 
 # =========================================================================== MAIN
 def main():
-    for f in (build_hua20, build_liu25, build_wan26, build_guo20, build_men20, build_liu22, build_gon21, build_soa19, build_liu19, build_yin18, build_hej20, build_min20, build_don21, build_lik18):
+    for f in (build_hua20, build_liu25, build_wan26, build_guo20, build_men20, build_liu22, build_gon21, build_soa19, build_liu19, build_yin18, build_hej20, build_min20, build_don21, build_lik18, build_akl23, build_akl25):
         f()
     for f in (build_cod23, build_zho18, build_tha21, build_two22, build_zhb22, build_aln21, build_bae23, build_small_beams):
         f()
@@ -930,10 +1239,12 @@ def main():
     gj, gb = match_joints(), match_beams()
     infer_load_basis(gb)
     strain_check()
+    frp_stress_check()
     assign_groups(gj, JOINTS, "DJ")
     assign_groups(gb, BEAMS, "DB")
-    conflicts = beam_conflicts(gb)
-    frp_stress_check()
+    far_from_model()
+    conflicts = [dict(level="beam", **c) for c in beam_conflicts(gb)] + joint_conflicts(gj)
+    identical_rows()
     OUT.mkdir(parents=True, exist_ok=True)
 
     def table(store, cols):
@@ -967,6 +1278,14 @@ def main():
     S["n_beam_records"] = S.study_id.map(nb).fillna(0).astype(int)
     S = S[(S.n_joint_records + S.n_beam_records) > 0].drop(columns=["aliases"]).sort_values("study_id")
     S["cluster"] = S.study_id.map(cluster_of).where(S.study_id.isin(CLUSTER), S.cluster)
+    # studies that share at least one test share the cluster used for grouped validation
+    cl = dict(zip(S.study_id, S.cluster))
+    byid, U = {r["record_id"]: r for r in JOINTS}, Groups()
+    for grp in gj.groups():
+        c = sorted({cl[byid[i]["study_id"]] for i in grp if byid[i]["study_id"] != "unreferenced_liu25"})
+        for a in c[1:]:
+            U.join(c[0], a)
+    S["cluster"] = [min(x for x in list(U.p) if U.find(x) == U.find(c)) if c in U.p else c for c in S.cluster]
     S["reference_status"] = np.where(S.doi != "", "DOI resolved", np.where(S.title != "", "bibliographic reference, no DOI found", "author-year only"))
     S.to_csv(OUT / "studies.csv", index=False)
     assert set(J.study_id) | set(B.study_id) <= set(S.study_id)

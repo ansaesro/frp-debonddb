@@ -3,22 +3,22 @@ maeda1997|Maeda|1997|A study on bond mechanism of carbon fiber sheet|Proc. 3rd I
 yuan2001|Yuan|2001|Theoretical solutions on interfacial stress transfer of externally bonded steel/composite laminates|Doboku Gakkai Ronbunshu|675|27|10.2208/jscej.2001.675_27|title-match|yuan2001|J:Yuan[20]
 yao2004|Yao|2004|||||||yao2004|J:Yao[34]
 takeo1997|Takeo|1997|Bond characteristics of CFRP sheets in the CFRP bonding technique|Proc. Japan Concrete Institute|19|1599|||takeo1997|J:Takeo[35]
-zhao_hd|Zhao HD||Study on bond behavior of carbon fiber sheet and concrete base|Proc. First Chinese Academic Conf. on FRP-Concrete Structures|||||zhao_hd|J:Zhao[36]
+zhao_hd|Zhao HD|2000|Study on bond behavior of carbon fiber sheet and concrete base|Proc. First Chinese Academic Conf. on FRP-Concrete Structures|||||zhao_hd|J:Zhao[36]
 ueda1999|Ueda|1999|Experimental study on bond strength of continuous carbon fiber sheet|ACI SP-188|||10.14359/5641|title-match|hokkaido|J:Ueda[37]
 nakaba2001|Nakaba|2001|Bond behavior between fiber-reinforced polymer laminates and concrete|ACI Structural Journal|98|359|10.14359/10224|title-match|nakaba_wu|J:Kasumassa [38]
 wu2001|Wu ZS|2001|Experimental/analytical study on interfacial fracture energy and fracture propagation along FRP-concrete interface|ACI SP-201|||10.14359/10762|title-match|nakaba_wu|J:Wu et al.[39]
-ren2003|Ren|2003|||||||ren2003|J:Ren[40]
-zhou_yw|Zhou YW||Analytical and experimental study on the strength and ductility of FRP-reinforced high strength concrete beam|Dalian University of Technology (thesis, in Chinese)|||||zhou_yw|J:Zhou[25]
+ren2003|Ren|2003|Study on basic theories and long time behavior of concrete structures strengthened by fiber reinforced polymers|Dalian University of Technology (PhD thesis, in Chinese)|||||ren2003|J:Ren[40]
+zhou_yw|Zhou YW|2009|Analytical and experimental study on the strength and ductility of FRP-reinforced high strength concrete beam|Dalian University of Technology (thesis, in Chinese)|||||zhou_yw|J:Zhou[25]
 lu2004|Lu XZ|2004|Studies of FRP-concrete interface|Tsinghua University (PhD thesis)|||||hokkaido|J:Lu[23]
 bilotta2011a|Bilotta|2011|FRP-to-concrete interface debonding: experimental calibration of a capacity model|Composites Part B|42|1539|10.1016/j.compositesb.2011.04.016|reference-list|bilotta_savoia|J:Bilotta[42]
-savoia2006|Savoia|2006|||||||bilotta_savoia|J:Savoia[43]
+savoia2006|Savoia|2006|Strengthening of RC structure by FRP: experimental analyses and numerical modelling|University of Bologna, DISTART|||||bilotta_savoia|J:Savoia[43]
 savoia_rr|Savoia||Experimental round robin test on FRP-concrete bonding|Proc. 9th Int. Symp. on Fiber Reinforced Polymer Reinforcement|||||bilotta_savoia|J:Savoia[44]
 pham2007|Pham|2007|Modelling of CFRP-concrete shear-lap tests|Construction and Building Materials|21|727|10.1016/j.conbuildmat.2006.06.012|reference-list|pham2007|J:Huy[45]
 liu2012|Liu|2012|||||||liu2012|J:Liu[46]
 taljsten1994|Taljsten|1994|||||||taljsten1994|J:Taljsten[47];J:Täljsten[56]
 toutanji2007|Toutanji|2007|Prediction of interfacial bond failure of FRP-concrete surface|Journal of Composites for Construction|11|427|10.1061/(ASCE)1090-0268(2007)11:4(427)|reference-list|toutanji2007|J:Toutanji[48]
 bilotta2011b|Bilotta|2011|Bond efficiency of EBR and NSM FRP systems for strengthening concrete members|Journal of Composites for Construction|15|757|10.1061/(ASCE)CC.1943-5614.0000204|title-match|bilotta_savoia|J:Bilotta[49]
-faella|Faella||Aderenza tra calcestruzzo e lamine di FRP utilizzate come placcaggio di elementi inflessi|(in Italian)|||||bilotta_savoia|J:Faella[50]
+faella|Faella|2002|Aderenza tra calcestruzzo e lamine di FRP utilizzate come placcaggio di elementi inflessi|(in Italian)|||||bilotta_savoia|J:Faella[50]
 chajes1996|Chajes|1996|Bond and force transfer of composite-material plates bonded to concrete|ACI Structural Journal|93||10.14359/1491|title-match|chajes1996|J:Chajes[51]
 woo2010|Woo|2010|Experimental study on interfacial behavior of CFRP-bonded concrete|KSCE Journal of Civil Engineering|14|385|10.1007/s12205-010-0385-0|title-match|woo2010|J:Woo[52]
 wu2013|Wu|2013|Quantification of bond-slip relationship for externally bonded FRP-to-concrete joints|Journal of Composites for Construction|17|673|10.1061/(ASCE)CC.1943-5614.0000375|reference-list|wu2013|J:Wu[26]
@@ -120,3 +120,44 @@ bonacci2000|Bonacci|2000|Externally bonded fiber-reinforced polymer for rehabili
 mazzotti2009|Mazzotti|2009|Experimental tests on intermediate crack debonding failure in FRP-strengthened RC beams|Advances in Structural Engineering|12|701|10.1260/136943309789867827|reference-list|mazzotti2009|TW:Mazzotti and Savoia [37]
 mostafa2013|Mostafa|2013|CFRP anchor for preventing premature debonding of externally bonded FRP laminates from concrete|Journal of Composites for Construction|17|641|10.1061/(ASCE)CC.1943-5614.0000377|reference-list|mostafa2013|TW:Mostafa and Razaqpur [39]
 liu_zq_2002|Liu ZQ|2002|||||||liu_zq_2002|T1:Liu ZQ (2002);T3:Liu ZQ
+taljsten1997|Taljsten|1997|||||||taljsten1994|
+kamiharako1999|Kamiharako|1999|Analysis of bond and debonding behavior of continuous fiber sheet bonded on concrete|Doboku Gakkai Ronbunshu|1999|197|10.2208/jscej.1999.634_197|title-match|kamiharako2003|
+sato2000|Sato|2000|Fundamental study on bond mechanism of carbon fiber sheet|Doboku Gakkai Ronbunshu|2000|71|10.2208/jscej.2000.648_71|title-match|hokkaido|
+tripi2000|Tripi|2000|Deformation in concrete with external CFRP sheet reinforcement|Journal of Composites for Construction|4|85|10.1061/(ASCE)1090-0268(2000)4:2(85)|title-match|tripi2000|
+yang2001|Yang YX|2001|Experimental study on bond performance between carbon fiber sheets and concrete|Journal of Building Structures|22|36||not found in Crossref|yang2001|
+ceroni2004|Ceroni|2004|Tension stiffening of reinforced concrete ties strengthened with externally bonded fiber-reinforced polymer sheets|Journal of Composites for Construction|8|22|10.1061/(ASCE)1090-0268(2004)8:1(22)|title-match|ceroni2004|
+dai2005|Dai|2005|Development of the nonlinear bond stress-slip model of fiber reinforced plastics sheet-concrete interfaces with a simple method|Journal of Composites for Construction|9|52|10.1061/(ASCE)1090-0268(2005)9:1(52)|title-match|hokkaido|
+lu2005|Lu XZ|2005|Bond-slip models for FRP sheets/plates bonded to concrete|Engineering Structures|27|920|10.1016/j.engstruct.2005.01.014|title-match|hokkaido|
+mcsweeney2005|McSweeney|2005|FRP-concrete bond behavior: a parametric study through pull-off testing|ACI SP-230|||10.14359/14847|title-match|mcsweeney2005|
+aliahmad2006|Ali-Ahmad|2006|Experimental investigation and fracture analysis of debonding between concrete and FRP sheets|Journal of Engineering Mechanics|132|914|10.1061/(ASCE)0733-9399(2006)132:9(914)|title-match|carloni_subramaniam|
+subramaniam2007|Subramaniam|2007|Width effect in the interface fracture during shear debonding of FRP sheets from concrete|Engineering Fracture Mechanics|74|578|10.1016/j.engfracmech.2006.09.002|title-match|carloni_subramaniam|
+ko2007|Ko|2007|Bond stress-slip relationship between FRP sheet and concrete under cyclic load|Journal of Composites for Construction|11|419|10.1061/(ASCE)1090-0268(2007)11:4(419)|title-match|ko2014|
+cao2007|Cao|2007|ESPI measurement of bond-slip relationships of FRP-concrete interface|Journal of Composites for Construction|11|149|10.1061/(ASCE)1090-0268(2007)11:2(149)|title-match|cao2007|
+czaderski2010|Czaderski|2010|Front and side view image correlation measurements on FRP to concrete pull-off bond tests|Journal of Composites for Construction|14|451|10.1061/(ASCE)CC.1943-5614.0000106|title-match|czaderski2010|
+carloni2012|Carloni|2012|Experimental determination of FRP-concrete cohesive interface properties under fatigue loading|Composite Structures|94|1288|10.1016/j.compstruct.2011.10.026|title-match|carloni_subramaniam|
+alam2012|Alam|2012|Shear-peeling bond strength between continuous fiber sheet and concrete|ACI Structural Journal|109||10.14359/51683496|title-match|alam2012|
+toutanji2012|Toutanji|2012|Interfacial bond strength characteristics of FRP and RC substrate|Journal of Composites for Construction|16|35|10.1061/(ASCE)CC.1943-5614.0000236|title-match|toutanji2012|
+ohu2013|Ohu|2013|Effect of surface treatment on bond of embedded carbon fiber-reinforced polymer plates|Journal of Composite Materials|47|3065|10.1177/0021998312462157|title-match|ohu2013|
+hosseini2013|Hosseini|2013|Experimental investigation into bond behavior of CFRP sheets attached to concrete using EBR and EBROG techniques|Composites Part B: Engineering|51|130|10.1016/j.compositesb.2013.03.003|title-match|hosseini2013|
+carloni2013|Carloni|2013|Investigation of sub-critical fatigue crack growth in FRP/concrete cohesive interface using digital image analysis|Composites Part B: Engineering|51|35|10.1016/j.compositesb.2013.02.015|title-match|carloni_subramaniam|
+gravina2014|Gravina|2014|Interfacial bond strength of resin-impregnated fibre-reinforced polymer laminates bonded to concrete using vacuum and heat: experimental study|Australian Journal of Structural Engineering|15|189|10.7158/S13-014.2014.15.2|title-match|gravina2014|
+ormeno2019|Ormeno|2019|Capacity of diaphragm strengthened with FRP: comparison between ACI 440.2R and in-situ tests|Pacific Conference on Earthquake Engineering, Auckland|||||ormeno2019|
+altamimi2015|Al-Tamimi|2015|Durability of the bond between CFRP plates and concrete exposed to harsh environments|Journal of Materials in Civil Engineering|27|04014252|10.1061/(ASCE)MT.1943-5533.0001226|title-match|altamimi2015|
+biscaia2016|Biscaia|2016|Experimental evaluation of bonding between CFRP laminates and different structural materials|Journal of Composites for Construction|20|04015070|10.1061/(ASCE)CC.1943-5614.0000631|title-match|biscaia2016|
+ghorbani2017|Ghorbani|2017|Bond behavior of CFRP sheets attached to concrete through EBR and EBROG joints subject to mixed-mode I/II loading|Journal of Composites for Construction|21|04017034|10.1061/(ASCE)CC.1943-5614.0000816|title-match|ghorbani2017|
+carlos2018|Carlos|2018|Experimental bond behaviour of a CFRP strengthening system for concrete elements at elevated temperatures|Construction and Building Materials|193|395|10.1016/j.conbuildmat.2018.10.184|title-match|carlos2018|
+mostofinejad2018|Mostofinejad|2018|Investigating the effects of concrete compressive strength, CFRP thickness and groove depth on CFRP-concrete bond strength of EBROG joints|Construction and Building Materials|189|323|10.1016/j.conbuildmat.2018.08.203|title-match|mostofinejad2018|
+mostofinejad2019|Mostofinejad|2019|Effects of coarse aggregate volume on CFRP-concrete bond strength and behavior|Construction and Building Materials|198|42|10.1016/j.conbuildmat.2018.11.188|title-match|mostofinejad2019|
+yuan2019hybrid|Yuan C|2019|Bond behaviour between hybrid fiber reinforced polymer sheets and concrete|Construction and Building Materials|210|93|10.1016/j.conbuildmat.2019.03.082|title-match|yuan2019hybrid|
+yuan2019agg|Yuan C|2019|Effect of aggregate size on bond behaviour between basalt fibre reinforced polymer sheets and concrete|Composites Part B: Engineering|158|459|10.1016/j.compositesb.2018.09.089|title-match|yuan2019agg|
+yuan2020dyn|Yuan C|2020|Interfacial bond behaviour between hybrid carbon/basalt fibre composites and concrete under dynamic loading|International Journal of Adhesion and Adhesives|99|102569|10.1016/j.ijadhadh.2020.102569|title-match|yuan2020dyn|
+tajmir2019groove|Tajmir-Riahi|2019|Bond mechanism of EBROG method using a single groove to attach CFRP sheets on concrete|Construction and Building Materials|197|693|10.1016/j.conbuildmat.2018.11.204|title-match|tajmir2019|
+tajmir2019heat|Tajmir-Riahi|2019|Inquiry into bond behavior of CFRP sheets to concrete exposed to elevated temperatures: experimental and analytical evaluation|Composites Part B: Engineering|173|106897|10.1016/j.compositesb.2019.05.108|title-match|tajmir2019|
+moghaddas2019a|Moghaddas|2019|Empirical FRP-concrete bond strength model for externally bonded reinforcement on grooves|Journal of Composites for Construction|23|04018080|10.1061/(ASCE)CC.1943-5614.0000924|title-match|moghaddas2019|
+moghaddas2019b|Moghaddas|2019|Empirical FRP-concrete effective bond length model for externally bonded reinforcement on the grooves|Composites Part B: Engineering|172|323|10.1016/j.compositesb.2019.05.068|title-match|moghaddas2019|
+moshiri2019|Moshiri|2019|Experimental and analytical study on CFRP strips-to-concrete bonded joints using EBROG method|Composites Part B: Engineering|158|437|10.1016/j.compositesb.2018.09.046|title-match|moshiri2019|
+salimian2019|Salimian|2019|Experimental evaluation of CFRP-concrete bond behavior under high loading rates using particle image velocimetry method|Journal of Composites for Construction|23|04019010|10.1061/(ASCE)CC.1943-5614.0000933|title-match|salimian2019|
+zhangzh2019|Zhang ZH|2019|Experimental investigation on the interfacial debonding between FRP sheet and concrete under medium strain rate|International Journal of Polymer Science|2019|1973453|10.1155/2019/1973453|title-match|zhangzh2019|
+sanginabadi2021|Sanginabadi|2021|Effect of aggregate content on the CFRP-concrete effective bond length: an experimental and analytical study|Composite Structures|269|114044|10.1016/j.compstruct.2021.114044|title-match|mostofinejad2019|
+fazli2022|Fazli|2022|Influence of coarse aggregate size on the bonding between CFRP sheets and metakaolin-based geopolymer concrete and ordinary concrete|Journal of Composites for Construction|26|04022004|10.1061/(ASCE)CC.1943-5614.0001193|title-match|fazli2022|
+auckland2023|Zhang J|2023|Proposed design method for EB-FRP ties debond strain encompassing short/long and thin/thick ties|Conference manuscript FRPRCS-418, distributed with 10.17608/k6.auckland.24190647|||||auckland2023|

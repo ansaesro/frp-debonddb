@@ -1,7 +1,7 @@
 {
  "profile": "tabular-data-package",
  "name": "frp-debonddb",
- "version": "0.1.0",
+ "version": "0.2.0",
  "title": "FRP-DebondDB: a provenance-tracked database of FRP-to-concrete debonding tests",
  "description": "Joint-level bond tests and flexurally strengthened beams compiled from open datasets and open-access articles. Every record keeps its source, table, row, original study, licence and quality flags.",
  "keywords": [
@@ -135,6 +135,14 @@
   {
    "title": "Li K, Cao S, Yang Y, Zhu J (2018) Bond-Slip Relationship for CFRP Sheets Externally Bonded to Concrete under Cyclic Loading",
    "path": "https://doi.org/10.3390/ma11030336"
+  },
+  {
+   "title": "Zhang, Junrui; Del Rey Castillo, Enrique; Rajendran, Ramprasath; Borwankar, Aniket (2026) Experimental Database of 3162 Unanchored FRP Bonded Strips/Ties Tests (1994-2024)",
+   "path": "https://doi.org/10.17608/k6.auckland.24190647.v6"
+  },
+  {
+   "title": "Zhang, Junrui; Del Rey Castillo, Enrique; Borwankar, Aniket (2026) Test Data of 131 Large-Scale and 2501 Collected Unanchored, Isolated Anchored, and Strip-Anchored EB-FRP Systems for RC Axial Tension Strengthening",
+   "path": "https://doi.org/10.17608/k6.auckland.30944225.v5"
   }
  ],
  "resources": [
@@ -151,9 +159,9 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 432626,
-   "hash": "sha256:41e935c77bf457f3a5d7bf286d14cafd4af0a79b3ba1b3ea00347aca4e72ca20",
-   "rows": 1328,
+   "bytes": 1575878,
+   "hash": "sha256:dc2cb3cb2962b0d1f7c568c2f5a4c057c956f68164916007bb7c5e24d68e1303",
+   "rows": 3794,
    "schema": {
     "fields": [
      {
@@ -194,6 +202,16 @@
       "name": "test_setup",
       "type": "string",
       "description": "single-lap shear, double-lap shear, beam-type bond test, not stated"
+     },
+     {
+      "name": "technique",
+      "type": "string",
+      "description": "EBR (externally bonded), EBROG (bonded on grooves) or embedded plate"
+     },
+     {
+      "name": "loading_type",
+      "type": "string",
+      "description": "monotonic, high rate, cyclic, fatigue, or shear and peeling"
      },
      {
       "name": "fibre",
@@ -807,9 +825,9 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 10078,
-   "hash": "sha256:24e46e26356d8c7689c61e8ad791550fc6ad27ca2ce740ef8e00bce5604c24b1",
-   "rows": 27,
+   "bytes": 11274,
+   "hash": "sha256:37965fdc71cd34f5ef08b9aa615fd15f43a034b23ee866a6f9621d8c4864d1c3",
+   "rows": 29,
    "schema": {
     "fields": [
      {
@@ -915,9 +933,9 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 175009,
-   "hash": "sha256:d2b7136a57d58bfd3421509e48d506219ffb69d5b13edb15dbe27ed26fa9a0d5",
-   "rows": 473,
+   "bytes": 1283671,
+   "hash": "sha256:e4813fc32994cac8da6d88bf2687be6bbdcc19d265c47dc964af45e1ac235f1d",
+   "rows": 2939,
    "schema": {
     "fields": [
      {
@@ -958,6 +976,16 @@
       "name": "test_setup",
       "type": "string",
       "description": "single-lap shear, double-lap shear, beam-type bond test, not stated"
+     },
+     {
+      "name": "technique",
+      "type": "string",
+      "description": "EBR (externally bonded), EBROG (bonded on grooves) or embedded plate"
+     },
+     {
+      "name": "loading_type",
+      "type": "string",
+      "description": "monotonic, high rate, cyclic, fatigue, or shear and peeling"
      },
      {
       "name": "fibre",
@@ -1537,9 +1565,9 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 32138,
-   "hash": "sha256:9e5b1f8792d896298ec58b0fa3d1fd647a719b3c748353d16a7dd8a04ea20922",
-   "rows": 201,
+   "bytes": 42152,
+   "hash": "sha256:81682b2bbcd6a96df1ef5050bcf27eeb8dda1906225bd2c9bda57be08a780d35",
+   "rows": 242,
    "schema": {
     "fields": [
      {
@@ -1613,9 +1641,9 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 18857,
-   "hash": "sha256:f81f04e590b387c1851ea1ce2e70ee14f36b57f0bc0cd8b6ebd32c28c34051ee",
-   "rows": 172,
+   "bytes": 170491,
+   "hash": "sha256:fe0cf2fe1c02bb03a273e69dc3fcb1ddbcb8fa8f4274a370a442446e47cd8959",
+   "rows": 1470,
    "schema": {
     "fields": [
      {
@@ -1658,7 +1686,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "bytes": 33472,
-   "hash": "sha256:e38fb127f6999d071debb418b6d85af48a823d4857423b083d84034fec15e28f",
+   "hash": "sha256:3c85b1664bacb2408a923183b1ec62b8f550fd89b397e0dd16293665ce7e627a",
    "rows": 190,
    "schema": {
     "fields": [
@@ -1716,7 +1744,7 @@
    "name": "value_conflicts",
    "path": "data/processed/value_conflicts.csv",
    "profile": "tabular-data-resource",
-   "title": "Same beam with different failure moment in two sources",
+   "title": "Repeated tests for which two sources give different values",
    "licenses": [
     {
      "name": "CC-BY-4.0"
@@ -1725,21 +1753,13 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 1276,
-   "hash": "sha256:4ef18aa1aaed45ed2066f62621b2b8e07b221f3914af64496fb79e481739ce52",
-   "rows": 20,
+   "bytes": 31002,
+   "hash": "sha256:c87046a894a0b3b0c1e32d16a77eabe08344e38f48480fb884c52cdfc624a394",
+   "rows": 392,
    "schema": {
     "fields": [
      {
-      "name": "record_a",
-      "type": "string"
-     },
-     {
-      "name": "record_b",
-      "type": "string"
-     },
-     {
-      "name": "specimen",
+      "name": "level",
       "type": "string"
      },
      {
@@ -1747,15 +1767,31 @@
       "type": "string"
      },
      {
-      "name": "M_a_kNm",
+      "name": "specimen",
+      "type": "string"
+     },
+     {
+      "name": "variable",
+      "type": "string"
+     },
+     {
+      "name": "record_a",
+      "type": "string"
+     },
+     {
+      "name": "value_a",
       "type": "number"
      },
      {
-      "name": "M_b_kNm",
+      "name": "record_b",
+      "type": "string"
+     },
+     {
+      "name": "value_b",
       "type": "number"
      },
      {
-      "name": "ratio",
+      "name": "ratio_b_a",
       "type": "number"
      }
     ],
@@ -1777,8 +1813,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 7012,
-   "hash": "sha256:857624cd5075f8f5e449da4aa9c2e25f73926e58c060a02788308626609f422f",
+   "bytes": 7084,
+   "hash": "sha256:189dff18e05851b486d590ff3ef18cc5c69acae6226fc9bded826b811776348f",
    "rows": 24,
    "schema": {
     "fields": [
@@ -1837,9 +1873,9 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 4282,
-   "hash": "sha256:933ca06cf4322def73ffb111d9cd8dc520557556f0e21608e0436eef3306e2ea",
-   "rows": 33,
+   "bytes": 4551,
+   "hash": "sha256:2f1d6233c6bdd26a66734f9e6a34d2fae1457c48ea80b5c56814802c4c82da9d",
+   "rows": 35,
    "schema": {
     "fields": [
      {
@@ -1885,9 +1921,9 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 5496,
-   "hash": "sha256:e2e65a9715045a7917de195ce30288fbace6676e9f893079d04f7022ec781745",
-   "rows": 76,
+   "bytes": 5686,
+   "hash": "sha256:e9aacda0a5ef9d063430fb57ec1fb2b8bdd5d0621a8d93e964c435def9b4bc4f",
+   "rows": 78,
    "schema": {
     "fields": [
      {
@@ -1929,9 +1965,9 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 6583,
-   "hash": "sha256:c0749ca6841349d51ca5b8d6463bc17da3259ce76f3993aa5eb9dc13fb5094db",
-   "rows": 45,
+   "bytes": 5905,
+   "hash": "sha256:b7af4ed379c4bea0bff64b55aebe2ac0ac9d6c4a07709aab456823fe34abdd55",
+   "rows": 55,
    "schema": {
     "fields": [
      {
@@ -1948,10 +1984,6 @@
      },
      {
       "name": "effect",
-      "type": "string"
-     },
-     {
-      "name": "meaning_es",
       "type": "string"
      }
     ],

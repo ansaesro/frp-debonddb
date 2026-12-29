@@ -1,0 +1,6 @@
+law,parameters,log_likelihood,AIC,K,K_low,K_high,x,x_low,x_high,t,t_low,t_high,K_change,K_change_low,K_change_high
+Terms of Chen and Teng,7,298.49,-582.98,0.431,0.412,0.45,,,,,,,,,
+and another level from 1 mm,8,307.693,-599.386,0.469,0.444,0.495,,,,-0.134,-0.195,-0.073,,,
+and growth beyond Le,8,314.34,-612.68,0.462,0.44,0.483,0.089,0.058,0.119,,,,,,
+and both (adopted),9,325.775,-633.55,0.506,0.478,0.534,0.094,0.064,0.125,-0.147,-0.208,-0.087,,,
+and another stiffness exponent from 1 mm,10,332.028,-644.057,0.534,0.502,0.565,0.099,0.068,0.129,1.118,0.416,1.82,-0.108,-0.167,-0.048

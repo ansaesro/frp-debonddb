@@ -25,26 +25,1324 @@ joint,J-HUA20-003,J-HUA20-098,probable,"same geometry, FRP and load; only the co
 joint,J-HUA20-005,J-HUA20-102,probable,"same geometry, FRP and load; only the concrete strength differs"
 joint,J-HUA20-109,J-HUA20-306,probable,"same geometry, FRP and load; only the concrete strength differs"
 joint,J-HUA20-451,J-HUA20-659,probable,same thesis entered under two spellings; same load and bond length
-joint,J-HUA20-612,J-LIU25-008,probable,load and 5 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-628,J-LIU25-013,probable,load and 5 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-615,J-LIU25-017,probable,load and 5 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-790,J-LIU25-274,certain,load and 6 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-791,J-LIU25-275,certain,load and 6 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-792,J-LIU25-276,certain,load and 6 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-793,J-LIU25-277,certain,load and 6 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-794,J-LIU25-278,certain,load and 6 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-795,J-LIU25-279,certain,load and 6 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-796,J-LIU25-280,certain,load and 6 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-797,J-LIU25-281,certain,load and 6 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-798,J-LIU25-282,certain,load and 6 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-799,J-LIU25-283,certain,load and 6 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-800,J-LIU25-284,certain,load and 6 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-801,J-LIU25-285,certain,load and 6 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-802,J-LIU25-286,certain,load and 6 of 6 parameters coincide; primary reference recovered
-joint,J-HUA20-803,J-LIU25-287,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-008,J-AKL23-806,certain,"the source lists the same tests under two labels, Taljsten (1994) and Toutanji et al. (2007); same load and 6 of 6 parameters"
+joint,J-AKL23-009,J-AKL23-807,certain,"the source lists the same tests under two labels, Taljsten (1994) and Toutanji et al. (2007); same load and 6 of 6 parameters"
+joint,J-AKL23-010,J-AKL23-808,certain,"the source lists the same tests under two labels, Taljsten (1994) and Toutanji et al. (2007); same load and 6 of 6 parameters"
+joint,J-AKL23-011,J-AKL23-809,certain,"the source lists the same tests under two labels, Taljsten (1994) and Toutanji et al. (2007); same load and 6 of 6 parameters"
+joint,J-AKL23-012,J-AKL23-810,certain,"the source lists the same tests under two labels, Taljsten (1994) and Toutanji et al. (2007); same load and 6 of 6 parameters"
+joint,J-AKL23-013,J-AKL23-811,certain,"the source lists the same tests under two labels, Taljsten (1994) and Toutanji et al. (2007); same load and 6 of 6 parameters"
+joint,J-AKL23-014,J-AKL23-812,certain,"the source lists the same tests under two labels, Taljsten (1994) and Toutanji et al. (2007); same load and 6 of 6 parameters"
+joint,J-AKL23-015,J-AKL23-813,certain,"the source lists the same tests under two labels, Taljsten (1994) and Toutanji et al. (2007); same load and 6 of 6 parameters"
+joint,J-AKL23-016,J-AKL23-814,certain,"the source lists the same tests under two labels, Taljsten (1994) and Toutanji et al. (2007); same load and 6 of 6 parameters"
+joint,J-AKL23-017,J-AKL23-815,certain,"the source lists the same tests under two labels, Taljsten (1994) and Toutanji et al. (2007); same load and 6 of 6 parameters"
+joint,J-AKL23-343,J-AKL23-034,certain,"the source lists the same tests under two labels, Maeda (2001) and Maeda et al. (1997); same load and 6 of 6 parameters"
+joint,J-AKL23-344,J-AKL23-035,certain,"the source lists the same tests under two labels, Maeda (2001) and Maeda et al. (1997); same load and 6 of 6 parameters"
+joint,J-AKL23-345,J-AKL23-036,certain,"the source lists the same tests under two labels, Maeda (2001) and Maeda et al. (1997); same load and 6 of 6 parameters"
+joint,J-AKL23-346,J-AKL23-039,certain,"the source lists the same tests under two labels, Maeda (2001) and Maeda et al. (1997); same load and 6 of 6 parameters"
+joint,J-AKL23-347,J-AKL23-040,certain,"the source lists the same tests under two labels, Maeda (2001) and Maeda et al. (1997); same load and 6 of 6 parameters"
+joint,J-AKL23-1460,J-AKL23-1606,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1461,J-AKL23-1607,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1462,J-AKL23-1608,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1463,J-AKL23-1609,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1464,J-AKL23-1610,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1465,J-AKL23-1611,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1466,J-AKL23-1612,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1467,J-AKL23-1613,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1468,J-AKL23-1614,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1469,J-AKL23-1615,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1470,J-AKL23-1616,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1471,J-AKL23-1617,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1472,J-AKL23-1618,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1473,J-AKL23-1619,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1474,J-AKL23-1620,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1475,J-AKL23-1621,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1476,J-AKL23-1622,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1477,J-AKL23-1623,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1478,J-AKL23-1624,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1479,J-AKL23-1625,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1480,J-AKL23-1626,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1481,J-AKL23-1627,certain,"the source lists the same tests under two labels, Hosseini and Mostofinejad (2013-a) and Hosseini and Mostofinejad (2014); same load and 6 of 6 parameters"
+joint,J-AKL23-1994,J-AKL23-2146,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1995,J-AKL23-2147,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1996,J-AKL23-2148,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1997,J-AKL23-2149,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1998,J-AKL23-2150,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1999,J-AKL23-2151,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2000,J-AKL23-2152,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2001,J-AKL23-2153,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2002,J-AKL23-2154,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2003,J-AKL23-2155,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2004,J-AKL23-2156,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2005,J-AKL23-2157,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2006,J-AKL23-2158,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2007,J-AKL23-2159,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2008,J-AKL23-2160,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2009,J-AKL23-2161,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2010,J-AKL23-2162,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2011,J-AKL23-2163,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2014,J-AKL23-2164,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2015,J-AKL23-2165,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2020,J-AKL23-2166,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2021,J-AKL23-2167,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2022,J-AKL23-2168,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2023,J-AKL23-2169,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2026,J-AKL23-2170,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2027,J-AKL23-2171,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2028,J-AKL23-2172,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2029,J-AKL23-2173,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2034,J-AKL23-2174,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2035,J-AKL23-2175,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2036,J-AKL23-2176,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2037,J-AKL23-2177,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2040,J-AKL23-2178,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2041,J-AKL23-2179,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2050,J-AKL23-2180,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2051,J-AKL23-2181,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2052,J-AKL23-2182,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2053,J-AKL23-2183,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2056,J-AKL23-2184,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2057,J-AKL23-2185,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2058,J-AKL23-2186,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2060,J-AKL23-2187,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2065,J-AKL23-2188,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2066,J-AKL23-2189,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2067,J-AKL23-2190,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2068,J-AKL23-2191,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2069,J-AKL23-2192,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2070,J-AKL23-2193,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2071,J-AKL23-2194,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2072,J-AKL23-2195,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2075,J-AKL23-2196,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2076,J-AKL23-2197,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2077,J-AKL23-2198,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2078,J-AKL23-2199,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2079,J-AKL23-2200,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2080,J-AKL23-2201,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2081,J-AKL23-2202,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2082,J-AKL23-2203,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2087,J-AKL23-2204,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2088,J-AKL23-2205,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2089,J-AKL23-2206,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2090,J-AKL23-2207,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2093,J-AKL23-2208,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2094,J-AKL23-2209,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2097,J-AKL23-2210,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2098,J-AKL23-2211,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2099,J-AKL23-2212,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2100,J-AKL23-2213,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2103,J-AKL23-2214,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2104,J-AKL23-2215,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2105,J-AKL23-2216,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2113,J-AKL23-2217,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2115,J-AKL23-2218,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2116,J-AKL23-2219,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2117,J-AKL23-2220,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2132,J-AKL23-2235,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2133,J-AKL23-2236,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2136,J-AKL23-2239,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2122,J-AKL23-2221,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2123,J-AKL23-2222,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2124,J-AKL23-2223,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2125,J-AKL23-2224,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2128,J-AKL23-2225,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2129,J-AKL23-2226,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2138,J-AKL23-2233,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2139,J-AKL23-2234,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2142,J-AKL23-2237,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2143,J-AKL23-2238,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2134,J-AKL23-2227,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2135,J-AKL23-2228,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2140,J-AKL23-2229,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2141,J-AKL23-2230,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2144,J-AKL23-2231,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-2145,J-AKL23-2232,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1940,J-AKL23-2348,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1941,J-AKL23-2349,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1942,J-AKL23-2350,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1943,J-AKL23-2351,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1944,J-AKL23-2352,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1945,J-AKL23-2353,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1946,J-AKL23-2354,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1947,J-AKL23-2355,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1948,J-AKL23-2356,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1949,J-AKL23-2357,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1950,J-AKL23-2358,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1951,J-AKL23-2359,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1952,J-AKL23-2360,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1953,J-AKL23-2361,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1954,J-AKL23-2362,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1955,J-AKL23-2363,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1956,J-AKL23-2364,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1957,J-AKL23-2365,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1958,J-AKL23-2366,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1959,J-AKL23-2367,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1960,J-AKL23-2368,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1961,J-AKL23-2369,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1962,J-AKL23-2370,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1963,J-AKL23-2371,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1964,J-AKL23-2372,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1965,J-AKL23-2373,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1966,J-AKL23-2374,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1967,J-AKL23-2375,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1968,J-AKL23-2376,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1969,J-AKL23-2377,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1970,J-AKL23-2378,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1971,J-AKL23-2379,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1972,J-AKL23-2380,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1973,J-AKL23-2381,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1974,J-AKL23-2382,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1975,J-AKL23-2383,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1976,J-AKL23-2384,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1977,J-AKL23-2385,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1978,J-AKL23-2386,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1979,J-AKL23-2387,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1980,J-AKL23-2388,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1981,J-AKL23-2389,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1982,J-AKL23-2390,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1983,J-AKL23-2391,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1984,J-AKL23-2392,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1985,J-AKL23-2393,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1986,J-AKL23-2394,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1987,J-AKL23-2395,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1988,J-AKL23-2396,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1989,J-AKL23-2397,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1990,J-AKL23-2398,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1991,J-AKL23-2399,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-396,J-AKL23-694,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-397,J-AKL23-695,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-393,J-AKL23-688,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-394,J-AKL23-689,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-395,J-AKL23-690,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-374,J-AKL23-686,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-359,J-AKL23-678,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-377,J-AKL23-687,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-363,J-AKL23-693,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-387,J-AKL23-677,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-390,J-AKL23-680,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-383,J-AKL23-672,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-384,J-AKL23-673,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-385,J-AKL23-674,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-386,J-AKL23-675,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-392,J-AKL23-681,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-388,J-AKL23-676,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-391,J-AKL23-679,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-382,J-AKL23-696,probable,"two papers with the same authors, or one that reuses the tests of the other; same load and 5 of 6 parameters"
+joint,J-AKL23-381,J-AKL23-691,probable,"two papers with the same authors, or one that reuses the tests of the other; same load and 5 of 6 parameters"
+joint,J-AKL23-378,J-AKL23-682,probable,"two papers with the same authors, or one that reuses the tests of the other; same load and 5 of 6 parameters"
+joint,J-AKL23-379,J-AKL23-683,probable,"two papers with the same authors, or one that reuses the tests of the other; same load and 5 of 6 parameters"
+joint,J-AKL23-380,J-AKL23-684,probable,"two papers with the same authors, or one that reuses the tests of the other; same load and 5 of 6 parameters"
+joint,J-AKL23-112,J-AKL23-145,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-113,J-AKL23-146,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-114,J-AKL23-147,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-115,J-AKL23-148,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-116,J-AKL23-149,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-117,J-AKL23-150,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-118,J-AKL23-151,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-119,J-AKL23-152,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-120,J-AKL23-153,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-121,J-AKL23-154,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-122,J-AKL23-155,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-123,J-AKL23-156,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-125,J-AKL23-158,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-126,J-AKL23-159,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-127,J-AKL23-160,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-128,J-AKL23-161,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-129,J-AKL23-162,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-130,J-AKL23-163,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-131,J-AKL23-164,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-568,J-AKL23-580,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-569,J-AKL23-581,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-570,J-AKL23-582,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-571,J-AKL23-583,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-572,J-AKL23-584,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-573,J-AKL23-585,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-574,J-AKL23-586,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-575,J-AKL23-587,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-567,J-AKL23-579,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-577,J-AKL23-589,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-576,J-AKL23-588,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-566,J-AKL23-578,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-566,J-AKL23-665,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-567,J-AKL23-666,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-574,J-AKL23-667,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-576,J-AKL23-669,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-577,J-AKL23-670,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-575,J-AKL23-668,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-586,J-AKL23-667,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-587,J-AKL23-668,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-579,J-AKL23-666,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-589,J-AKL23-670,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-588,J-AKL23-669,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-578,J-AKL23-665,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1472,J-AKL23-1560,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1468,J-AKL23-1552,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1469,J-AKL23-1551,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1467,J-AKL23-1547,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1479,J-AKL23-1556,probable,"two papers with the same authors, or one that reuses the tests of the other; same load and 5 of 6 parameters"
+joint,J-AKL23-079,J-AKL23-401,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-080,J-AKL23-402,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-081,J-AKL23-403,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-001,J-AKL23-042,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-002,J-AKL23-043,probable,"two papers with the same authors, or one that reuses the tests of the other; same load and 5 of 6 parameters"
+joint,J-AKL23-003,J-AKL23-044,probable,"two papers with the same authors, or one that reuses the tests of the other; same load and 5 of 6 parameters"
+joint,J-AKL23-004,J-AKL23-045,probable,"two papers with the same authors, or one that reuses the tests of the other; same load and 4 of 6 parameters"
+joint,J-AKL23-035,J-AKL23-113,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-036,J-AKL23-114,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-040,J-AKL23-118,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-035,J-AKL23-146,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-036,J-AKL23-147,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-040,J-AKL23-151,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-799,J-AKL23-816,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-802,J-AKL23-818,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1910,J-AKL23-2296,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-1911,J-AKL23-2297,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-126,J-AKL23-664,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-159,J-AKL23-664,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-355,J-AKL23-671,certain,"two papers with the same authors, or one that reuses the tests of the other; same load and 6 of 6 parameters"
+joint,J-AKL23-301,J-AKL23-171,certain,same specimen name; 14.09 kN is half of the total load of 28.18 kN that the source gives for J-AKL23-171
+joint,J-AKL23-302,J-AKL23-172,certain,same specimen name; 13.87 kN is half of the total load of 27.74 kN that the source gives for J-AKL23-172
+joint,J-AKL23-303,J-AKL23-173,certain,same specimen name; 15.085 kN is half of the total load of 30.17 kN that the source gives for J-AKL23-173
+joint,J-AKL23-304,J-AKL23-174,certain,same specimen name; 14.54 kN is half of the total load of 29.08 kN that the source gives for J-AKL23-174
+joint,J-AKL23-305,J-AKL23-175,certain,same specimen name; 15.14 kN is half of the total load of 30.28 kN that the source gives for J-AKL23-175
+joint,J-AKL23-306,J-AKL23-176,certain,same specimen name; 15.29 kN is half of the total load of 30.58 kN that the source gives for J-AKL23-176
+joint,J-AKL23-283,J-AKL23-177,certain,same specimen name; 12.76 kN is half of the total load of 25.52 kN that the source gives for J-AKL23-177
+joint,J-AKL23-284,J-AKL23-178,certain,same specimen name; 12.855 kN is half of the total load of 25.71 kN that the source gives for J-AKL23-178
+joint,J-AKL23-285,J-AKL23-179,certain,same specimen name; 11.88 kN is half of the total load of 23.76 kN that the source gives for J-AKL23-179
+joint,J-AKL23-277,J-AKL23-180,certain,same specimen name; 12.195 kN is half of the total load of 24.39 kN that the source gives for J-AKL23-180
+joint,J-AKL23-278,J-AKL23-181,certain,same specimen name; 11.795 kN is half of the total load of 23.59 kN that the source gives for J-AKL23-181
+joint,J-AKL23-279,J-AKL23-182,certain,same specimen name; 12.225 kN is half of the total load of 24.45 kN that the source gives for J-AKL23-182
+joint,J-AKL23-274,J-AKL23-183,certain,same specimen name; 18.905 kN is half of the total load of 37.82 kN that the source gives for J-AKL23-183
+joint,J-AKL23-275,J-AKL23-184,certain,same specimen name; 16.96 kN is half of the total load of 33.92 kN that the source gives for J-AKL23-184
+joint,J-AKL23-276,J-AKL23-185,certain,same specimen name; 16.635 kN is half of the total load of 33.27 kN that the source gives for J-AKL23-185
+joint,J-AKL23-271,J-AKL23-186,certain,same specimen name; 25.63 kN is half of the total load of 51.26 kN that the source gives for J-AKL23-186
+joint,J-AKL23-272,J-AKL23-187,certain,same specimen name; 25.325 kN is half of the total load of 50.65 kN that the source gives for J-AKL23-187
+joint,J-AKL23-273,J-AKL23-188,certain,same specimen name; 27.24 kN is half of the total load of 54.48 kN that the source gives for J-AKL23-188
+joint,J-AKL23-280,J-AKL23-189,certain,same specimen name; 19.49 kN is half of the total load of 38.98 kN that the source gives for J-AKL23-189
+joint,J-AKL23-281,J-AKL23-190,certain,same specimen name; 19.475 kN is half of the total load of 38.95 kN that the source gives for J-AKL23-190
+joint,J-AKL23-282,J-AKL23-191,certain,same specimen name; 16.245 kN is half of the total load of 32.49 kN that the source gives for J-AKL23-191
+joint,J-AKL23-298,J-AKL23-192,certain,same specimen name; 12.855 kN is half of the total load of 25.71 kN that the source gives for J-AKL23-192
+joint,J-AKL23-299,J-AKL23-193,certain,same specimen name; 12.175 kN is half of the total load of 24.35 kN that the source gives for J-AKL23-193
+joint,J-AKL23-300,J-AKL23-194,certain,same specimen name; 12.71 kN is half of the total load of 25.42 kN that the source gives for J-AKL23-194
+joint,J-AKL23-292,J-AKL23-195,certain,same specimen name; 8.755 kN is half of the total load of 17.51 kN that the source gives for J-AKL23-195
+joint,J-AKL23-293,J-AKL23-196,certain,same specimen name; 8.73 kN is half of the total load of 17.46 kN that the source gives for J-AKL23-196
+joint,J-AKL23-294,J-AKL23-197,certain,same specimen name; 10.02 kN is half of the total load of 20.04 kN that the source gives for J-AKL23-197
+joint,J-AKL23-289,J-AKL23-198,certain,same specimen name; 15.35 kN is half of the total load of 30.7 kN that the source gives for J-AKL23-198
+joint,J-AKL23-290,J-AKL23-199,certain,same specimen name; 16.86 kN is half of the total load of 33.72 kN that the source gives for J-AKL23-199
+joint,J-AKL23-291,J-AKL23-200,certain,same specimen name; 16.29 kN is half of the total load of 32.58 kN that the source gives for J-AKL23-200
+joint,J-AKL23-286,J-AKL23-201,certain,same specimen name; 20.64 kN is half of the total load of 41.28 kN that the source gives for J-AKL23-201
+joint,J-AKL23-287,J-AKL23-202,certain,same specimen name; 22.285 kN is half of the total load of 44.57 kN that the source gives for J-AKL23-202
+joint,J-AKL23-288,J-AKL23-203,certain,same specimen name; 23.57 kN is half of the total load of 47.14 kN that the source gives for J-AKL23-203
+joint,J-AKL23-295,J-AKL23-204,certain,same specimen name; 16.56 kN is half of the total load of 33.12 kN that the source gives for J-AKL23-204
+joint,J-AKL23-296,J-AKL23-205,certain,same specimen name; 16.25 kN is half of the total load of 32.5 kN that the source gives for J-AKL23-205
+joint,J-AKL23-297,J-AKL23-206,certain,same specimen name; 14.64 kN is half of the total load of 29.28 kN that the source gives for J-AKL23-206
+joint,J-AKL23-277,J-AKL23-234,certain,"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP 100 mm wide instead of 50 mm"
+joint,J-AKL23-278,J-AKL23-235,certain,"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP 100 mm wide instead of 50 mm"
+joint,J-AKL23-279,J-AKL23-236,certain,"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP 100 mm wide instead of 50 mm"
+joint,J-AKL23-274,J-AKL23-237,certain,"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP 100 mm wide instead of 50 mm"
+joint,J-AKL23-275,J-AKL23-238,certain,"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP 100 mm wide instead of 50 mm"
+joint,J-AKL23-276,J-AKL23-239,certain,"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP 100 mm wide instead of 50 mm"
+joint,J-AKL23-271,J-AKL23-240,certain,"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP 100 mm wide instead of 50 mm"
+joint,J-AKL23-272,J-AKL23-241,certain,"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP 100 mm wide instead of 50 mm"
+joint,J-AKL23-273,J-AKL23-242,certain,"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP 100 mm wide instead of 50 mm"
+joint,J-AKL23-280,J-AKL23-243,certain,"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP 100 mm wide instead of 50 mm"
+joint,J-AKL23-281,J-AKL23-244,certain,"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP 100 mm wide instead of 50 mm"
+joint,J-AKL23-282,J-AKL23-245,certain,"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP 100 mm wide instead of 50 mm"
+joint,J-AKL23-283,J-AKL23-246,certain,"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP 100 mm wide instead of 50 mm"
+joint,J-AKL23-284,J-AKL23-247,certain,"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP 100 mm wide instead of 50 mm"
+joint,J-AKL23-285,J-AKL23-248,certain,"papers with common authors; the 15 loads of the series are equal after rounding to 0.05 kN, but this paper is listed with an FRP 100 mm wide instead of 50 mm"
+joint,J-AKL23-259,J-AKL23-265,certain,plate tests listed again under a second paper; same load and 5 of 6 parameters
+joint,J-AKL23-260,J-AKL23-266,certain,plate tests listed again under a second paper; same load and 5 of 6 parameters
+joint,J-AKL23-261,J-AKL23-267,certain,plate tests listed again under a second paper; same load and 5 of 6 parameters
+joint,J-AKL23-262,J-AKL23-268,certain,plate tests listed again under a second paper; same load and 5 of 6 parameters
+joint,J-AKL23-263,J-AKL23-269,certain,plate tests listed again under a second paper; same load and 5 of 6 parameters
+joint,J-AKL23-264,J-AKL23-270,certain,plate tests listed again under a second paper; same load and 5 of 6 parameters
+joint,J-AKL23-440,J-AKL23-536,certain,"reference specimens of one series listed again in another series of the same study; same load, geometry and materials"
+joint,J-AKL23-442,J-AKL23-537,certain,"reference specimens of one series listed again in another series of the same study; same load, geometry and materials"
+joint,J-AKL23-441,J-AKL23-538,certain,"reference specimens of one series listed again in another series of the same study; same load, geometry and materials"
+joint,J-AKL23-348,J-HUA20-672,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-349,J-HUA20-673,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-350,J-HUA20-674,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-351,J-HUA20-675,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-352,J-HUA20-676,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-353,J-HUA20-677,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-354,J-HUA20-678,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1230,J-HUA20-307,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1231,J-HUA20-308,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1232,J-HUA20-309,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1233,J-HUA20-310,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1234,J-HUA20-311,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1235,J-HUA20-312,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1236,J-HUA20-313,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1237,J-HUA20-314,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1238,J-HUA20-315,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1239,J-HUA20-316,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1240,J-HUA20-317,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1241,J-HUA20-318,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1242,J-HUA20-319,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1243,J-HUA20-320,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1244,J-HUA20-321,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1245,J-HUA20-322,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1246,J-HUA20-323,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1247,J-HUA20-324,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1248,J-HUA20-325,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1252,J-HUA20-326,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1253,J-HUA20-327,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1255,J-HUA20-329,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1256,J-HUA20-330,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1263,J-HUA20-335,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1254,J-HUA20-328,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1258,J-HUA20-331,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1259,J-HUA20-332,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1262,J-HUA20-334,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1260,J-HUA20-333,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-1264,J-HUA20-463,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1265,J-HUA20-464,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1266,J-HUA20-465,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1267,J-HUA20-466,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1269,J-HUA20-467,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1270,J-HUA20-468,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1271,J-HUA20-469,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1272,J-HUA20-470,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1273,J-HUA20-471,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1274,J-HUA20-472,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1276,J-HUA20-473,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1277,J-HUA20-474,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1278,J-HUA20-475,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-027,J-HUA20-487,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-028,J-HUA20-488,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-030,J-HUA20-490,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-031,J-HUA20-491,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-032,J-HUA20-492,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-033,J-HUA20-493,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-020,J-HUA20-481,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-021,J-HUA20-482,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-022,J-HUA20-483,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-024,J-HUA20-484,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-025,J-HUA20-485,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-026,J-HUA20-486,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-029,J-HUA20-489,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-018,J-HUA20-479,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-019,J-HUA20-480,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1395,J-HUA20-826,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1398,J-HUA20-829,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1402,J-HUA20-833,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1399,J-HUA20-830,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1400,J-HUA20-831,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1396,J-HUA20-827,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1401,J-HUA20-832,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1397,J-HUA20-828,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-357,J-HUA20-610,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-358,J-HUA20-611,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-359,J-HUA20-612,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-360,J-HUA20-613,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-361,J-HUA20-614,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-362,J-HUA20-615,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-363,J-HUA20-616,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-364,J-HUA20-617,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-366,J-HUA20-619,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-369,J-HUA20-620,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-370,J-HUA20-621,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-368,J-HUA20-618,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-372,J-HUA20-622,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-373,J-HUA20-623,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-374,J-HUA20-624,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-375,J-HUA20-625,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-377,J-HUA20-626,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-378,J-HUA20-627,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-379,J-HUA20-628,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-398,J-HUA20-476,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-399,J-HUA20-477,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-400,J-HUA20-478,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-940,J-HUA20-661,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-941,J-HUA20-662,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-942,J-HUA20-663,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-943,J-HUA20-664,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-944,J-HUA20-665,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-945,J-HUA20-666,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-946,J-HUA20-667,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-947,J-HUA20-668,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-948,J-HUA20-669,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-949,J-HUA20-670,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-950,J-HUA20-671,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-313,J-HUA20-679,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-314,J-HUA20-680,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-315,J-HUA20-681,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-316,J-HUA20-682,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-317,J-HUA20-683,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-318,J-HUA20-684,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-319,J-HUA20-685,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-320,J-HUA20-686,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-321,J-HUA20-687,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-322,J-HUA20-688,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-323,J-HUA20-689,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-324,J-HUA20-690,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-325,J-HUA20-691,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-326,J-HUA20-692,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-329,J-HUA20-693,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-330,J-HUA20-694,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-335,J-HUA20-695,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-336,J-HUA20-696,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-337,J-HUA20-697,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-338,J-HUA20-698,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-339,J-HUA20-699,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-340,J-HUA20-700,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-341,J-HUA20-701,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-342,J-HUA20-702,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1460,J-HUA20-834,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1461,J-HUA20-835,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1462,J-HUA20-836,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1463,J-HUA20-837,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1464,J-HUA20-838,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1465,J-HUA20-839,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1466,J-HUA20-840,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1467,J-HUA20-841,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1468,J-HUA20-842,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1469,J-HUA20-843,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1470,J-HUA20-844,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1471,J-HUA20-845,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1472,J-HUA20-846,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1473,J-HUA20-847,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1474,J-HUA20-848,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1475,J-HUA20-849,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1476,J-HUA20-850,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1477,J-HUA20-851,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1478,J-HUA20-852,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1479,J-HUA20-853,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1480,J-HUA20-854,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1481,J-HUA20-855,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-401,J-HUA20-790,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-402,J-HUA20-791,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-403,J-HUA20-792,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-100,J-HUA20-807,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-101,J-HUA20-808,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-102,J-HUA20-809,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-103,J-HUA20-810,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-104,J-HUA20-811,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-105,J-HUA20-812,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-106,J-HUA20-813,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-107,J-HUA20-814,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-108,J-HUA20-815,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-109,J-HUA20-816,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-110,J-HUA20-817,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-111,J-HUA20-818,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1572,J-HUA20-763,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1573,J-HUA20-764,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1574,J-HUA20-765,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1575,J-HUA20-766,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1577,J-HUA20-767,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1578,J-HUA20-768,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1579,J-HUA20-769,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1580,J-HUA20-770,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1581,J-HUA20-771,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1582,J-HUA20-772,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1583,J-HUA20-773,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1584,J-HUA20-774,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1585,J-HUA20-775,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1282,J-HUA20-393,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1283,J-HUA20-394,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1284,J-HUA20-395,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1285,J-HUA20-396,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1286,J-HUA20-397,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1287,J-HUA20-398,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1288,J-HUA20-399,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1289,J-HUA20-400,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1290,J-HUA20-401,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1291,J-HUA20-402,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1292,J-HUA20-403,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1293,J-HUA20-404,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1294,J-HUA20-405,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1295,J-HUA20-406,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1296,J-HUA20-407,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1297,J-HUA20-408,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1298,J-HUA20-409,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1299,J-HUA20-410,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1300,J-HUA20-411,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1301,J-HUA20-412,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1302,J-HUA20-413,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1303,J-HUA20-414,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1304,J-HUA20-415,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1305,J-HUA20-416,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1306,J-HUA20-417,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1307,J-HUA20-418,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1308,J-HUA20-419,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1309,J-HUA20-420,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1310,J-HUA20-421,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1311,J-HUA20-422,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1312,J-HUA20-423,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1313,J-HUA20-424,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1314,J-HUA20-425,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1315,J-HUA20-426,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1316,J-HUA20-427,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1317,J-HUA20-428,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1318,J-HUA20-429,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1319,J-HUA20-430,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1320,J-HUA20-431,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1321,J-HUA20-432,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1322,J-HUA20-433,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1323,J-HUA20-434,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1324,J-HUA20-435,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1325,J-HUA20-436,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1326,J-HUA20-437,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1327,J-HUA20-438,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1328,J-HUA20-439,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1329,J-HUA20-440,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1330,J-HUA20-441,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1331,J-HUA20-442,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1332,J-HUA20-443,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1333,J-HUA20-444,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1334,J-HUA20-445,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1335,J-HUA20-446,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1336,J-HUA20-447,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1337,J-HUA20-448,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1338,J-HUA20-449,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-036,J-HUA20-003,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-039,J-HUA20-004,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-040,J-HUA20-005,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-034,J-HUA20-001,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-035,J-HUA20-002,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-265,J-HUA20-111,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-266,J-HUA20-112,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-267,J-HUA20-113,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-268,J-HUA20-114,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-269,J-HUA20-115,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-270,J-HUA20-116,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-280,J-HUA20-126,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-283,J-HUA20-128,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-285,J-HUA20-130,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-275,J-HUA20-118,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-281,J-HUA20-127,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-274,J-HUA20-117,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-276,J-HUA20-119,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-284,J-HUA20-129,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-277,J-HUA20-123,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-279,J-HUA20-125,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-278,J-HUA20-124,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-289,J-HUA20-134,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-290,J-HUA20-135,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-291,J-HUA20-136,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-293,J-HUA20-138,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-294,J-HUA20-139,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-295,J-HUA20-140,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-296,J-HUA20-141,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-297,J-HUA20-142,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-300,J-HUA20-145,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-298,J-HUA20-143,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-299,J-HUA20-144,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-292,J-HUA20-137,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-302,J-HUA20-147,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-304,J-HUA20-149,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-305,J-HUA20-150,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-306,J-HUA20-151,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-303,J-HUA20-148,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-301,J-HUA20-146,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-271,J-HUA20-120,probable,same study in both compilations; same load and 3 of 6 parameters
+joint,J-AKL23-273,J-HUA20-122,probable,same study in both compilations; same load and 3 of 6 parameters
+joint,J-AKL23-272,J-HUA20-121,probable,same study in both compilations; same load and 3 of 6 parameters
+joint,J-AKL23-288,J-HUA20-133,probable,same study in both compilations; same load and 3 of 6 parameters
+joint,J-AKL23-287,J-HUA20-132,probable,same study in both compilations; same load and 3 of 6 parameters
+joint,J-AKL23-286,J-HUA20-131,probable,same study in both compilations; same load and 3 of 6 parameters
+joint,J-AKL23-958,J-HUA20-781,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-963,J-HUA20-786,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-955,J-HUA20-778,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-966,J-HUA20-789,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-960,J-HUA20-783,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-964,J-HUA20-787,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-954,J-HUA20-777,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-965,J-HUA20-788,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-951,J-HUA20-776,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-961,J-HUA20-784,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-959,J-HUA20-782,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-957,J-HUA20-780,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-956,J-HUA20-779,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-962,J-HUA20-785,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-916,J-HUA20-370,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-917,J-HUA20-371,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-918,J-HUA20-372,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-919,J-HUA20-373,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-920,J-HUA20-374,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-921,J-HUA20-375,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-922,J-HUA20-376,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-923,J-HUA20-377,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-924,J-HUA20-378,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-925,J-HUA20-379,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-926,J-HUA20-380,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-927,J-HUA20-381,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-929,J-HUA20-382,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-930,J-HUA20-383,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-931,J-HUA20-384,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-932,J-HUA20-385,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-933,J-HUA20-386,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-934,J-HUA20-387,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-935,J-HUA20-388,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-936,J-HUA20-389,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-937,J-HUA20-390,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-938,J-HUA20-391,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-939,J-HUA20-392,probable,same study in both compilations; same load and 4 of 6 parameters
+joint,J-AKL23-494,J-HUA20-174,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-495,J-HUA20-175,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-496,J-HUA20-176,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-497,J-HUA20-177,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-498,J-HUA20-178,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-499,J-HUA20-179,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-500,J-HUA20-180,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-501,J-HUA20-181,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-502,J-HUA20-182,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-503,J-HUA20-183,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-510,J-HUA20-190,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-511,J-HUA20-191,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-512,J-HUA20-192,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-513,J-HUA20-193,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-514,J-HUA20-194,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-517,J-HUA20-195,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-518,J-HUA20-196,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-504,J-HUA20-184,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-505,J-HUA20-185,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-506,J-HUA20-186,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-507,J-HUA20-187,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-508,J-HUA20-188,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-509,J-HUA20-189,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-519,J-HUA20-197,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-520,J-HUA20-198,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-521,J-HUA20-199,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-522,J-HUA20-200,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-523,J-HUA20-201,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-740,J-HUA20-336,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-741,J-HUA20-337,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-742,J-HUA20-338,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-743,J-HUA20-339,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-744,J-HUA20-340,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-745,J-HUA20-341,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-746,J-HUA20-342,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-747,J-HUA20-343,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-748,J-HUA20-344,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-749,J-HUA20-345,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-750,J-HUA20-346,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-751,J-HUA20-347,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-752,J-HUA20-348,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-753,J-HUA20-349,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-754,J-HUA20-350,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-755,J-HUA20-351,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-756,J-HUA20-352,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-757,J-HUA20-353,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-758,J-HUA20-354,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-759,J-HUA20-355,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-760,J-HUA20-356,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-761,J-HUA20-357,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-762,J-HUA20-358,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-763,J-HUA20-359,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-764,J-HUA20-360,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-765,J-HUA20-361,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-766,J-HUA20-362,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-767,J-HUA20-363,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-768,J-HUA20-364,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-769,J-HUA20-365,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-770,J-HUA20-366,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-771,J-HUA20-367,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-772,J-HUA20-368,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-773,J-HUA20-369,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-774,J-HUA20-635,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-775,J-HUA20-636,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-776,J-HUA20-637,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-777,J-HUA20-638,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-778,J-HUA20-639,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-779,J-HUA20-640,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-780,J-HUA20-641,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-781,J-HUA20-642,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-782,J-HUA20-643,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-783,J-HUA20-644,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-784,J-HUA20-645,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-785,J-HUA20-646,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-786,J-HUA20-647,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-787,J-HUA20-648,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-788,J-HUA20-649,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-789,J-HUA20-650,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-790,J-HUA20-651,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-791,J-HUA20-652,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-792,J-HUA20-653,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-793,J-HUA20-654,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-794,J-HUA20-655,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-795,J-HUA20-656,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-796,J-HUA20-657,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-797,J-HUA20-658,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-046,J-HUA20-066,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-047,J-HUA20-067,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-048,J-HUA20-068,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-049,J-HUA20-069,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-050,J-HUA20-070,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-051,J-HUA20-071,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-056,J-HUA20-072,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-057,J-HUA20-073,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-058,J-HUA20-074,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-059,J-HUA20-075,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-060,J-HUA20-076,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-061,J-HUA20-077,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-062,J-HUA20-078,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-063,J-HUA20-079,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-064,J-HUA20-080,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-065,J-HUA20-081,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-066,J-HUA20-082,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-067,J-HUA20-083,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-068,J-HUA20-084,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-069,J-HUA20-085,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-070,J-HUA20-086,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-075,J-HUA20-087,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-076,J-HUA20-088,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-077,J-HUA20-089,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-078,J-HUA20-090,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-001,J-HUA20-450,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-002,J-HUA20-659,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-003,J-HUA20-452,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-004,J-HUA20-660,probable,same study in both compilations; same load and 3 of 6 parameters
+joint,J-AKL23-572,J-HUA20-629,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-573,J-HUA20-630,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-577,J-HUA20-634,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-576,J-HUA20-633,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-574,J-HUA20-631,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-575,J-HUA20-632,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-008,J-HUA20-453,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-009,J-HUA20-454,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-010,J-HUA20-455,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-011,J-HUA20-456,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-012,J-HUA20-457,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-013,J-HUA20-458,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-014,J-HUA20-459,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-015,J-HUA20-460,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-016,J-HUA20-461,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-017,J-HUA20-462,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-113,J-HUA20-097,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-116,J-HUA20-100,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-117,J-HUA20-101,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-118,J-HUA20-102,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-121,J-HUA20-104,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-122,J-HUA20-105,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-127,J-HUA20-110,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-114,J-HUA20-098,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-115,J-HUA20-099,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-123,J-HUA20-106,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-126,J-HUA20-109,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-125,J-HUA20-108,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-120,J-HUA20-103,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-112,J-HUA20-096,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1628,J-HUA20-703,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1630,J-HUA20-704,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1631,J-HUA20-705,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1632,J-HUA20-706,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1633,J-HUA20-707,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1634,J-HUA20-708,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1636,J-HUA20-709,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1637,J-HUA20-710,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1638,J-HUA20-711,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1639,J-HUA20-712,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1640,J-HUA20-713,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1641,J-HUA20-714,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1642,J-HUA20-715,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1643,J-HUA20-716,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1644,J-HUA20-717,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1645,J-HUA20-718,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1646,J-HUA20-719,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1647,J-HUA20-720,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1648,J-HUA20-721,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1649,J-HUA20-722,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1650,J-HUA20-723,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1651,J-HUA20-724,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1652,J-HUA20-725,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1653,J-HUA20-726,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1654,J-HUA20-727,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1655,J-HUA20-728,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1656,J-HUA20-729,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1657,J-HUA20-730,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1658,J-HUA20-731,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1659,J-HUA20-732,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1660,J-HUA20-733,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1661,J-HUA20-734,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1662,J-HUA20-735,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1663,J-HUA20-736,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1664,J-HUA20-737,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1665,J-HUA20-738,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1666,J-HUA20-739,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1667,J-HUA20-740,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1668,J-HUA20-741,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1669,J-HUA20-742,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1091,J-HUA20-495,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1092,J-HUA20-496,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1093,J-HUA20-497,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1094,J-HUA20-498,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1095,J-HUA20-499,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1096,J-HUA20-500,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1097,J-HUA20-501,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1098,J-HUA20-502,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1099,J-HUA20-503,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1100,J-HUA20-504,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1101,J-HUA20-505,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1102,J-HUA20-506,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1103,J-HUA20-507,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1104,J-HUA20-508,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1105,J-HUA20-509,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1106,J-HUA20-510,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1107,J-HUA20-511,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1109,J-HUA20-513,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1110,J-HUA20-514,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1112,J-HUA20-515,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1113,J-HUA20-516,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1114,J-HUA20-517,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1115,J-HUA20-518,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1116,J-HUA20-519,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1117,J-HUA20-520,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1118,J-HUA20-521,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1119,J-HUA20-522,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1120,J-HUA20-523,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1121,J-HUA20-524,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1122,J-HUA20-525,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1123,J-HUA20-526,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1124,J-HUA20-527,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1125,J-HUA20-528,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1131,J-HUA20-534,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1132,J-HUA20-535,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1133,J-HUA20-536,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1134,J-HUA20-537,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1135,J-HUA20-538,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1136,J-HUA20-539,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1137,J-HUA20-540,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1138,J-HUA20-541,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1139,J-HUA20-542,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1140,J-HUA20-543,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1141,J-HUA20-544,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1090,J-HUA20-494,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1108,J-HUA20-512,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1126,J-HUA20-529,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1127,J-HUA20-530,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1128,J-HUA20-531,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1129,J-HUA20-532,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1130,J-HUA20-533,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-234,J-HUA20-152,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-235,J-HUA20-153,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-236,J-HUA20-154,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-237,J-HUA20-155,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-238,J-HUA20-156,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-239,J-HUA20-157,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-240,J-HUA20-158,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-241,J-HUA20-159,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-242,J-HUA20-160,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-243,J-HUA20-161,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-244,J-HUA20-162,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-246,J-HUA20-163,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-247,J-HUA20-164,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-248,J-HUA20-165,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-249,J-HUA20-166,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-250,J-HUA20-167,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-251,J-HUA20-168,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-252,J-HUA20-169,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-253,J-HUA20-170,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-254,J-HUA20-171,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-255,J-HUA20-172,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-256,J-HUA20-173,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1482,J-HUA20-545,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1483,J-HUA20-546,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1484,J-HUA20-547,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1485,J-HUA20-548,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1495,J-HUA20-558,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1496,J-HUA20-559,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1497,J-HUA20-560,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1498,J-HUA20-561,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1508,J-HUA20-571,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1509,J-HUA20-572,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1510,J-HUA20-573,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1511,J-HUA20-574,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1521,J-HUA20-584,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1522,J-HUA20-585,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1523,J-HUA20-586,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1524,J-HUA20-587,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1534,J-HUA20-597,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1535,J-HUA20-598,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1536,J-HUA20-599,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1537,J-HUA20-600,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1486,J-HUA20-549,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1487,J-HUA20-550,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1488,J-HUA20-551,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1489,J-HUA20-552,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1490,J-HUA20-553,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1491,J-HUA20-554,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1492,J-HUA20-555,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1493,J-HUA20-556,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1494,J-HUA20-557,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1499,J-HUA20-562,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1500,J-HUA20-563,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1501,J-HUA20-564,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1502,J-HUA20-565,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1503,J-HUA20-566,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1504,J-HUA20-567,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1505,J-HUA20-568,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1506,J-HUA20-569,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1507,J-HUA20-570,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1512,J-HUA20-575,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1513,J-HUA20-576,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1514,J-HUA20-577,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1515,J-HUA20-578,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1516,J-HUA20-579,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1517,J-HUA20-580,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1518,J-HUA20-581,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1519,J-HUA20-582,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1520,J-HUA20-583,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1525,J-HUA20-588,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1526,J-HUA20-589,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1527,J-HUA20-590,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1528,J-HUA20-591,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1529,J-HUA20-592,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1530,J-HUA20-593,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1531,J-HUA20-594,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1532,J-HUA20-595,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1533,J-HUA20-596,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1538,J-HUA20-601,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1539,J-HUA20-602,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1540,J-HUA20-603,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1541,J-HUA20-604,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1542,J-HUA20-605,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1543,J-HUA20-606,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1544,J-HUA20-607,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1545,J-HUA20-608,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1546,J-HUA20-609,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-590,J-HUA20-007,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-591,J-HUA20-008,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-592,J-HUA20-009,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-593,J-HUA20-010,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-594,J-HUA20-011,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-595,J-HUA20-012,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-596,J-HUA20-013,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-597,J-HUA20-014,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-598,J-HUA20-015,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-599,J-HUA20-016,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-600,J-HUA20-017,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-601,J-HUA20-018,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-602,J-HUA20-019,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-603,J-HUA20-020,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-604,J-HUA20-021,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-605,J-HUA20-022,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-626,J-HUA20-039,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-612,J-HUA20-023,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-613,J-HUA20-024,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-614,J-HUA20-025,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-615,J-HUA20-026,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-616,J-HUA20-027,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-617,J-HUA20-028,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-618,J-HUA20-029,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-619,J-HUA20-030,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-620,J-HUA20-031,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-621,J-HUA20-032,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-624,J-HUA20-035,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-627,J-HUA20-037,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-631,J-HUA20-040,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-633,J-HUA20-041,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-636,J-HUA20-042,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-637,J-HUA20-043,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-638,J-HUA20-044,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-639,J-HUA20-045,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-640,J-HUA20-046,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-641,J-HUA20-047,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-642,J-HUA20-048,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-643,J-HUA20-049,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-644,J-HUA20-050,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-645,J-HUA20-051,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-646,J-HUA20-052,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-647,J-HUA20-053,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-648,J-HUA20-054,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-649,J-HUA20-055,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-650,J-HUA20-056,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-651,J-HUA20-057,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-654,J-HUA20-058,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-655,J-HUA20-059,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-656,J-HUA20-060,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-657,J-HUA20-061,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-658,J-HUA20-062,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-659,J-HUA20-063,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-660,J-HUA20-064,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-661,J-HUA20-065,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-622,J-HUA20-033,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-623,J-HUA20-034,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-628,J-HUA20-038,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-630,J-HUA20-036,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-355,J-HUA20-006,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1339,J-HUA20-743,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1340,J-HUA20-744,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1341,J-HUA20-745,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1342,J-HUA20-746,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1343,J-HUA20-747,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1344,J-HUA20-748,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1345,J-HUA20-749,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1346,J-HUA20-750,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1347,J-HUA20-751,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1348,J-HUA20-752,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1349,J-HUA20-753,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1350,J-HUA20-754,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1351,J-HUA20-755,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1352,J-HUA20-756,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1353,J-HUA20-757,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1354,J-HUA20-758,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1355,J-HUA20-759,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1356,J-HUA20-760,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1357,J-HUA20-761,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1358,J-HUA20-762,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-142,J-HUA20-093,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-143,J-HUA20-094,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-144,J-HUA20-095,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-140,J-HUA20-091,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-141,J-HUA20-092,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-967,J-HUA20-202,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-968,J-HUA20-203,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-971,J-HUA20-204,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-972,J-HUA20-205,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-975,J-HUA20-208,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-974,J-HUA20-206,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-976,J-HUA20-207,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-978,J-HUA20-209,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-979,J-HUA20-210,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-981,J-HUA20-211,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-982,J-HUA20-212,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-983,J-HUA20-213,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-984,J-HUA20-214,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-985,J-HUA20-215,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-987,J-HUA20-216,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-988,J-HUA20-217,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-989,J-HUA20-218,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-990,J-HUA20-219,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-991,J-HUA20-220,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-992,J-HUA20-221,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-993,J-HUA20-222,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-994,J-HUA20-223,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-995,J-HUA20-224,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-996,J-HUA20-225,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-997,J-HUA20-226,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-998,J-HUA20-227,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-999,J-HUA20-228,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1002,J-HUA20-229,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1003,J-HUA20-230,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1004,J-HUA20-231,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1007,J-HUA20-232,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1034,J-HUA20-259,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1035,J-HUA20-260,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1036,J-HUA20-261,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1037,J-HUA20-262,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1044,J-HUA20-263,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1045,J-HUA20-264,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1046,J-HUA20-265,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1047,J-HUA20-266,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1048,J-HUA20-267,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1049,J-HUA20-268,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1051,J-HUA20-269,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1052,J-HUA20-270,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1053,J-HUA20-271,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1054,J-HUA20-272,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1055,J-HUA20-273,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1056,J-HUA20-274,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1057,J-HUA20-275,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1058,J-HUA20-276,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1059,J-HUA20-277,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1060,J-HUA20-278,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1009,J-HUA20-234,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1010,J-HUA20-235,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1011,J-HUA20-236,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1012,J-HUA20-237,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1013,J-HUA20-238,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1014,J-HUA20-239,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1015,J-HUA20-240,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1016,J-HUA20-241,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1017,J-HUA20-242,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1018,J-HUA20-243,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1019,J-HUA20-244,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1020,J-HUA20-245,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1021,J-HUA20-246,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1022,J-HUA20-247,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1023,J-HUA20-248,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1024,J-HUA20-249,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1025,J-HUA20-250,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1026,J-HUA20-251,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1027,J-HUA20-252,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1028,J-HUA20-253,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1029,J-HUA20-254,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1030,J-HUA20-255,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1031,J-HUA20-256,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1032,J-HUA20-257,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1033,J-HUA20-258,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1065,J-HUA20-279,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1066,J-HUA20-280,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1067,J-HUA20-281,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1068,J-HUA20-282,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1069,J-HUA20-283,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1070,J-HUA20-284,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1071,J-HUA20-285,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1072,J-HUA20-286,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1073,J-HUA20-287,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1074,J-HUA20-288,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1075,J-HUA20-289,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1076,J-HUA20-290,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1078,J-HUA20-292,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1079,J-HUA20-293,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1080,J-HUA20-294,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1081,J-HUA20-295,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1082,J-HUA20-296,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1083,J-HUA20-297,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1084,J-HUA20-298,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1085,J-HUA20-299,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1086,J-HUA20-300,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1087,J-HUA20-301,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1088,J-HUA20-302,certain,same study in both compilations; same load and 6 of 6 parameters
+joint,J-AKL23-1008,J-HUA20-233,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-1077,J-HUA20-291,certain,same study in both compilations; same load and 5 of 6 parameters
+joint,J-AKL23-096,J-HUA20-803,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-664,J-HUA20-306,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-082,J-HUA20-793,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-083,J-HUA20-794,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-084,J-HUA20-795,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-085,J-HUA20-796,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-086,J-HUA20-797,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-087,J-HUA20-798,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-088,J-HUA20-799,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-089,J-HUA20-800,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-090,J-HUA20-801,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-091,J-HUA20-802,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-157,J-HUA20-107,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-043,J-HUA20-451,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-348,J-HUA20-819,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-349,J-HUA20-820,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-351,J-HUA20-822,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-354,J-HUA20-825,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-352,J-HUA20-823,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-350,J-HUA20-821,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-097,J-HUA20-804,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-353,J-HUA20-824,certain,same tests listed under a related paper; same load and 6 of 6 parameters
+joint,J-AKL23-663,J-HUA20-304,probable,same tests listed under a related paper; same load and 5 of 6 parameters
+joint,J-AKL23-662,J-HUA20-305,probable,same tests listed under a related paper; same load and 5 of 6 parameters
+joint,J-AKL23-383,J-LIU25-297,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-384,J-LIU25-298,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-385,J-LIU25-299,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-401,J-LIU25-274,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-402,J-LIU25-275,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-403,J-LIU25-276,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-096,J-LIU25-287,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-082,J-LIU25-277,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-083,J-LIU25-278,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-084,J-LIU25-279,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-085,J-LIU25-280,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-086,J-LIU25-281,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-087,J-LIU25-282,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-088,J-LIU25-283,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-089,J-LIU25-284,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-090,J-LIU25-285,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-091,J-LIU25-286,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-379,J-LIU25-013,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-393,J-LIU25-015,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-829,J-LIU25-256,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-832,J-LIU25-259,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-833,J-LIU25-260,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-834,J-LIU25-261,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-836,J-LIU25-263,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-837,J-LIU25-264,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-839,J-LIU25-266,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-840,J-LIU25-267,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-841,J-LIU25-268,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-842,J-LIU25-269,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-846,J-LIU25-273,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-682,J-LIU25-012,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1361,J-LIU25-291,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1362,J-LIU25-292,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1363,J-LIU25-293,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1364,J-LIU25-294,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1967,J-LIU25-246,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1956,J-LIU25-219,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1958,J-LIU25-221,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1944,J-LIU25-206,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1945,J-LIU25-207,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1946,J-LIU25-208,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1947,J-LIU25-209,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1948,J-LIU25-210,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1949,J-LIU25-211,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1950,J-LIU25-212,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1951,J-LIU25-213,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1952,J-LIU25-214,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1953,J-LIU25-215,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1954,J-LIU25-216,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1955,J-LIU25-217,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1960,J-LIU25-222,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1961,J-LIU25-223,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1962,J-LIU25-224,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1963,J-LIU25-225,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1964,J-LIU25-226,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1965,J-LIU25-227,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1966,J-LIU25-228,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1968,J-LIU25-230,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1969,J-LIU25-231,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1970,J-LIU25-232,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1971,J-LIU25-233,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1972,J-LIU25-234,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1973,J-LIU25-235,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1974,J-LIU25-236,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1975,J-LIU25-237,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1976,J-LIU25-238,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1977,J-LIU25-239,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1978,J-LIU25-240,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1979,J-LIU25-241,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1980,J-LIU25-242,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1981,J-LIU25-243,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1982,J-LIU25-244,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1983,J-LIU25-245,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1985,J-LIU25-247,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1986,J-LIU25-248,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1987,J-LIU25-249,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1988,J-LIU25-250,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1989,J-LIU25-251,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1990,J-LIU25-252,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1991,J-LIU25-253,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1957,J-LIU25-218,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1959,J-LIU25-220,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1984,J-LIU25-229,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-2142,J-LIU25-254,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-2143,J-LIU25-255,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1940,J-LIU25-001,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1941,J-LIU25-002,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1942,J-LIU25-003,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-1943,J-LIU25-004,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-2241,J-LIU25-136,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-2252,J-LIU25-027,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-2250,J-LIU25-022,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-2251,J-LIU25-023,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-2253,J-LIU25-025,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-2254,J-LIU25-026,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-2256,J-LIU25-028,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-2257,J-LIU25-029,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-2258,J-LIU25-030,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-2259,J-LIU25-031,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-2260,J-LIU25-032,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-2261,J-LIU25-033,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-2255,J-LIU25-024,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-838,J-LIU25-265,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-835,J-LIU25-262,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-845,J-LIU25-272,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-844,J-LIU25-271,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-830,J-LIU25-257,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-831,J-LIU25-258,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-843,J-LIU25-270,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-362,J-LIU25-017,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-359,J-LIU25-008,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-382,J-LIU25-021,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-381,J-LIU25-018,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-380,J-LIU25-014,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-396,J-LIU25-019,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-397,J-LIU25-020,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-394,J-LIU25-016,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-387,J-LIU25-007,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-390,J-LIU25-010,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-386,J-LIU25-005,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-392,J-LIU25-011,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-388,J-LIU25-006,probable,load and 5 of 6 parameters coincide; primary reference recovered
+joint,J-AKL23-391,J-LIU25-009,probable,load and 5 of 6 parameters coincide; primary reference recovered
 joint,J-HUA20-804,J-LIU25-288,certain,load and 6 of 6 parameters coincide; primary reference recovered
 joint,J-HUA20-805,J-LIU25-289,certain,load and 6 of 6 parameters coincide; primary reference recovered
 joint,J-HUA20-806,J-LIU25-290,certain,load and 6 of 6 parameters coincide; primary reference recovered
+joint,J-SOA19-001,J-AKL23-2282,certain,same article; same load and 6 of 6 parameters
+joint,J-SOA19-002,J-AKL23-2283,certain,same article; same load and 6 of 6 parameters
+joint,J-SOA19-003,J-AKL23-2284,certain,same article; same load and 6 of 6 parameters
+joint,J-SOA19-004,J-AKL23-2285,certain,same article; same load and 6 of 6 parameters
+joint,J-SOA19-005,J-AKL23-2286,certain,same article; same load and 6 of 6 parameters
+joint,J-SOA19-006,J-AKL23-2287,certain,same article; same load and 6 of 6 parameters
 beam,B-COD23-011,B-THA21-057,certain,"same study and specimen name, same section; reported loads in ratio 2.00"
 beam,B-COD23-013,B-THA21-059,certain,"same study and specimen name, same section; reported loads in ratio 2.00"
 beam,B-COD23-014,B-THA21-060,certain,"same study and specimen name, same section; reported loads in ratio 2.00"

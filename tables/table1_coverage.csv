@@ -1,6 +1,8 @@
 level,source_id,source,doi,licence,records,canonical,duplicates,primary_studies
-joint,HUA20,Huang 2020,10.17632/hfk9syw9v5.1,CC-BY-NC-3.0,855,829,26,37
-joint,LIU25,Liu 2025,10.5281/zenodo.17524080,CC-BY-4.0,299,279,20,3
+joint,AKL23,Zhang 2026a,10.17608/k6.auckland.24190647.v6,CC-BY-4.0,2407,2035,372,78
+joint,HUA20,Huang 2020,10.17632/hfk9syw9v5.1,CC-BY-NC-3.0,855,3,852,37
+joint,LIU25,Liu 2025,10.5281/zenodo.17524080,CC-BY-4.0,299,173,126,11
+joint,AKL25,Zhang 2026b,10.17608/k6.auckland.30944225.v5,CC-BY-4.0,59,59,0,1
 joint,LIU22,Liu 2022,10.1038/s41598-022-22537-x,CC-BY-4.0,30,30,0,1
 joint,MEN20,Mensah 2020,10.3390/polym12112466,CC-BY-4.0,24,24,0,1
 joint,HEJ20,He 2020,10.3390/ma13071530,CC-BY-4.0,18,18,0,1

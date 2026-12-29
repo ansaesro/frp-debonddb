@@ -31,6 +31,11 @@ V = dict(K, open_j=OJ, open_b=OB, unique=K["joints_unique"] + K["beams_unique"],
          records_by=K["records"] - K["records_nc"], p_as=F["P_BASIS_ASSUMED"] + F["P_BASIS_NOT_STATED"], inferred=F["LOAD_BASIS_INFERRED"],
          env_s=rng("Sulfate wet-dry (days)"), env_f=rng("Freeze-thaw (cycles)"), env_o=rng("Outdoor, subtropical (days)"), env_t=rng("Service temperature (°C)"), env_c=rng("Steel corrosion (% mass loss)"), env_h=rng("Fire-damaged concrete (peak °C)"),
          **{f"{a}_{s}": K["cv"][MD[a]][SC[s]] for a in MD for s in SC})
+Q = json.loads((ROOT / "tables" / "joints_key.json").read_text(encoding="utf8"))
+cv = {(a, b): m for a, b, _, _, m, _ in Q["cv"]}
+ag = {a: p for a, p, _ in Q["overlap"]["agreement"]}
+V.update(ref_n=Q["n"]["ref"], ref_s=Q["n"]["ref_studies"], hua_in=Q["overlap"]["hua"], var_b=Q["variance"]["share_between"], liu_exact=Q["overlap"]["liu_exact"], decoy=Q["overlap"]["decoy_mean"], dis_K=100 - ag["FRP stiffness"], dis_fc=100 - ag["Concrete strength"],
+         **{f"r_{k}_{s}": cv[v, m] for k, m in (("gb", "Gradient boosting"), ("pl", "Power law"), ("ct", "Chen & Teng, one factor")) for s, v in (("a", "Random split"), ("d", "Whole studies held out"))})
 rb = pd.read_csv(ROOT / "tables" / "table12_model_robustness.csv").iloc[:-1][["studies_held_out", "on_mechanical_residual_studies_held_out"]]
 V.update(rb_min=rb.min().min(), rb_max=rb.max().max())
 assert rb.max().max() <= K["cv"][MD["ct"]][SC["d"]] + .001  # the sentence in the paper relies on this

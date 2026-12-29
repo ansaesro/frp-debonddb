@@ -1,0 +1,28 @@
+model,groups,MAPE,p25,p75,tests
+"Chen & Teng, one factor",3,25.9,19.5,32.7,77.0
+"Chen & Teng, one factor",5,24.8,20.9,30.3,116.0
+"Chen & Teng, one factor",8,23.7,19.3,29.5,204.5
+"Chen & Teng, one factor",12,22.4,17.9,28.8,304.0
+"Chen & Teng, one factor",17,21.8,17.5,28.8,420.0
+"Chen & Teng, one factor",23,21.6,17.5,28.5,548.5
+"Chen & Teng, one factor",30,21.4,18.0,28.3,716.0
+"Chen & Teng, one factor",38,21.5,17.9,28.8,907.5
+"Chen & Teng, one factor",46,21.4,17.8,29.4,1093.5
+Gradient boosting,3,45.5,36.6,56.6,77.0
+Gradient boosting,5,42.6,32.6,56.2,116.0
+Gradient boosting,8,35.8,29.1,43.9,204.5
+Gradient boosting,12,34.5,30.1,41.0,304.0
+Gradient boosting,17,32.8,27.2,38.2,420.0
+Gradient boosting,23,30.7,25.8,35.4,548.5
+Gradient boosting,30,30.5,23.1,35.9,716.0
+Gradient boosting,38,28.7,23.0,35.5,907.5
+Gradient boosting,46,26.6,19.8,32.5,1093.5
+Power law,3,39.8,30.9,67.0,77.0
+Power law,5,32.4,27.1,41.8,116.0
+Power law,8,28.8,23.3,35.4,204.5
+Power law,12,26.3,20.9,31.6,304.0
+Power law,17,24.5,20.9,29.2,420.0
+Power law,23,23.4,19.9,28.3,548.5
+Power law,30,22.4,19.2,27.4,716.0
+Power law,38,21.7,18.1,27.0,907.5
+Power law,46,20.6,17.5,27.1,1093.5

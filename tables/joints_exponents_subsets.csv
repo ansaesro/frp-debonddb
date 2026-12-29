@@ -1,0 +1,9 @@
+subset,n,K,K_low,K_high,fc,fc_low,fc_high
+All reference joints,1259,0.506,0.478,0.534,0.151,0.111,0.191
+"Under 1 mm, mostly sheets",864,0.529,0.499,0.56,0.176,0.131,0.222
+"1 mm or more, mostly plates",395,0.439,0.381,0.497,0.091,0.025,0.158
+Carbon only,1006,0.529,0.491,0.566,0.15,0.101,0.2
+Concrete under 35 MPa,526,0.516,0.475,0.556,0.253,0.152,0.355
+Concrete of 35 MPa or more,733,0.505,0.466,0.544,0.149,0.051,0.248
+Single-lap tests only,965,0.494,0.462,0.526,0.151,0.103,0.199
+Compilation without the Auckland tests,1203,0.501,0.47,0.531,0.148,0.107,0.19

@@ -1,0 +1,130 @@
+record_id,study_id,groove_depth_mm,groove_width_mm,gain,flat_joints,failure
+J-AKL23-1549,hosseini2013,,,1.494,2,FRP rupture
+J-AKL23-1550,hosseini2013,,,1.558,2,FRP rupture
+J-AKL23-1553,hosseini2013,,,1.507,2,FRP rupture
+J-AKL23-1554,hosseini2013,,,1.464,2,FRP rupture
+J-AKL23-1557,hosseini2013,,,1.504,2,FRP rupture
+J-AKL23-1558,hosseini2013,,,1.658,2,FRP rupture
+J-AKL23-1561,hosseini2013,,,1.598,2,FRP rupture
+J-AKL23-1562,hosseini2013,,,1.655,2,FRP rupture
+J-AKL23-1720,ghorbani2017,,,1.713,1,FRP rupture
+J-AKL23-1721,ghorbani2017,,,1.604,1,FRP rupture
+J-AKL23-1820,mostofinejad2018,2.0,,1.033,2,debonding
+J-AKL23-1821,mostofinejad2018,2.0,,1.062,2,debonding
+J-AKL23-1822,mostofinejad2018,2.0,,1.032,2,debonding
+J-AKL23-1823,mostofinejad2018,2.0,,0.973,2,debonding
+J-AKL23-1824,mostofinejad2018,2.0,,1.156,2,debonding
+J-AKL23-1825,mostofinejad2018,2.0,,1.065,2,debonding
+J-AKL23-1826,mostofinejad2018,2.0,,1.156,2,debonding
+J-AKL23-1827,mostofinejad2018,2.0,,1.109,2,debonding
+J-AKL23-1828,mostofinejad2018,2.0,,1.239,2,debonding
+J-AKL23-1829,mostofinejad2018,2.0,,1.17,2,debonding
+J-AKL23-1830,mostofinejad2018,2.0,,1.221,2,debonding
+J-AKL23-1831,mostofinejad2018,2.0,,1.132,2,debonding
+J-AKL23-1832,mostofinejad2018,2.0,,1.413,2,debonding
+J-AKL23-1833,mostofinejad2018,2.0,,1.34,2,debonding
+J-AKL23-1834,mostofinejad2018,2.0,,1.254,2,debonding
+J-AKL23-1835,mostofinejad2018,2.0,,1.159,2,debonding
+J-AKL23-1836,mostofinejad2018,2.0,,1.212,2,debonding
+J-AKL23-1837,mostofinejad2018,2.0,,1.231,2,debonding
+J-AKL23-1838,mostofinejad2018,5.0,,1.442,2,debonding
+J-AKL23-1839,mostofinejad2018,5.0,,1.386,2,debonding
+J-AKL23-1840,mostofinejad2018,5.0,,1.435,2,debonding
+J-AKL23-1841,mostofinejad2018,5.0,,1.411,2,debonding
+J-AKL23-1842,mostofinejad2018,5.0,,1.437,2,FRP rupture
+J-AKL23-1843,mostofinejad2018,5.0,,1.407,2,FRP rupture
+J-AKL23-1844,mostofinejad2018,5.0,,1.408,2,debonding
+J-AKL23-1845,mostofinejad2018,5.0,,1.37,2,debonding
+J-AKL23-1846,mostofinejad2018,5.0,,1.549,2,FRP rupture
+J-AKL23-1847,mostofinejad2018,5.0,,1.618,2,FRP rupture
+J-AKL23-1848,mostofinejad2018,5.0,,1.507,2,FRP rupture
+J-AKL23-1849,mostofinejad2018,5.0,,1.477,2,FRP rupture
+J-AKL23-1850,mostofinejad2018,5.0,,1.475,2,debonding
+J-AKL23-1851,mostofinejad2018,5.0,,1.432,2,debonding
+J-AKL23-1852,mostofinejad2018,5.0,,1.357,2,FRP rupture
+J-AKL23-1853,mostofinejad2018,5.0,,1.418,2,FRP rupture
+J-AKL23-1854,mostofinejad2018,5.0,,1.475,2,FRP rupture
+J-AKL23-1855,mostofinejad2018,5.0,,1.434,2,FRP rupture
+J-AKL23-1856,mostofinejad2018,10.0,,1.681,2,FRP rupture
+J-AKL23-1857,mostofinejad2018,10.0,,1.739,2,FRP rupture
+J-AKL23-1858,mostofinejad2018,10.0,,1.633,2,FRP rupture
+J-AKL23-1859,mostofinejad2018,10.0,,1.62,2,FRP rupture
+J-AKL23-1860,mostofinejad2018,10.0,,1.657,2,FRP rupture
+J-AKL23-1861,mostofinejad2018,10.0,,1.703,2,FRP rupture
+J-AKL23-1862,mostofinejad2018,10.0,,1.512,2,FRP rupture
+J-AKL23-1863,mostofinejad2018,10.0,,1.622,2,FRP rupture
+J-AKL23-1864,mostofinejad2018,10.0,,1.539,2,FRP rupture
+J-AKL23-1865,mostofinejad2018,10.0,,1.576,2,FRP rupture
+J-AKL23-1866,mostofinejad2018,10.0,,1.655,2,FRP rupture
+J-AKL23-1867,mostofinejad2018,10.0,,1.602,2,FRP rupture
+J-AKL23-1868,mostofinejad2018,10.0,,1.582,2,FRP rupture
+J-AKL23-1869,mostofinejad2018,10.0,,1.598,2,FRP rupture
+J-AKL23-1870,mostofinejad2018,10.0,,1.345,2,FRP rupture
+J-AKL23-1871,mostofinejad2018,10.0,,1.423,2,FRP rupture
+J-AKL23-1872,mostofinejad2018,10.0,,1.553,2,FRP rupture
+J-AKL23-1873,mostofinejad2018,10.0,,1.648,2,FRP rupture
+J-AKL23-1874,mostofinejad2018,15.0,,1.576,2,FRP rupture
+J-AKL23-1875,mostofinejad2018,15.0,,1.692,2,FRP rupture
+J-AKL23-1876,mostofinejad2018,15.0,,1.625,2,FRP rupture
+J-AKL23-1877,mostofinejad2018,15.0,,1.505,2,FRP rupture
+J-AKL23-1878,mostofinejad2018,15.0,,1.543,2,FRP rupture
+J-AKL23-1879,mostofinejad2018,15.0,,1.557,2,FRP rupture
+J-AKL23-1880,mostofinejad2018,15.0,,1.45,2,FRP rupture
+J-AKL23-1881,mostofinejad2018,15.0,,1.436,2,FRP rupture
+J-AKL23-1882,mostofinejad2018,15.0,,1.531,2,FRP rupture
+J-AKL23-1883,mostofinejad2018,15.0,,1.403,2,FRP rupture
+J-AKL23-1884,mostofinejad2018,15.0,,1.501,2,FRP rupture
+J-AKL23-1885,mostofinejad2018,15.0,,1.469,2,FRP rupture
+J-AKL23-1912,tajmir2019groove,5.0,5.0,1.359,2,debonding
+J-AKL23-1913,tajmir2019groove,5.0,5.0,1.486,2,debonding
+J-AKL23-1914,tajmir2019groove,10.0,5.0,1.731,2,debonding
+J-AKL23-1915,tajmir2019groove,10.0,5.0,1.619,2,debonding
+J-AKL23-1916,tajmir2019groove,15.0,5.0,1.485,2,debonding
+J-AKL23-1917,tajmir2019groove,15.0,5.0,1.546,2,debonding
+J-AKL23-1918,tajmir2019groove,20.0,5.0,1.549,2,debonding
+J-AKL23-1919,tajmir2019groove,20.0,5.0,1.653,2,debonding
+J-AKL23-1920,tajmir2019groove,5.0,10.0,1.44,2,debonding
+J-AKL23-1921,tajmir2019groove,5.0,10.0,1.582,2,debonding
+J-AKL23-1922,tajmir2019groove,10.0,10.0,1.487,2,debonding
+J-AKL23-1923,tajmir2019groove,10.0,10.0,1.731,2,debonding
+J-AKL23-1924,tajmir2019groove,15.0,10.0,1.599,2,debonding
+J-AKL23-1925,tajmir2019groove,15.0,10.0,1.448,2,debonding
+J-AKL23-1926,tajmir2019groove,20.0,10.0,1.467,2,debonding
+J-AKL23-1927,tajmir2019groove,20.0,10.0,1.599,2,debonding
+J-AKL23-1992,moghaddas2019a,5.0,5.0,1.203,2,debonding
+J-AKL23-1993,moghaddas2019a,5.0,5.0,1.178,2,debonding
+J-AKL23-2016,moghaddas2019a,5.0,5.0,1.426,2,debonding
+J-AKL23-2017,moghaddas2019a,5.0,5.0,1.331,2,debonding
+J-AKL23-2022,moghaddas2019a,10.0,5.0,1.22,2,debonding
+J-AKL23-2023,moghaddas2019a,10.0,5.0,1.263,2,debonding
+J-AKL23-2032,moghaddas2019a,10.0,5.0,1.151,2,debonding
+J-AKL23-2033,moghaddas2019a,10.0,5.0,1.209,2,debonding
+J-AKL23-2034,moghaddas2019a,10.0,5.0,1.626,2,debonding
+J-AKL23-2035,moghaddas2019a,10.0,5.0,1.254,2,debonding
+J-AKL23-2042,moghaddas2019a,10.0,5.0,1.236,2,debonding
+J-AKL23-2043,moghaddas2019a,10.0,5.0,1.31,2,debonding
+J-AKL23-2058,moghaddas2019a,10.0,10.0,1.374,2,debonding
+J-AKL23-2059,moghaddas2019a,10.0,10.0,1.301,2,debonding
+J-AKL23-2060,moghaddas2019a,10.0,10.0,1.324,2,debonding
+J-AKL23-2065,moghaddas2019a,10.0,10.0,1.495,2,debonding
+J-AKL23-2066,moghaddas2019a,10.0,10.0,1.228,2,debonding
+J-AKL23-2067,moghaddas2019a,10.0,10.0,1.501,2,debonding
+J-AKL23-2068,moghaddas2019a,10.0,10.0,1.192,2,debonding
+J-AKL23-2079,moghaddas2019a,10.0,10.0,1.655,2,debonding
+J-AKL23-2080,moghaddas2019a,10.0,10.0,1.356,2,debonding
+J-AKL23-2091,moghaddas2019a,15.0,10.0,1.351,2,debonding
+J-AKL23-2092,moghaddas2019a,15.0,10.0,1.502,2,debonding
+J-AKL23-2095,moghaddas2019a,15.0,10.0,1.449,2,debonding
+J-AKL23-2096,moghaddas2019a,15.0,10.0,1.307,2,debonding
+J-AKL23-2118,moghaddas2019a,15.0,10.0,1.31,2,debonding
+J-AKL23-2119,moghaddas2019a,15.0,10.0,1.251,2,debonding
+J-AKL23-2124,moghaddas2019a,15.0,10.0,1.317,2,debonding
+J-AKL23-2125,moghaddas2019a,15.0,10.0,1.419,2,debonding
+J-AKL23-2242,moshiri2019,5.0,5.0,1.924,2,debonding
+J-AKL23-2243,moshiri2019,5.0,5.0,1.323,2,debonding
+J-AKL23-2244,moshiri2019,5.0,10.0,1.836,2,debonding
+J-AKL23-2245,moshiri2019,5.0,10.0,1.82,2,debonding
+J-AKL23-2246,moshiri2019,10.0,5.0,2.15,2,debonding
+J-AKL23-2247,moshiri2019,10.0,5.0,2.098,2,debonding
+J-AKL23-2248,moshiri2019,10.0,10.0,2.723,2,debonding
+J-AKL23-2249,moshiri2019,10.0,10.0,3.173,2,debonding

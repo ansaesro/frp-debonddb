@@ -22,7 +22,8 @@ from models import chen_teng_2001
 warnings.filterwarnings("ignore")
 J = pd.read_csv(OUT / "joints.csv", low_memory=False)
 J["cluster"] = J.study_id.map(pd.read_csv(OUT / "studies.csv").set_index("study_id").cluster)
-U = J[(J.source_id == "HUA20") & J.is_canonical]
+H = J[J.source_id == "HUA20"]  # the 855-test set on its own, with its internal repeats removed
+U = H[~(H.duplicate_group.notna() & H.duplicated("duplicate_group"))]
 x = np.log(U[["bc_mm", "fc_cyl_MPa", "Ef_GPa", "tf_mm", "bf_mm", "Lb_mm"]].values)
 t = U.P_u_kN.values
 y, g = np.log(t), U.cluster.values

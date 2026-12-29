@@ -1,0 +1,82 @@
+label|first_row|last_row|study_id|note
+Taljsten (1994)|1|7|taljsten1994|
+Taljsten (1994)|8|17|toutanji2007|rows 8 to 17 repeat ten joints that the same file also lists under Toutanji et al. (2007)
+Chajes et al. (1996)|18|33|chajes1996|
+Maeda et al. (1997)|34|41|maeda1997|
+Taljsten (1997)|42|45|taljsten1997|
+Takeo et al. (1997)|46|78|takeo1997|
+Kamiharako et al. (1999)|79|99|kamiharako1999|
+Kamiharako et al. (1999)|100|111|kanakubo2001|rows 100 to 111 are the means of the debonding specimens of Kanakubo et al. (2001), rows 171 to 218
+Ueda et al. (1999)|112|139|ueda1999|
+Zhao et al. (2000)|140|144|zhao_hd|
+Sato, Asano & Ueda (2000)|145|164|sato2000|
+Tripi et al. (2000)|165|170|tripi2000|
+Kanakubo et al. (2001)|171|218|kanakubo2001|
+Yang et al. (2001)|219|233|yang2001|
+Wu et al. (2001)|234|264|wu2001|
+Nakaba et al. (2001)|265|306|nakaba2001|
+Fu-quan et al. (2001)|307|342|fu2001|
+Maeda (2001)|343|347|maeda1997|the reference list of the source gives the year 1997
+Adhikary and Mutsuyoshi (2001)|348|354|adhikary2001|
+Yuan et al. (2001)|355|356|yuan2001|
+Dai (2002)|357|397|dai2002|
+Faella et al. (2002)|398|400|faella|
+Kamiharako et al. (2003)|401|403|kamiharako2003|
+Ren (2003)|404|556|ren2003|
+Ceroni et al. (2004)|557|565|ceroni2004|
+Tan (2002) & Lu et al. (2004)|566|577|tan2002|
+Lu (2004)|578|589|lu2004|
+Yao (2004)|590|661|yao2004|
+Lu (2005)|662|671|lu2005|compiled in the source paper from Wu, Tan, Yuan and others
+Dai (2005)|672|697|dai2005|
+McSweeney & Lopez (2005)|698|739|mcsweeney2005|
+Savoia and Ferracuti (2006)|740|773|savoia2006|
+Sharma et al. (2006)|774|797|sharma2006|
+Ali-Ahmad et al. (2006)|798|803|aliahmad2006|
+Toutanji et al. (2007)|804|815|toutanji2007|
+Subramaniam et al. (2007) & Ali-Ahmad (2005)|816|828|subramaniam2007|
+Ko and Sato (2007)|829|882|ko2007|
+Cao et al. (2007)|883|915|cao2007|
+Huy Binh Pham & Al-Mahaidi (2007)|916|939|pham2007|
+Fen et al. (2008)|940|950|fen2008|
+Carlo Pellegrino, Tinazzi and Modena (2008)|951|966|pellegrino2008|
+Zhou (2009)|967|1089|zhou_yw|
+Woo (2010)|1090|1208|woo2010|
+Czaderski at al. (2010)|1209|1229|czaderski2010|
+Bilotta (2011-a)|1230|1263|bilotta2011a|
+Bilotta (2011-b)|1264|1281|bilotta2011b|
+Liu (2012)|1282|1338|liu2012|
+Zhang and Smith (2012)|1339|1360|zhang2013|
+Carloni et al. (2012)|1361|1367|carloni2012|
+Alam et al. (2012)|1368|1394|alam2012|
+Czaderski and Olia (2012)|1395|1402|czaderski2012|
+Toutanji et al. (2012)|1403|1417|toutanji2012|
+Ohu et al. (2013)|1418|1459|ohu2013|
+Hosseini and Mostofinejad (2013-a)|1460|1481|hosseini2014|same 22 specimens and loads as Hosseini and Mostofinejad (2014), rows 1606 to 1627
+Wu and Jiang (2013)|1482|1546|wu2013|
+Hosseini and Mostofinejad (2013-b)|1547|1562|hosseini2013|
+Carloni and Subramaniam (2013)|1563|1568|carloni2013|
+Ko et al. (2014)|1569|1586|ko2014|
+Gravina et al. (2014)|1587|1605|gravina2014|
+Hosseini and Mostofinejad (2014)|1606|1627|hosseini2014|
+Ueno et al. (2015)|1628|1669|ueno2015|
+Ormeno et al. (2019)|1670|1679|ormeno2019|
+Adil K. Al-Tamimi et al (2015)|1680|1706|altamimi2015|
+Hugo Biscaia et al (2016)|1707|1717|biscaia2016|
+Majid Ghorbani et al (2017)|1718|1780|ghorbani2017|
+Thiago B. Carlos et al (2018)|1781|1801|carlos2018|
+Davood Mostofinejad et al (2018)|1802|1885|mostofinejad2018|
+Cheng Yuan et al (2019)|1886|1909|yuan2019hybrid|
+Amir Tajmir-Riahi et al (2019)|1910|1927|tajmir2019groove|
+Cheng Yuan et al (2018)|1928|1939|yuan2019agg|specimens defined by aggregate size: they correspond to the 2019 paper on aggregate size, not to the 2018 paper on steel fibre concrete
+Davood Mostofinejad et al (2018)|1940|1991|mostofinejad2019|specimens defined by coarse aggregate volume: they correspond to the 2019 paper
+Amirreza Moghaddas et al (2018)|1992|2145|moghaddas2019a|published online in 2018
+Amirreza Moghaddas et al (2019)|2146|2239|moghaddas2019b|
+Niloufar Moshiri et al (2019)|2240|2249|moshiri2019|
+Mohammad Sadegh Salimian et al (2019)|2250|2261|salimian2019|
+Zihua Zhang et al (2019)|2262|2281|zhangzh2019|
+Sérgio Soares et al (2019)|2282|2287|soares2019|
+Amir Tajmir-Riahi (2019)|2288|2303|tajmir2019heat|
+Cheng Yuan et al (2018)|2304|2347|yuan2020dyn|quasi-static and dynamic tests: they correspond to the 2020 paper on dynamic loading
+Khaled Sanginabadi et al (2021)|2348|2399|sanginabadi2021|
+Hamed Fazli (2022)|2400|2411|fazli2022|

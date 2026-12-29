@@ -1,0 +1,667 @@
+{
+ "n": {
+  "records": 4695,
+  "joints": 3794,
+  "beams": 901,
+  "joints_u": 2444,
+  "beams_u": 798,
+  "ref": 1259,
+  "ref_studies": 74,
+  "ref_groups": 53,
+  "studies": 241,
+  "studies_doi": 141,
+  "sources": 29,
+  "no_year": 217,
+  "open_joints": 2939,
+  "open_beams": 277
+ },
+ "steps": [
+  [
+   "Unique tests",
+   2444
+  ],
+  [
+   "Load on the bonded face known",
+   2353
+  ],
+  [
+   "All six inputs known",
+   2350
+  ],
+  [
+   "Bonded on a flat surface",
+   2043
+  ],
+  [
+   "Monotonic shear",
+   1887
+  ],
+  [
+   "No exposure",
+   1749
+  ],
+  [
+   "Failure by debonding",
+   1672
+  ],
+  [
+   "Original study identified and no major flag",
+   1292
+  ],
+  [
+   "Repeated rows inside a study removed",
+   1259
+  ]
+ ],
+ "overlap": {
+  "hua": 852,
+  "hua_n": 855,
+  "liu": 126,
+  "liu_n": 299,
+  "liu_exact": 123,
+  "decoy_mean": 2.9,
+  "decoy_max": 5,
+  "agreement": [
+   [
+    "Block width",
+    100.0,
+    835
+   ],
+   [
+    "Load",
+    98.0,
+    835
+   ],
+   [
+    "FRP width",
+    98.7,
+    835
+   ],
+   [
+    "Bond length",
+    97.8,
+    835
+   ],
+   [
+    "FRP stiffness",
+    85.5,
+    835
+   ],
+   [
+    "Concrete strength",
+    73.7,
+    835
+   ]
+  ],
+  "groups": 1051,
+  "only_nc": 3,
+  "akl_n": 2407,
+  "akl_u": 2035
+ },
+ "law": {
+  "b0": -7.1921,
+  "fc": 0.1509,
+  "K": 0.5061,
+  "bf": 0.9443,
+  "w": 0.6139,
+  "l": 0.7158,
+  "x": 0.0941,
+  "t": -0.1477,
+  "tau": 0.2506,
+  "sigma": 0.1745
+ },
+ "exponents": [
+  [
+   "fc",
+   0.25,
+   0.151,
+   0.111,
+   0.191
+  ],
+  [
+   "K",
+   0.5,
+   0.506,
+   0.478,
+   0.534
+  ],
+  [
+   "bf",
+   1.0,
+   0.944,
+   0.9,
+   0.988
+  ],
+  [
+   "w",
+   1.0,
+   0.614,
+   0.422,
+   0.806
+  ],
+  [
+   "l",
+   1.0,
+   0.716,
+   0.643,
+   0.789
+  ],
+  [
+   "x",
+   0.0,
+   0.094,
+   0.064,
+   0.125
+  ],
+  [
+   "t",
+   0.0,
+   -0.148,
+   -0.208,
+   -0.087
+  ]
+ ],
+ "exp_subsets": [
+  [
+   "All reference joints",
+   1259,
+   0.506,
+   0.478,
+   0.534,
+   0.151,
+   0.111,
+   0.191
+  ],
+  [
+   "Under 1 mm, mostly sheets",
+   864,
+   0.529,
+   0.499,
+   0.56,
+   0.176,
+   0.131,
+   0.222
+  ],
+  [
+   "1 mm or more, mostly plates",
+   395,
+   0.439,
+   0.381,
+   0.497,
+   0.091,
+   0.025,
+   0.158
+  ],
+  [
+   "Carbon only",
+   1006,
+   0.529,
+   0.491,
+   0.566,
+   0.15,
+   0.101,
+   0.2
+  ],
+  [
+   "Concrete under 35 MPa",
+   526,
+   0.516,
+   0.475,
+   0.556,
+   0.253,
+   0.152,
+   0.355
+  ],
+  [
+   "Concrete of 35 MPa or more",
+   733,
+   0.505,
+   0.466,
+   0.544,
+   0.149,
+   0.051,
+   0.248
+  ],
+  [
+   "Single-lap tests only",
+   965,
+   0.494,
+   0.462,
+   0.526,
+   0.151,
+   0.103,
+   0.199
+  ],
+  [
+   "Compilation without the Auckland tests",
+   1203,
+   0.501,
+   0.47,
+   0.531,
+   0.148,
+   0.107,
+   0.19
+  ]
+ ],
+ "plate": {
+  "level": 0.863,
+  "lo": 0.812,
+  "hi": 0.916,
+  "groups": [
+   [
+    "Cao 2007",
+    15,
+    18,
+    0.558
+   ],
+   [
+    "Pham 2007",
+    18,
+    6,
+    0.785
+   ],
+   [
+    "Bilotta 2011a and others",
+    28,
+    48,
+    0.796
+   ],
+   [
+    "Nakaba 2001 and others",
+    49,
+    6,
+    0.806
+   ],
+   [
+    "Zhang J 2023",
+    8,
+    48,
+    1.042
+   ],
+   [
+    "Ko 2007 and others",
+    18,
+    17,
+    1.11
+   ],
+   [
+    "Dai 2002 and others",
+    69,
+    3,
+    1.137
+   ]
+  ],
+  "n": 395,
+  "n_groups": 22
+ },
+ "growth": [
+  18,
+  24
+ ],
+ "series_q": {
+  "fc": [
+   0.02,
+   0.19,
+   0.42,
+   128,
+   29
+  ],
+  "K": [
+   0.28,
+   0.42,
+   0.53,
+   92,
+   31
+  ],
+  "bf": [
+   0.67,
+   0.77,
+   0.88,
+   63,
+   15
+  ],
+  "L": [
+   -0.07,
+   0.06,
+   0.17,
+   84,
+   24
+  ]
+ },
+ "variance": {
+  "between": 0.261,
+  "within": 0.186,
+  "replicate": 0.106,
+  "n_rep": 782,
+  "g_rep": 296,
+  "share_between": 66.0,
+  "share_fit": 23.0,
+  "share_rep": 11.0
+ },
+ "design": {
+  "cols": [
+   "All",
+   "Under 1 mm",
+   "1 mm or more",
+   "Bond length over 300 mm",
+   "Shorter than Le",
+   "Le or longer"
+  ],
+  "n": [
+   1259,
+   864,
+   395,
+   141,
+   269,
+   990
+  ],
+  "rows": [
+   [
+    "Chen & Teng 2001, 0.315",
+    6.2,
+    4.6,
+    9.6,
+    11.3,
+    8.2,
+    5.7,
+    11
+   ],
+   [
+    "Zhang et al. 2023, 33.64",
+    10.8,
+    8.7,
+    15.4,
+    12.8,
+    24.9,
+    7.0,
+    18
+   ]
+  ],
+  "groups": 53
+ },
+ "own": {
+  "rows": [
+   [
+    0.0,
+    28.6,
+    39.0
+   ],
+   [
+    1.0,
+    19.5,
+    33.4
+   ],
+   [
+    2.0,
+    17.6,
+    29.2
+   ],
+   [
+    3.0,
+    16.6,
+    28.1
+   ],
+   [
+    5.0,
+    15.8,
+    26.2
+   ],
+   [
+    8.0,
+    15.4,
+    24.2
+   ]
+  ],
+  "groups": 31
+ },
+ "cv": [
+  [
+   "Random split",
+   "Gradient boosting",
+   0.948,
+   0.003,
+   11.387,
+   0.128
+  ],
+  [
+   "Random split",
+   "Random forest",
+   0.95,
+   0.002,
+   11.218,
+   0.138
+  ],
+  [
+   "Random split",
+   "Power law",
+   0.883,
+   0.001,
+   20.969,
+   0.03
+  ],
+  [
+   "Random split",
+   "Refitted law",
+   0.881,
+   0.001,
+   21.019,
+   0.031
+  ],
+  [
+   "Random split",
+   "Chen & Teng, one factor",
+   0.835,
+   0.0,
+   22.999,
+   0.007
+  ],
+  [
+   "Replicates together",
+   "Gradient boosting",
+   0.935,
+   0.002,
+   13.508,
+   0.284
+  ],
+  [
+   "Replicates together",
+   "Random forest",
+   0.93,
+   0.002,
+   14.404,
+   0.302
+  ],
+  [
+   "Replicates together",
+   "Power law",
+   0.882,
+   0.001,
+   21.115,
+   0.048
+  ],
+  [
+   "Replicates together",
+   "Refitted law",
+   0.88,
+   0.001,
+   21.068,
+   0.046
+  ],
+  [
+   "Replicates together",
+   "Chen & Teng, one factor",
+   0.835,
+   0.0,
+   23.018,
+   0.023
+  ],
+  [
+   "Whole studies held out",
+   "Gradient boosting",
+   0.668,
+   0.045,
+   29.06,
+   0.529
+  ],
+  [
+   "Whole studies held out",
+   "Random forest",
+   0.634,
+   0.037,
+   31.339,
+   0.335
+  ],
+  [
+   "Whole studies held out",
+   "Power law",
+   0.868,
+   0.003,
+   22.271,
+   0.112
+  ],
+  [
+   "Whole studies held out",
+   "Refitted law",
+   0.859,
+   0.005,
+   22.656,
+   0.2
+  ],
+  [
+   "Whole studies held out",
+   "Chen & Teng, one factor",
+   0.826,
+   0.003,
+   23.386,
+   0.131
+  ]
+ ],
+ "models": [
+  [
+   "Chen & Teng 2001",
+   1.134,
+   27.234,
+   1.093,
+   0.835,
+   0.261,
+   0.186,
+   36.775
+  ],
+  [
+   "Lu et al. 2005",
+   1.146,
+   27.205,
+   1.096,
+   0.838,
+   0.259,
+   0.185,
+   34.551
+  ],
+  [
+   "Neubauer & Rostásy 1997",
+   0.869,
+   26.705,
+   0.838,
+   0.833,
+   0.255,
+   0.19,
+   76.251
+  ],
+  [
+   "Dai et al. 2005",
+   0.678,
+   28.305,
+   0.652,
+   0.846,
+   0.246,
+   0.213,
+   93.01
+  ],
+  [
+   "Maeda et al. 1997",
+   1.11,
+   34.525,
+   1.042,
+   0.845,
+   0.252,
+   0.242,
+   42.891
+  ],
+  [
+   "Zhang et al. 2023",
+   1.106,
+   29.254,
+   1.072,
+   0.815,
+   0.262,
+   0.221,
+   37.649
+  ],
+  [
+   "Refitted law (this work)",
+   1.07,
+   25.572,
+   1.03,
+   0.88,
+   0.25,
+   0.174,
+   44.162
+  ]
+ ],
+ "gaps": [
+  [
+   "FRP stiffness of 200 kN/mm or more",
+   230,
+   18.3,
+   18
+  ],
+  [
+   "Bond length over 300 mm",
+   141,
+   11.2,
+   13
+  ],
+  [
+   "Stiff and long: over 100 kN/mm and 300 mm",
+   64,
+   5.1,
+   7
+  ],
+  [
+   "Concrete of 60 MPa or more",
+   71,
+   5.6,
+   10
+  ],
+  [
+   "Concrete under 20 MPa",
+   70,
+   5.6,
+   8
+  ],
+  [
+   "FRP covering over 70% of the block width",
+   49,
+   3.9,
+   7
+  ],
+  [
+   "Glass fibre",
+   79,
+   6.3,
+   7
+  ],
+  [
+   "Basalt fibre",
+   25,
+   2.0,
+   5
+  ],
+  [
+   "Aramid fibre",
+   20,
+   1.6,
+   5
+  ]
+ ]
+}

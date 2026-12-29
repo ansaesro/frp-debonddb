@@ -24,6 +24,8 @@ both,is_canonical,boolean,,True for the one record kept per duplicate group and 
 both,licence,string,,Licence of the source from which this record was taken
 both,notes,string,,"Free text: assumptions, conflicts, study label printed in the source"
 joints,test_setup,category,,"single-lap shear, double-lap shear, beam-type bond test, not stated"
+joints,technique,category,,"EBR (externally bonded), EBROG (bonded on grooves) or embedded plate"
+joints,loading_type,category,,"monotonic, high rate, cyclic, fatigue, or shear and peeling"
 joints,n_layers,integer,,Number of FRP layers
 joints,surface_prep,string,,Concrete surface preparation when it was a test variable
 joints,bc_mm,number,mm,Concrete block width

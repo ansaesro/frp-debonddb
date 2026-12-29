@@ -20,6 +20,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 from common import OUT, ROOT
+from subsets import study_labels
 from models import aci440_strain_limit, chen_teng_2001, frp_strain_at_moment
 
 TAB, FIG = ROOT / "tables", ROOT / "figures"
@@ -42,7 +43,7 @@ L = pd.read_csv(OUT / "load_basis_audit.csv")
 for X in (J, B):
     X["flags"] = X["flags"].fillna("")
     X["cluster"] = X.study_id.map(ST.cluster)
-    X["short"] = [f"{a} {y}".strip() for a, y in zip(X.study_id.map(ST.first_author), X.study_id.map(ST.year))]
+    X["short"] = X.study_id.map(study_labels(ST))
 
 
 def save(fig, name):
@@ -54,7 +55,7 @@ def save(fig, name):
 def src_label(s):
     a = S.loc[s, "authors"].split(";")[0].split(",")[0].strip()
     a = a.rsplit(" ", 1)[0] if " " in a and a.split()[-1].isupper() else a
-    return f"{a} {S.loc[s, 'year']}"
+    return f"{a} {S.loc[s, 'year']}" + {"AKL23": "a", "AKL25": "b"}.get(s, "")  # two datasets of the same authors and year
 
 
 # ------------------------------------------------------------------ 1 coverage
@@ -182,12 +183,11 @@ def load_audit():
 
 
 # ------------------------------------------------------------------ 5 design model
-NEED = ["bc_mm", "fc_cyl_MPa", "Ef_GPa", "tf_mm", "bf_mm", "Lb_mm", "P_u_kN"]
-BAD = "P_GF_MISMATCH|STRESS_ABOVE|STRAIN_ABOVE|THICKNESS_CONFLICT|SWAPPED|ANCHORED|FATIGUE|PROPERTIES_MISSING"
+from subsets import reference_joints as _ref  # noqa: E402
 
 
 def reference_joints():
-    return J[J[NEED].notna().all(axis=1) & J.is_canonical & (J.exposure == "none") & ~J["flags"].str.contains(BAD) & (J.failure_class != "FRP rupture") & (J.source_id != "YIN18")].copy()
+    return _ref(J)
 
 
 def design_model():
@@ -207,18 +207,19 @@ def design_model():
     icc = (msb - msw) / n0 / ((msb - msw) / n0 + msw)
     KEY.update(ct_n=n, ct_studies=int(c.study_id.nunique()), ct_mean=round(c.ratio.mean(), 3), ct_cov=round(c.ratio.std() / c.ratio.mean(), 3), ct_p5=round(c.ratio.quantile(.05), 2), ct_below_mean_fit=round((c.ratio < 1).mean() * 100, 1),
                ct_study_min=round(t[t.n >= 5]["mean"].min(), 2), ct_study_max=round(t[t.n >= 5]["mean"].max(), 2), ct_icc=round(icc, 2))
-    fig, ax = plt.subplots(1, 2, figsize=(10, 5.6), gridspec_kw=dict(wspace=.42, width_ratios=[1, .95]))
+    fig, ax = plt.subplots(1, 2, figsize=(10, 9.6), gridspec_kw=dict(wspace=.42, width_ratios=[1, .95]))
     a = ax[0]
     a.scatter(c.P_ct, c.P_u_kN, s=16, color=BLUE, alpha=.45, edgecolor="white", linewidth=.4)
-    a.plot([1, 80], [1, 80], color=MUTED, lw=1.4, ls=(0, (5, 3)))
-    a.set(xscale="log", yscale="log", xlim=(1.5, 60), ylim=(1.5, 80), xlabel="Predicted by Chen & Teng 2001, mean fit (kN)", ylabel="Measured (kN)")
+    a.plot([1, 250], [1, 250], color=MUTED, lw=1.4, ls=(0, (5, 3)))
+    a.set(xscale="log", yscale="log", xlim=(1.8, 220), ylim=(1.3, 220), xlabel="Predicted by Chen & Teng 2001, mean fit (kN)", ylabel="Measured (kN)")
     for f in (a.xaxis, a.yaxis):
         f.set_major_formatter(matplotlib.ticker.FormatStrFormatter("%g"))
         f.set_minor_formatter(matplotlib.ticker.NullFormatter())
-    a.set_xticks([2, 5, 10, 20, 50])
-    a.set_yticks([2, 5, 10, 20, 50])
-    a.text(3.1, 2.35, "measured = predicted", rotation=46, rotation_mode="anchor", color=MUTED, fontsize=8, ha="left", va="center")
-    a.set_title(f"{n} reference joints: mean ratio {c.ratio.mean():.2f}, CoV {c.ratio.std() / c.ratio.mean():.0%}", pad=10)
+    a.set_xticks([2, 5, 10, 20, 50, 100, 200])
+    a.set_yticks([2, 5, 10, 20, 50, 100, 200])
+    a.set_aspect("auto")
+    a.text(60, 47, "measured = predicted", rotation=52, rotation_mode="anchor", color=MUTED, fontsize=8, ha="left", va="center")
+    a.set_title(f"{n:,} reference joints: mean ratio {c.ratio.mean():.2f}, CoV {c.ratio.std() / c.ratio.mean():.0%}", pad=10)
     a = ax[1]
     u = t[t.n >= 5]
     y = np.arange(len(u))
@@ -261,7 +262,8 @@ def model(name, seed):
 def cross_validation(reps=10, k=10):
     H = J[J.source_id == "HUA20"].copy()
     H["combo"] = H[XJ].astype(str).agg("|".join, axis=1)
-    U = H[H.is_canonical]
+    # one record per test inside this set, whatever the source of the canonical record
+    U = H[~(H.duplicate_group.notna() & H.duplicated("duplicate_group"))]
     SC = [("As published, random split", H, None), ("Duplicates removed, random split", U, None), ("Replicates kept together", U, U.combo.values), ("Whole studies held out", U, U.cluster.values)]
     rows = []
     for lab, d, g in SC:
@@ -333,6 +335,9 @@ def environment():
     z = J[(J.source_id == "HEJ20") & J.specimen.str.contains("L35")].groupby("test_temperature_C").P_reported_kN.agg(["mean", "count"])
     for T, v in z.iterrows():
         add("Service temperature (°C)", "BFRP, preloaded", T, v["mean"] / z["mean"].iloc[0], int(v["count"]))
+    z = J[(J.study_id == "carlos2018") & (J.source_id == "AKL23")].groupby("test_temperature_C").P_reported_kN.agg(["mean", "count"])
+    for T, v in z.iterrows():
+        add("Service temperature (°C)", "CFRP plate", T, v["mean"] / z["mean"].iloc[0], int(v["count"]))
     z = J[J.source_id == "GON21"]
     for ser in ("C30-20", "C50-40"):
         g = z[z.specimen.str.startswith(ser)]
@@ -346,6 +351,11 @@ def environment():
         add("Fire-damaged concrete (peak °C)", f"cooled in {cool}", 20, 1., 1)
         for T, v in g.groupby("exposure_level").P_reported_kN.agg(["mean", "size"]).iterrows():
             add("Fire-damaged concrete (peak °C)", f"cooled in {cool}", T, v["mean"] / p0, int(v["size"]))
+    z = J[(J.study_id == "tajmir2019heat") & (J.source_id == "AKL23")]
+    for bw, g in z.groupby("bf_mm"):
+        m = g.groupby(g.exposure_level.fillna(20)).P_reported_kN.agg(["mean", "size"])
+        for T, v in m.iterrows():
+            add("Fire-damaged concrete (peak °C)", f"CFRP sheet, {bw:.0f} mm wide", T, v["mean"] / m["mean"].iloc[0], int(v["size"]))
     t = pd.DataFrame(R)
     t.to_csv(TAB / "table7_environment_retention.csv", index=False)
     z = J[(J.source_id == "LIU19") & J.specimen.str.startswith("CP")].groupby("exposure").P_reported_kN.mean()
@@ -361,8 +371,8 @@ def environment():
             a.scatter(q.level, q.retention_percent, s=20, color=BLUE, edgecolor="white", linewidth=.8, zorder=3)
         a.axhline(100, color=MUTED, lw=1.2, ls=(0, (5, 3)), zorder=1)
         a.set_title(e, fontsize=9)
-        a.set_ylim(0, 185)
-        a.set_yticks([0, 50, 100, 150])
+        a.set_ylim(0, 215)
+        a.set_yticks([0, 50, 100, 150, 200])
         a.text(.02, .05, f"{g.series.nunique()} series", transform=a.transAxes, color=MUTED, fontsize=8.2)
     for a in ax[:, 0]:
         a.set_ylabel("load retained (%)")

@@ -1,0 +1,10 @@
+region,joints,percent,studies
+FRP stiffness of 200 kN/mm or more,230,18.3,18
+Bond length over 300 mm,141,11.2,13
+Stiff and long: over 100 kN/mm and 300 mm,64,5.1,7
+Concrete of 60 MPa or more,71,5.6,10
+Concrete under 20 MPa,70,5.6,8
+FRP covering over 70% of the block width,49,3.9,7
+Glass fibre,79,6.3,7
+Basalt fibre,25,2.0,5
+Aramid fibre,20,1.6,5

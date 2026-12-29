@@ -1,24 +1,24 @@
 # FRP-DebondDB
 
-A database of tests on the debonding of fibre-reinforced polymer (FRP) from concrete: joint-level bond tests and flexurally strengthened beams. **2,229 records, 2,080 unique tests, 27 sources, 200 original studies.** Every value can be traced to a table and a row.
+A database of tests on the debonding of fibre-reinforced polymer (FRP) from concrete: joint-level bond tests and flexurally strengthened beams. **4,695 records, 3,242 unique tests, 29 sources, 241 original studies.** Every value can be traced to a table and a row.
 
-*Base de datos de ensayos de despegue FRP–hormigón, con el origen de cada valor. Página interactiva en `docs/`.*
+The results are told in an interactive paper: open `docs/index.html`, or the GitHub Pages site once the repository is public (https://ansaesro.github.io/frp-debonddb/).
 
 ## What is different here
 
-Larger compilations of joint tests exist ([Auckland, 3,162 tests](https://doi.org/10.17608/k6.auckland.24190647.v6)), and a provenance-traced database of FRP retrofitting systems appeared in October 2026 ([10.17632/t4v2rhm5jx.1](https://doi.org/10.17632/t4v2rhm5jx.1)). This one works at the level of the individual test, is limited to debonding, and brings together:
+The largest compilation of joint tests ([Auckland, 3,162 rows](https://doi.org/10.17608/k6.auckland.24190647.v6)) is included here, traced and cleaned. A provenance-traced database of FRP retrofitting systems appeared in October 2026 ([10.17632/t4v2rhm5jx.1](https://doi.org/10.17632/t4v2rhm5jx.1)). This one works at the level of the individual test, is limited to debonding, and brings together:
 
 - **Provenance per record**: source, table, row, original study, DOI when it exists, licence.
-- **A cross-source audit**: 172 pairs of repeated tests identified, the meaning of each printed load established or marked as unresolved, 45 documented quality flags.
+- **A cross-source audit**: 1,470 pairs of repeated tests identified, the meaning of each printed load established or marked as unresolved, 55 documented quality flags.
 - **Joints, beams and environmental exposure in one schema**, with the scripts that rebuild everything from verbatim transcriptions.
 
 ## Files
 
 | Path | Content |
 |---|---|
-| `data/processed/joints.csv` | 1,328 joint tests (1,282 unique) |
+| `data/processed/joints.csv` | 3,794 joint tests (2,444 unique) |
 | `data/processed/beams.csv` | 901 beams (798 unique) |
-| `data/processed/open/` | Only the CC BY 4.0 records: 473 joints and 277 beams |
+| `data/processed/open/` | Only the CC BY 4.0 records: 2939 joints and 277 beams |
 | `data/processed/sources.csv`, `studies.csv` | Sources and original studies |
 | `data/processed/data_dictionary.csv`, `flags.csv` | Every column and every flag explained |
 | `data/processed/FRP-DebondDB.xlsx` | The same tables in one workbook |
@@ -40,10 +40,10 @@ j = j[j.is_canonical & (j.exposure == "none") & j.P_u_kN.notna()]
 Three things to know before fitting anything:
 
 1. **Filter `is_canonical`**, or repeated tests are counted twice.
-2. **Validate by study.** On the 855-test set, gradient boosting falls from R² = 0.94 with a random split to 0.67 when whole studies are held out, below the 0.75 of a one-parameter mechanical model. Use `study_id`, or `cluster` in `studies.csv`, as the group.
+2. **Validate by study.** On the 1,259 reference joints (`scripts/subsets.py`), the error of gradient boosting goes from 11% with a random split to 29% when whole studies are held out, more than the 23% of a one-parameter mechanical model. Use `study_id`, or `cluster` in `studies.csv`, as the group.
 3. **Read the flags.** `P_u_kN`, `P_total_kN` and `M_u_kNm` are harmonised; they are empty when the meaning of the printed value could not be established.
 
-![Cross-validation](figures/fig6_cross_validation.png)
+![Error on new laboratories](figures/fig9_new_laboratories.png)
 
 ## Rebuild and check
 
@@ -54,7 +54,7 @@ python scripts/run_all.py
 
 ## Licence
 
-**Data: non-commercial use (CC BY-NC 4.0)**, because 1,479 records come from two CC BY-NC 3.0 datasets. The other 750 are CC BY 4.0 and are also given apart in `data/processed/open/`. Code: MIT. See `LICENSE-DATA.md`.
+**Data: non-commercial use (CC BY-NC 4.0)**, because 1,479 records come from two CC BY-NC 3.0 datasets. The other 3,216 are CC BY 4.0 and are also given apart in `data/processed/open/`. Code: MIT. See `LICENSE-DATA.md`.
 
 ## Use of AI
 
@@ -62,7 +62,8 @@ The literature search, transcription scripts, database code, analysis, web page 
 
 ## Limits
 
-- Three relevant CC BY 4.0 datasets are located but not yet ingested: two from the University of Auckland (3,162 and 2,632 tests) and 10.17632/t4v2rhm5jx.1.
+- The 741 joints with fibre anchors of 10.17608/k6.auckland.30944225.v5 and the database 10.17632/t4v2rhm5jx.1 are not included.
+- Most joints come from one compilation whose original papers were not read again; a quarter of the tests that two compilations share have different concrete strengths.
 - 1,796 records do not say whether concrete strength is cube or cylinder.
-- 72 of the 200 original studies are known only by author and year.
+- 71 of the 241 original studies are known only by author and year.
 - Data typed in article text (widths, thicknesses, material properties) were read once and are not hash-verified.

@@ -40,6 +40,16 @@
    "description": "single-lap shear, double-lap shear, beam-type bond test, not stated"
   },
   {
+   "name": "technique",
+   "type": "string",
+   "description": "EBR (externally bonded), EBROG (bonded on grooves) or embedded plate"
+  },
+  {
+   "name": "loading_type",
+   "type": "string",
+   "description": "monotonic, high rate, cyclic, fatigue, or shear and peeling"
+  },
+  {
    "name": "fibre",
    "type": "string",
    "description": "carbon, glass, basalt, aramid; 'not stated' when the source does not say it"

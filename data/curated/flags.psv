@@ -1,46 +1,56 @@
-flag|severity|meaning|effect|meaning_es
-DUPLICATE|info|The same physical test is present in another row or source|Filter is_canonical = True|El mismo ensayo aparece en otra fila o fuente
-FC_TYPE_NOT_STATED|minor|Cube or cylinder strength not stated by the source|fc_cyl_MPa equals the printed value|La fuente no dice si la resistencia es de cubo o de cilindro
-FC_CONVERTED|info|Cube strength converted to cylinder strength|fc_cyl_MPa is derived|Resistencia de cubo convertida a cilindro
-MEAN_VALUE|info|Mean of several specimens|Less scatter than single tests|Media de varias probetas
-PARAM_INFERRED|minor|A parameter was inferred, not stated|See notes|Un parámetro se ha deducido, no figura en la fuente
-PARAM_FROM_TEXT|info|Values read from the running text of the article|Not hash-verified|Valores leídos en el texto del artículo
-UNITS_INFERRED|minor|The source file does not state units|Units assigned from magnitudes|El fichero original no indica unidades
-P_BASIS_ASSUMED|minor|Source does not say whether the load is per bonded face|Per-face assumed|La fuente no aclara si la carga es por cara adherida
-P_BASIS_DEMONSTRATED|info|Per-face basis demonstrated from reported fracture energy|None|Carga por cara, demostrada con la energía de fractura publicada
-P_HALVED_TWO_FACES|info|Printed load is shared by two bonded faces|P_u_kN is half of the printed value|La carga publicada se reparte entre dos caras
-P_BASIS_NOT_STATED|major|Double-lap test, basis of the load not stated|P_u_kN empty|Doble solape sin aclarar a qué corresponde la carga
-LOAD_NOT_INTERFACE_FORCE|major|Beam-type test, printed load is the applied load|P_u_kN empty|Ensayo tipo viga: la carga publicada no es la fuerza en el FRP
-NO_PRIMARY_REFERENCE|major|Source gives no reference for this test|Cannot be traced|La fuente no cita de dónde sale el ensayo
-REFERENCE_RECOVERED|info|Primary reference recovered by matching with a referenced test|study_id assigned|Referencia original recuperada por comparación
-GF_AREA_MISMATCH|major|Reported fracture energy differs by more than 20 % from the bilinear area tau_max x s_ult / 2|Do not use Gf without checking|La energía de fractura no coincide con el área de la ley tensión-deslizamiento (más del 20 %)
-P_GF_MISMATCH|major|Load outside 0.7-1.3 x bf x sqrt(2 Ef tf Gf)|Load, Gf or FRP stiffness of the row is doubtful|Carga incoherente con la energía de fractura y la rigidez de la misma fila
-STRESS_ABOVE_STRENGTH|major|FRP stress at the printed load exceeds 1.1 x FRP strength|Load basis or FRP thickness is wrong in the source|La tensión del FRP supera en más del 10 % su resistencia
-STRAIN_ABOVE_2_PERCENT|major|FRP strain at the printed load exceeds 2 %|Load basis or FRP thickness doubtful|La deformación del FRP supera el 2 %
-FRP_THICKNESS_CONFLICT|major|FRP thickness differs from the referenced record of the same test|Use canonical record|Espesor distinto del que da la referencia del mismo ensayo
-FRP_PROPERTIES_MISSING|major|FRP modulus and thickness not available as text|Not usable for models|Faltan módulo y espesor del FRP
-FC_MISSING|major|Concrete strength not found|Not usable for models|Falta la resistencia del hormigón
-ANCHORED|info|FRP end anchored|Not a pure bond test|Extremo del FRP anclado
-FATIGUE_TEST|info|Cyclic test|Use the fatigue columns|Ensayo cíclico
-NO_RESULT|info|Specimen listed without ultimate load|None|Probeta sin carga última publicada
-ZERO_IN_SOURCE|major|A physical quantity is printed as zero|Zero treated as missing in harmonised columns|Una magnitud física figura como cero
-SOURCE_ROWS_SWAPPED|critical|Values exchanged between rows of the published table|P_u_kN empty|Valores intercambiados entre filas de la tabla publicada
-SOURCE_ROW_SHIFT|critical|Values displaced several rows in the published table|P_total_kN and M_u_kNm empty; use canonical record|Valores desplazados varias filas en la tabla publicada
-SOURCE_COLUMN_MISLABELLED|major|Column heading of the published table does not match its content|Content reassigned, see notes|El título de la columna no corresponde a su contenido
-SOURCE_INTERNAL_CONFLICT|major|Two values of the same source disagree|See notes|Dos valores de la misma fuente no coinciden
-VALUE_CONFLICT|major|Failure moment differs by more than 5 % between sources for the same beam|Check the primary study|El momento de rotura difiere más de un 5 % entre fuentes
-FAILURE_MODE_CONFLICT|major|Same beam listed with different failure modes|Check the primary study|La misma viga figura con modos de fallo distintos
-LOAD_BASIS_INFERRED|minor|Meaning of the printed load inferred by equilibrium|See load_basis_grade|Significado de la carga deducido por equilibrio
-LOAD_BASIS_UNRESOLVED|major|Meaning of the printed load could not be established|P_total_kN empty|No se pudo establecer qué significa la carga publicada
-SHEAR_SPAN_PLACEHOLDER|major|Source prints half the span as shear span|Recovered from the same study when possible, otherwise empty|La fuente publica media luz como luz de cortante
-SHEAR_SPAN_MISSING|major|Shear span not found|Moment not derived|Falta la luz de cortante
-INCOMPLETE_SECTION_DATA|major|Section or material data missing in the source|Not usable for section analysis|Faltan datos de la sección o de los materiales
-MOMENT_ONLY|info|Source gives only the failure moment|Used as independent check|La fuente solo da el momento de rotura
-GEOMETRY_IMPOSSIBLE|critical|Effective depth larger than beam depth|Do not use|Canto útil mayor que el canto de la viga
-FRP_WIDER_THAN_BEAM|major|FRP width larger than beam width|Check whether the sheet is wrapped|FRP más ancho que la viga
-FRP_AREA_MISMATCH|major|Printed FRP area differs from width x thickness|Check the primary study|El área de FRP no coincide con ancho por espesor
-STEEL_MODULUS_OUT_OF_RANGE|major|Steel modulus outside 150-235 GPa|Typing error in the source|Módulo del acero fuera de 150-235 GPa
-FRP_STRAIN_OUT_OF_RANGE|major|Ratio strength/modulus of the FRP outside 0.3-3.5 %|Check the primary study|Cociente resistencia/módulo del FRP fuera de 0,3-3,5 %
-FRP_BEYOND_RUPTURE|major|The harmonised failure moment would need the FRP strained more than 1.1 x its rupture strain|Load meaning, section or steel data doubtful|El momento exigiría deformar el FRP más allá de su rotura
-STEEL_PROPERTY_ASSUMED_IN_SOURCE|minor|The source marks a steel property as assumed|Low influence|La propia fuente supone una propiedad del acero
-MECHANICALLY_FASTENED|info|FRP mechanically fastened, not bonded|Outside the bonded scope|FRP fijado mecánicamente, no adherido
+flag|severity|meaning|effect
+DUPLICATE|info|The same physical test is present in another row or source|Filter is_canonical = True
+FC_TYPE_NOT_STATED|minor|Cube or cylinder strength not stated by the source|fc_cyl_MPa equals the printed value
+FC_CONVERTED|info|Cube strength converted to cylinder strength|fc_cyl_MPa is derived
+MEAN_VALUE|info|Mean of several specimens|Less scatter than single tests
+PARAM_INFERRED|minor|A parameter was inferred, not stated|See notes
+PARAM_FROM_TEXT|info|Values read from the running text of the article|Not hash-verified
+UNITS_INFERRED|minor|The source file does not state units|Units assigned from magnitudes
+P_BASIS_ASSUMED|minor|Source does not say whether the load is per bonded face|Per-face assumed
+P_BASIS_DEMONSTRATED|info|Per-face basis demonstrated from reported fracture energy|None
+P_HALVED_TWO_FACES|info|Printed load is shared by two bonded faces|P_u_kN is half of the printed value
+P_BASIS_NOT_STATED|major|Double-lap test, basis of the load not stated|P_u_kN empty
+LOAD_NOT_INTERFACE_FORCE|major|Beam-type test, printed load is the applied load|P_u_kN empty
+NO_PRIMARY_REFERENCE|major|Source gives no reference for this test|Cannot be traced
+REFERENCE_RECOVERED|info|Primary reference recovered by matching with a referenced test|study_id assigned
+GF_AREA_MISMATCH|major|Reported fracture energy differs by more than 20 % from the bilinear area tau_max x s_ult / 2|Do not use Gf without checking
+P_GF_MISMATCH|major|Load outside 0.7-1.3 x bf x sqrt(2 Ef tf Gf)|Load, Gf or FRP stiffness of the row is doubtful
+STRESS_ABOVE_STRENGTH|major|FRP stress at the printed load exceeds 1.1 x FRP strength|Load basis or FRP thickness is wrong in the source
+STRAIN_ABOVE_2_PERCENT|major|FRP strain at the printed load exceeds 2 %|Load basis or FRP thickness doubtful
+FRP_THICKNESS_CONFLICT|major|FRP thickness differs from the referenced record of the same test|Use canonical record
+FRP_PROPERTIES_MISSING|major|FRP modulus and thickness not available as text|Not usable for models
+FC_MISSING|major|Concrete strength not found|Not usable for models
+ANCHORED|info|FRP end anchored|Not a pure bond test
+FATIGUE_TEST|info|Cyclic test|Use the fatigue columns
+NO_RESULT|info|Specimen listed without ultimate load|None
+ZERO_IN_SOURCE|major|A physical quantity is printed as zero|Zero treated as missing in harmonised columns
+SOURCE_ROWS_SWAPPED|critical|Values exchanged between rows of the published table|P_u_kN empty
+SOURCE_ROW_SHIFT|critical|Values displaced several rows in the published table|P_total_kN and M_u_kNm empty; use canonical record
+SOURCE_COLUMN_MISLABELLED|major|Column heading of the published table does not match its content|Content reassigned, see notes
+SOURCE_INTERNAL_CONFLICT|major|Two values of the same source disagree|See notes
+VALUE_CONFLICT|major|Failure moment differs by more than 5 % between sources for the same beam|Check the primary study
+FAILURE_MODE_CONFLICT|major|Same beam listed with different failure modes|Check the primary study
+LOAD_BASIS_INFERRED|minor|Meaning of the printed load inferred by equilibrium|See load_basis_grade
+LOAD_BASIS_UNRESOLVED|major|Meaning of the printed load could not be established|P_total_kN empty
+SHEAR_SPAN_PLACEHOLDER|major|Source prints half the span as shear span|Recovered from the same study when possible, otherwise empty
+SHEAR_SPAN_MISSING|major|Shear span not found|Moment not derived
+INCOMPLETE_SECTION_DATA|major|Section or material data missing in the source|Not usable for section analysis
+MOMENT_ONLY|info|Source gives only the failure moment|Used as independent check
+GEOMETRY_IMPOSSIBLE|critical|Effective depth larger than beam depth|Do not use
+FRP_WIDER_THAN_BEAM|major|FRP width larger than beam width|Check whether the sheet is wrapped
+FRP_AREA_MISMATCH|major|Printed FRP area differs from width x thickness|Check the primary study
+STEEL_MODULUS_OUT_OF_RANGE|major|Steel modulus outside 150-235 GPa|Typing error in the source
+FRP_STRAIN_OUT_OF_RANGE|major|Ratio strength/modulus of the FRP outside 0.3-3.5 %|Check the primary study
+FRP_BEYOND_RUPTURE|major|The harmonised failure moment would need the FRP strained more than 1.1 x its rupture strain|Load meaning, section or steel data doubtful
+STEEL_PROPERTY_ASSUMED_IN_SOURCE|minor|The source marks a steel property as assumed|Low influence
+MECHANICALLY_FASTENED|info|FRP mechanically fastened, not bonded|Outside the bonded scope
+FC_CONVERTED_BY_SOURCE|minor|The source says that it converted every concrete strength to cylinder strength, without marking the rows|fc_cyl_MPa equals the printed value
+FC_CONFLICT|major|Two compilations give concrete strengths that differ by more than 6 % for the same test|Check the primary study; the usual ratios are those of a cube-to-cylinder conversion
+PARAMETER_CONFLICT|major|Two compilations give a different width or bond length for the same test|Check the primary study
+LOAD_COLUMNS_DISAGREE|major|The source prints the load in kN and in N and the two columns differ|The value in N is used; it agrees with the total loads and with published means
+SOURCE_ATTRIBUTION_CONFLICT|minor|The source lists the test under another paper|study_id gives the paper to which the test was traced
+MEAN_OF_LISTED_TESTS|major|Mean of tests that are also listed one by one|Never canonical
+GAUGED_FACE_LOAD|minor|Double-lap joint: load of the instrumented face, not half of the total|Differs from other double-lap records
+IDENTICAL_ROW_IN_STUDY|info|Another row of the same study has the same geometry, materials and load|It may be a replicate or a repeated entry
+INSTALLATION_FAILURE|major|The source reports a failure of the set-up, the installation or the handling|Do not use as bond strength
+FAR_FROM_MODEL|major|The median load of the whole study is more than 2.5 times away from the mechanical model|A width, a thickness or a load is probably mis-entered in the source

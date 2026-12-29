@@ -13,7 +13,7 @@ from openpyxl.utils import get_column_letter
 
 from common import CUR, OUT, ROOT
 
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 AI = "The literature search, transcription scripts, database code, analysis, web page and first drafts were prepared with Claude, an AI model by Anthropic, under the direction of the author, who is responsible for the content."
 TITLE = "FRP-DebondDB: a provenance-tracked database of FRP-to-concrete debonding tests"
 KEYWORDS = ["fibre-reinforced polymer", "FRP", "CFRP", "concrete", "debonding", "bond strength", "externally bonded reinforcement", "near-surface mounted", "strengthening", "experimental database", "FAIR data", "machine learning"]
@@ -28,7 +28,7 @@ DESC = {
     "joints": "Joint-level bond tests, one row per record", "beams": "Strengthened and control beams, one row per record", "sources": "Datasets and articles from which records were taken",
     "open_joints": "Joint tests under CC BY 4.0 only, usable without the non-commercial condition", "open_beams": "Beams under CC BY 4.0 only, usable without the non-commercial condition",
     "studies": "Original studies in which the tests were performed", "duplicates": "Pairs of records identified as the same physical test, with the evidence",
-    "load_basis_audit": "Meaning assigned to the load printed in ZHO18 and THA21, by study, with the equilibrium ratios", "value_conflicts": "Same beam with different failure moment in two sources",
+    "load_basis_audit": "Meaning assigned to the load printed in ZHO18 and THA21, by study, with the equilibrium ratios", "value_conflicts": "Repeated tests for which two sources give different values",
     "dataset_inventory": "Open datasets located in the search, ingested or not", "raw_manifest": "Verbatim transcriptions and their SHA-256", "data_dictionary": "Definition, type and unit of every column", "flags": "Definition and effect of every quality flag"}
 
 

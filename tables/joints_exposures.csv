@@ -1,0 +1,13 @@
+exposure,n,studies
+freeze-thaw,52,1
+service temperature,30,2
+sulfate wet-dry,25,1
+fire-damaged concrete,24,2
+fatigue,23,4
+corroded reinforcement,13,1
+"sustained load, laboratory",12,1
+"sustained load, outdoor",8,1
+"sustained load, saline",7,1
+natural outdoor (subtropical),4,1
+thermal cycles (air),4,1
+thermal cycles (water),4,1
