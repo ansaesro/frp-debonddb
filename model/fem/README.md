@@ -52,7 +52,7 @@ abaqus job=EB input=EB.inp cpus=4 interactive    # needs the full version of Aba
 abaqus python read_odb.py EB.odb                 # load, deflection and laminate strain in two tables
 ```
 
-`explicit.py` gives exactly the same results every time on the same computer. On another one the last decimals can change, and with them the place where every crack opens: expect differences like those between the three calculations of a beam.
+`explicit.py` gives exactly the same results every time on the same computer. On another one the last decimals can change, and with them the place where some cracks open. Repeated on GitHub, the loads change by less than 3 %.
 
 For the same reason one calculation in Abaqus is not enough. Repeat each beam with another mesh: `python model/fem/abaqus_beam.py EB 12` writes it with elements of 12 mm.
 
