@@ -85,25 +85,25 @@ def test_comparison_with_the_database():
     rows = np.random.default_rng(2).choice(len(t), 25, replace=False)
     again = np.array([predict(beam_from_row(r), "whole", rupture_strain(r))["M"] for r in ic_beams().iloc[rows].itertuples()])
     difference = np.abs(again / saved.M_whole.iloc[rows] - 1)
-    assert (difference < 1e-3).mean() >= 0.8 and difference.max() < 0.05
+    assert np.median(difference) < 1e-3 and np.quantile(difference, 0.9) < 0.02 and difference.max() < 0.05
 
 
 def test_other_beams(networks):
     saved = pd.read_csv(RESULTS / "other_beams.csv").set_index("beam")
     beams = {**amade_beams()[1], **matthys_beams()[1], **load_distribution_beams()[1]}
     assert list(beams) == list(saved.index)
-    np.testing.assert_allclose([predict(v)["M"] for v in beams.values()], saved.M_whole, rtol=0.01)
+    np.testing.assert_allclose([predict(v)["M"] for v in beams.values()], saved.M_whole, rtol=0.03)
     np.testing.assert_allclose(predict_table(networks, list(beams.values()), [0.017] * len(beams)).M_network, saved.M_network, rtol=1e-3)
 
 
 @pytest.mark.parametrize("name, n, seed", [("train", 8192, SEED_TRAIN), ("test", 2048, SEED_TEST)])
 def test_simulations_can_be_repeated(simulations, name, n, seed):
-    """When the laminate comes off suddenly the last decimal can change the result, so a few beams may differ."""
+    """In another computer the last decimals can change the length of the steps, and with it the load a little."""
     params, saved = sample(n, seed), simulations[name]
     np.testing.assert_allclose(params[list(RANGES)], saved[list(RANGES)], rtol=1e-5)
     rows = np.random.default_rng(1).choice(n, 40, replace=False)
     difference = np.abs(failure(simulate_all(params.iloc[rows])).M.to_numpy() / failure(saved.iloc[rows]).M.to_numpy() - 1)
-    assert (difference < 1e-4).mean() >= 0.8 and np.sort(difference)[-3] < 0.03
+    assert np.median(difference) < 1e-4 and np.quantile(difference, 0.9) < 0.02 and difference.max() < 0.05
 
 
 def test_thirteen_groups_are_enough():

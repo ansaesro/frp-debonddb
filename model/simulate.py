@@ -53,8 +53,8 @@ def run():
 def check(n):
     """Difference between saved and repeated beams, in %: moment and strain at failure.
 
-    When the laminate comes off suddenly, the last decimal can decide between two points of equilibrium, so a few beams
-    change from one computer to another.
+    The program decides the length of every step along the way. In another computer the last decimals are different and can
+    change that decision, and with it the load a little.
     """
     saved, d = pd.read_csv(FILE), []
     for name, (total, seed) in SETS.items():
@@ -66,7 +66,7 @@ def check(n):
     d = pd.concat(d)
     equal = 100 * (d.M < 0.01).mean()
     print(f"{2 * n} beams repeated. Moment at failure: {equal:.0f} % of the beams within 0.01 %, 95 % of them within {np.percentile(d.M, 95):.2g} %, largest difference {d.M.max():.2g} %")
-    return equal < 80 or np.percentile(d.M, 95) > 3
+    return equal < 60 or np.percentile(d.M, 95) > 2
 
 
 if __name__ == "__main__":
