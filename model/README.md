@@ -32,7 +32,7 @@ python model/run_all.py                  # about 3 h with two cores: everything 
 
 **Without a computer of your own:** make a fork of the repository, open *Actions*, choose *Repeat the whole study* and press *Run workflow*. The simulations are shared among 10 computers of GitHub and the results can be downloaded at the end.
 
-[`results/README.md`](results/README.md) explains every column. Everything that is random has a fixed seed. On the same computer, 128 beams calculated again differ by 0.0005 % at most. On another one, a few of the beams that debond suddenly may change more. At the end `run_all.py` says how much every result differs from the saved one.
+[`results/README.md`](results/README.md) explains every column. Everything that is random has a fixed seed. On the same computer, 128 beams calculated again differ by 0.0005 % at most. On a computer of GitHub, 95 % of them differ by less than 0.4 %, and the worst by 2.6 %. At the end `run_all.py` says how much every result differs from the saved one.
 
 The tests and the five notebooks run again on GitHub after every change (`.github/workflows/model.yml`).
 

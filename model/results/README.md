@@ -15,7 +15,7 @@ Written by the programs in `model/`. Moments are in kN m, strains in per mille, 
 
 Moments are for a beam 200 mm wide and are proportional to the width. `frpmodel.study.failure` says what happens first in every beam, with a rupture strain of 16 per mille.
 
-When the laminate comes off suddenly, the last decimal can decide between two points of equilibrium. So a few beams change from one computer to another: `python model/simulate.py --check 64` measures it.
+The program decides the length of every step along the way, and the last decimals can change that decision. So the load of some beams changes a little from one computer to another: on a computer of GitHub, 77 % of 128 beams differ by less than 0.01 %, 95 % by less than 0.4 %, and the worst by 2.6 %. `python model/simulate.py --check 64` measures it.
 
 ## `algorithms.csv`, `learning_curve.csv` and `surrogate.csv` — machine learning against simulations it has not seen
 
