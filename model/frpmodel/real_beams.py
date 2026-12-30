@@ -18,8 +18,8 @@ def parameters(v):
     """Parameters of the study for a beam: general bond law and crack spacing as measured."""
     q, load = lu_law(v["fcm"], v["bf"], v["b"]), v.get("load", "point")
     return dict(uniform=float(not isinstance(load, str) or load == "uniform"), a_d=v["a"] / v["d"], h=v["h"], d_h=v["d"] / v["h"],
-                rho=100 * v["As"] / v["b"] / v["d"], rho_c=v["Asc"] / v["As"], fy=v["fy"], fc=v["fcm"], K=v["Ef"] * v["tf"] / 1000,
-                bf_b=v["bf"] / v["b"], spacing=min(max(K_SPACING * crack_spacing(v), 25), v["a"] / 2), Gf=fracture_energy(q), tau=q[0])
+                rho=100 * v["As"] / v["b"] / v["d"], rho_c=v["Asc"] / v["As"], fy=v["fy"], phi=v["phi"], fc=v["fcm"],
+                K=v["Ef"] * v["tf"] / 1000, bf_b=v["bf"] / v["b"], spacing=min(max(K_SPACING * crack_spacing(v), 25), v["a"] / 2), Gf=fracture_energy(q), tau=q[0])
 
 
 def outside(p):
@@ -27,13 +27,11 @@ def outside(p):
     return [k for k, (low, high, _) in RANGES.items() if not low <= p[k] <= high]
 
 
-def predict_table(network, beams, rupture):
-    """Moment (kN m), strain (per mille) and mode given by the network for a list of beams."""
+def predict_table(surrogate, beams, rupture):
+    """Moment (kN m), strain (per mille) and mode given by the networks for a list of beams."""
     p = pd.DataFrame([parameters(v) for v in beams])
-    crush, debond = crushing_strain(p), network.strain(p)
-    e = np.minimum(np.minimum(debond, crush), 1000 * np.asarray(rupture))
-    out = pd.DataFrame(dict(M_network=moment(p, e) * np.array([v["b"] for v in beams]) / WIDTH, strain_network=e,
-                            mode_network=np.where(debond <= e, "debonding", np.where(crush <= e, "concrete crushing", "laminate rupture"))))
+    out = surrogate.failure(p, 1000 * np.asarray(rupture)).rename(columns=lambda c: f"{c}_network")
+    out["M_network"] *= np.array([v["b"] for v in beams]) / WIDTH
     out["outside"] = [", ".join(outside(r)) for r in p.to_dict("records")]
     return out
 
@@ -45,22 +43,24 @@ def database_beams(t):
 def new_laboratory(t):
     """Typical error of several ways of predicting the laminate strain, always in laboratories that were left out.
 
-    Every method gets one factor, fitted with the other laboratories. The load is then computed from the strain with the
-    same section analysis. The last two methods learn from the tests of the other laboratories. The interval of the
-    strain error comes from repeating the calculation with laboratories drawn at random (bootstrap).
+    The strain of the test is the one that a plane section needs for the moment of the test. Every method gets one factor,
+    fitted with the other laboratories, and the load is computed from its strain with the same plane section. The last two
+    methods learn from the tests of the other laboratories. The interval of the strain error comes from repeating the
+    calculation with laboratories drawn at random (bootstrap).
     """
     beams, rupture = database_beams(t)
     p = pd.DataFrame([parameters(v) for v in beams])
     lab = t.study_id.map(pd.read_csv(ROOT / "data/processed/studies.csv", keep_default_na=False).set_index("study_id").cluster).to_numpy()
     limit = np.minimum(crushing_strain(p), 1000 * np.asarray(rupture))
     width = np.array([v["b"] for v in beams]) / WIDTH
-    x, test = mechanical_features(p).to_numpy(), t.strain_test.to_numpy()
+    x, test = mechanical_features(p).to_numpy(), t.strain_section.to_numpy()
     base = {
         "same strain for all": np.ones(len(t)),
         "ACI 440.2R-17": 1000 * np.minimum(0.41 * np.sqrt(t.fc_cyl_MPa / (1000 * t.K)), 0.9 * np.asarray(rupture)).to_numpy(),
         "form of Teng et al. (2003)": (np.sqrt((2 - t.bf_b) / (1 + t.bf_b)) * np.sqrt(np.sqrt(t.fc_cyl_MPa) / t.K)).to_numpy(),
         "fib Bulletin 90 method": t.strain_fib.to_numpy(),
-        "model of the study": t.strain_study.to_numpy(),
+        "strip between two cracks": t.strain_strip.to_numpy(),
+        "whole beam": t.strain_whole.to_numpy(),
         "neural network": t.strain_network.to_numpy(),
     }
     learn = {

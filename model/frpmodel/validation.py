@@ -1,54 +1,58 @@
-"""Comparison of the beam model with tests."""
+"""Comparison of the beam models with tests."""
 import numpy as np
 import pandas as pd
 
 from .beam import crack_spacing, debonding, section, yield_moment
 from .bond import lu_law
 from .calibration import K_SPACING
-from .database import amade_beams, beam_from_row, ic_beams, load_distribution_beams, rupture_strain
+from .database import amade_beams, beam_from_row, ic_beams, load_distribution_beams, matthys_beams, rupture_strain
+from .shear import shear_check
+from .whole_beam import WholeBeam
 
 # fib: calculated crack spacing, with bond, friction and curvature (method assessed in Codina et al. 2023)
-# study: crack spacing as measured, with bond and friction. It is the version used in the parametric study
-OPTIONS = dict(fib=dict(k_spacing=1.0, curvature=True), study=dict(k_spacing=K_SPACING, curvature=False))
+# strip: crack spacing as measured, with bond and friction, one strip between two cracks at a time
+# whole: all the cracks at once, with slip of the bars and of the laminate. It is the model of the study
+OPTIONS = dict(fib=dict(k_spacing=1.0, curvature=True), strip=dict(k_spacing=K_SPACING, curvature=False))
 
 
-def predict(v, option="study", ef_max=0.017, **kwargs):
+def predict(v, option="whole", ef_max=0.017):
     """Failure of a beam: debonding, concrete crushing or laminate rupture, whichever comes first."""
+    if option == "whole":
+        r = WholeBeam(v).run(ef_max)
+        return dict(M=r["M"], strain=r["strain"], mode=r["mode"])
     o = OPTIONS[option]
-    sr = min(max(o["k_spacing"] * crack_spacing(v), 25), v["a"] / 2)
-    return debonding(v, lu_law(v["fcm"], v["bf"], v["b"]), sr, curvature=o["curvature"], ef_max=ef_max, **kwargs)
+    r = debonding(v, lu_law(v["fcm"], v["bf"], v["b"]), min(max(o["k_spacing"] * crack_spacing(v), 25), v["a"] / 2), curvature=o["curvature"], ef_max=ef_max)
+    return dict(M=r["M"], strain=r["strain_max"], mode=r["mode"])
 
 
-def database_table():
-    """Test and prediction for every IC beam of the database, with the moments at yielding and without laminate."""
+def _row(v, M_test, rupture, options):
+    """Predictions for one beam, moments at yielding and without laminate, and laminate strain that corresponds to the test."""
+    s = section(v, ef_max=rupture)
+    hard = section(v, ef_max=0.025, crushing=False, hardening=True)
+    row = dict(M_yield=yield_moment(v, s), M_plain=section({**v, "bf": 1e-6}, ef_max=0.06)["M"][-1], strain_section=1000 * np.interp(M_test, hard["M"], hard["ef"]), shear=shear_check(v, M_test))
+    for o in options:
+        row |= {f"{k}_{o}": x for k, x in predict(v, o, rupture).items()}
+    return row
+
+
+def database_table(options=("fib", "strip")):
+    """Test and prediction for every IC beam of the database."""
+    from joblib import Parallel, delayed
     t = ic_beams()
-    rows = []
-    for r in t.itertuples():
-        v, rot = beam_from_row(r), rupture_strain(r)
-        s = section(v, ef_max=rot)
-        row = dict(M_yield=yield_moment(v, s), M_plain=section({**v, "bf": 1e-6}, ef_max=0.06)["M"][-1],
-                   strain_test=1000 * np.interp(r.M_u_kNm, s["M"], s["ef"]))
-        for o in OPTIONS:
-            p = predict(v, o, rot)
-            row |= {f"M_{o}": p["M"], f"strain_{o}": p["strain_max"], f"mode_{o}": p["mode"]}
-        rows.append(row)
+    rows = Parallel(-1 if "whole" in options else 1, batch_size=2)(delayed(_row)(beam_from_row(r), r.M_u_kNm, rupture_strain(r), options) for r in t.itertuples())
     t = pd.concat([t, pd.DataFrame(rows)], axis=1)
     t["a_d"], t["K"] = t.shear_span_mm / t.d_mm, t.Ef_GPa * t.tf_mm
     t["bf_b"], t["rho"] = np.minimum(t.bf_mm / t.b_mm, 1), 100 * t.As_mm2 / t.b_mm / t.d_mm
     return t
 
 
-def other_beams():
-    """The same for the beams of AMADE and of Fu (2016)."""
+def other_beams(options=("fib", "strip", "whole")):
+    """The same for the beams of AMADE, of Matthys (2000) and of Fu (2016)."""
     rows = []
-    for lab, (table, beams) in dict(AMADE=amade_beams(), PolyU=load_distribution_beams()).items():
+    for lab, (table, beams) in dict(AMADE=amade_beams(), Matthys=matthys_beams(), Fu=load_distribution_beams()).items():
         for n, v in beams.items():
-            M = table.P_kN[n] / 2 * v["a"] / 1000 if lab == "AMADE" else table.M_kNm[n]
-            row = dict(lab=lab, beam=n, M_test=M, strain_test=table.strain_permille[n], M_yield=yield_moment(v))
-            for o in OPTIONS:
-                p = predict(v, o)
-                row |= {f"M_{o}": p["M"], f"strain_{o}": p["strain_max"]}
-            rows.append(row)
+            M = table.M_kNm[n] if lab == "Fu" else table.P_kN[n] * v["a"] / (2000 if lab == "AMADE" else 1000)
+            rows.append(dict(source=lab, beam=n, M_test=M, strain_test=table.strain_permille[n] if "strain_permille" in table else np.nan, **_row(v, M, 0.017, options)))
     return pd.DataFrame(rows)
 
 

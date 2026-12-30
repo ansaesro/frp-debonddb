@@ -1,6 +1,6 @@
 """Repeats the whole numerical study from the database: checks, simulations, training, analysis and tests.
 
-    python model/run_all.py            # about 25 min with two cores
+    python model/run_all.py            # about 3.5 h with two cores, almost all of it for the simulations
     python model/run_all.py --compare  # only compares the files in model/results with the ones saved in the repository
 
 At the end it says how much every result differs from the one saved in the last commit.
@@ -47,7 +47,7 @@ def compare():
 
 
 def main():
-    for step in ("check_model.py", "simulate.py", "train.py", "analyse.py", "compare_beam_models.py"):
+    for step in ("check_model.py", "simulate.py", "train.py", "analyse.py"):
         print(f"--- {step}", flush=True)
         subprocess.run([sys.executable, str(HERE / step)], check=True)
     print("--- tests", flush=True)
