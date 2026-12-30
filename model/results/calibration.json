@@ -1,0 +1,24 @@
+{
+ "energy_factor": {
+  "mean": 1.12345,
+  "low": 0.969579,
+  "high": 1.30174,
+  "percentile_5": 0.406049,
+  "percentile_95": 2.67921,
+  "joints": 1049,
+  "laboratories": 53
+ },
+ "spacing_factor": {
+  "factor": 0.549948,
+  "beams": {
+   "AMADE": {
+    "EB": 0.568631
+   },
+   "PolyU": {
+    "LP2SP1750": 0.518363,
+    "LP2SP1250": 0.5225,
+    "LP2SP1000": 0.552934
+   }
+  }
+ }
+}

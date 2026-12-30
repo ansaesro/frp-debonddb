@@ -1,0 +1,33 @@
+name: Check the numerical model
+on:
+  push:
+  pull_request:
+  workflow_dispatch:        # by hand: also repeats the whole study from the database and compares it with the saved results
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - name: Published values, and saved results against new calculations
+        run: python -m pytest -q model/tests
+      - name: Repeat 128 of the saved simulations
+        run: python model/simulate.py --check 64
+      - name: Run the notebooks
+        run: |
+          pip install nbconvert ipykernel
+          jupyter nbconvert --to notebook --execute --output-dir /tmp/notebooks model/notebooks/*.ipynb
+  repeat:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - name: Everything again from the database
+        run: python model/run_all.py

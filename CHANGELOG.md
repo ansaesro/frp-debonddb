@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- `model/`: numerical model of the joint and of the beam, 18,432 simulations, neural network, comparison with the beams of the database, tests and four notebooks. The database does not change.
+- `requirements.txt` gives exact versions.
+
 ## 0.2.0 (2026-12-29)
 
 - Two University of Auckland datasets added (CC BY 4.0): 2,407 joints of 10.17608/k6.auckland.24190647.v6 and 59 own tests of 10.17608/k6.auckland.30944225.v5.

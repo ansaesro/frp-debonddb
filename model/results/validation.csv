@@ -1,0 +1,21 @@
+beams,tests,studies,prediction,test_model,cov,within_20
+load confirmed,74,19,fib Bulletin 90 method,1.027,14.69,78.38
+load confirmed,74,19,model of the study,1.102,12.18,87.84
+load confirmed,74,19,neural network,1.1,11.91,89.19
+load confirmed,74,19,yield moment,1.259,13.68,50
+"load confirmed, a/d >= 3",69,19,fib Bulletin 90 method,1.014,13.94,79.71
+"load confirmed, a/d >= 3",69,19,model of the study,1.091,11.54,89.86
+"load confirmed, a/d >= 3",69,19,neural network,1.09,11.33,91.3
+"load confirmed, a/d >= 3",69,19,yield moment,1.25,13.48,50.72
+all,177,45,fib Bulletin 90 method,0.9384,19.53,62.71
+all,177,45,model of the study,1.032,16.44,79.66
+all,177,45,neural network,1.031,16.3,80.23
+all,177,45,yield moment,1.252,19.63,50.85
+"all, a/d >= 3",153,41,fib Bulletin 90 method,0.9158,18.21,62.75
+"all, a/d >= 3",153,41,model of the study,1.01,15.64,80.39
+"all, a/d >= 3",153,41,neural network,1.009,15.43,81.05
+"all, a/d >= 3",153,41,yield moment,1.22,17.79,53.59
+"all, a/d < 3",24,7,fib Bulletin 90 method,1.082,19.9,62.5
+"all, a/d < 3",24,7,model of the study,1.172,14.88,75
+"all, a/d < 3",24,7,neural network,1.169,15.14,75
+"all, a/d < 3",24,7,yield moment,1.456,21.39,33.33

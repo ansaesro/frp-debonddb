@@ -28,6 +28,7 @@ The largest compilation of joint tests ([Auckland, 3,162 rows](https://doi.org/1
 | `datapackage.json`, `schema/` | Frictionless metadata |
 | `docs/` | Interactive explorer (GitHub Pages) |
 | `figures/`, `tables/`, `paper/` | Analysis results and data-paper draft |
+| `model/` | Numerical model, 18,432 simulated beams, neural network and notebooks |
 
 ## Use it
 
@@ -48,9 +49,17 @@ Three things to know before fitting anything:
 ## Rebuild and check
 
 ```bash
-pip install -r requirements.txt
-python scripts/run_all.py
+pip install -r requirements.txt     # Python 3.13 and the exact versions used here
+python scripts/run_all.py           # database, checks, analysis and page
+python model/run_all.py             # numerical model and machine learning, about 25 min
+python -m pytest model/tests        # published values, and saved results against new calculations
 ```
+
+The database, the model and the notebooks are checked on GitHub after every change.
+
+## Numerical model
+
+`model/` uses the database to build and check a model of FRP debonding in beams, simulates 18,432 beams with it and trains a neural network that repeats the model in microseconds. Four notebooks explain it step by step. See [`model/README.md`](model/README.md).
 
 ## Licence
 
@@ -58,7 +67,7 @@ python scripts/run_all.py
 
 ## Use of AI
 
-The literature search, transcription scripts, database code, analysis, web page and first drafts were prepared with Claude, an AI model by Anthropic, under the direction of the author, who is responsible for the content. Values typed from the text of articles and every flagged record should be checked against the original paper before being used in a design model.
+The literature search, the transcription scripts, the code, the analysis, the web page and the first drafts were prepared with Claude, an AI model by Anthropic, under the direction of the author, who is responsible for the content. Values typed from the text of articles and every flagged record should be checked against the original paper before being used in a design model.
 
 ## Limits
 

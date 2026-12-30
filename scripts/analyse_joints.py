@@ -352,7 +352,7 @@ def special():
 
 def figures():
     INK, MUT, BLUE, ORANGE, GREEN = "#15171a", "#6b6f74", "#2a78d6", "#eb6834", "#1baf7a"
-    plt.rcParams.update({"font.family": ["Liberation Sans", "DejaVu Sans"], "font.size": 9, "axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.color": "#e4e4e2", "axes.axisbelow": True, "axes.titleweight": "bold", "axes.titlesize": 10, "axes.titlelocation": "left", "savefig.dpi": 200, "legend.frameon": False})
+    plt.rcParams.update({"font.family": ["Liberation Sans", "DejaVu Sans"], "font.size": 9, "axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.color": "#e4e4e2", "axes.axisbelow": True, "axes.titleweight": "bold", "axes.titlesize": 10, "axes.titlelocation": "left", "savefig.dpi": 200, "svg.hashsalt": "frp-debonddb", "legend.frameon": False})
     fig, ax = plt.subplots(1, 2, figsize=(10, 3.9), gridspec_kw=dict(wspace=.28))
     t = pd.DataFrame(F["cv"], columns=["v", "m", "R2", "sd", "mape", "msd"])
     for m, c in (("Gradient boosting", BLUE), ("Power law", ORANGE), ("Chen & Teng, one factor", MUT)):
@@ -367,7 +367,7 @@ def figures():
         ax[1].plot(z.n, z.mape, marker="o", lw=2, color=c, ms=6, mec="white")
     ax[1].set(xlabel="groups of studies used for training", ylim=(0, 60), title="Error on eight unseen groups")
     fig.savefig(FIG / "fig9_new_laboratories.png", bbox_inches="tight")
-    fig.savefig(FIG / "fig9_new_laboratories.svg", bbox_inches="tight")
+    fig.savefig(FIG / "fig9_new_laboratories.svg", bbox_inches="tight", metadata={"Date": None})
     plt.close(fig)
     fig, a = plt.subplots(figsize=(7.4, 3.2))
     lab = dict(fc="concrete strength", K="FRP stiffness", bf="FRP width", L="bond length beyond Le")
@@ -382,7 +382,7 @@ def figures():
     a.set_yticks(range(4), [lab[k] for k in ("fc", "K", "bf", "L")])
     a.set(xlabel="exponent (blue: series inside one study; black: 95 % interval of the mixed-effects model; orange: Chen and Teng)", ylim=(3.6, -.75), title="How the load grows with each variable")
     fig.savefig(FIG / "fig10_exponents.png", bbox_inches="tight")
-    fig.savefig(FIG / "fig10_exponents.svg", bbox_inches="tight")
+    fig.savefig(FIG / "fig10_exponents.svg", bbox_inches="tight", metadata={"Date": None})
     plt.close(fig)
 
 

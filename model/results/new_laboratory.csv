@@ -1,0 +1,9 @@
+method,strain_error,strain_low,strain_high,load_error,load_p95,load_within_20
+same strain for all,25.1,18.7,30.3,9.53,51.2,78
+ACI 440.2R-17,29,22.5,36.8,12.2,40.7,70.6
+form of Teng et al. (2003),22,17.6,27.9,8.71,30.9,81.9
+fib Bulletin 90 method,26.6,20,35.3,11.9,33.7,72.3
+model of the study,25.2,18.9,30.7,9.79,34.5,79.7
+neural network,23.8,17.7,30.7,9.9,34.2,80.2
+neural network corrected with tests,19.4,13.8,30,7.95,39.5,78.5
+learning only from the tests,22.9,17.8,28.2,8.85,38.3,77.4

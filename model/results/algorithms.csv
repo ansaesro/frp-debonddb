@@ -1,0 +1,15 @@
+inputs,algorithm,strain_median,strain_p95,moment_median,moment_p95,moment_max,same_mode
+none,same strain for all,37.98,143.6,15.26,52.2,248.3,59.28
+none,ACI 440.2R-17,31.54,122.1,11.47,46.85,196.2,61.67
+13 parameters,linear (power law),13.04,56.87,2.453,18.83,132.7,87.3
+13 parameters,quadratic polynomial,9.508,36.83,1.581,12.65,76.32,91.26
+13 parameters,random forest,11.56,42.81,1.786,14.01,56.27,90.82
+13 parameters,gradient boosting,7.786,30.79,0.9731,11.09,46.03,93.9
+13 parameters,Gaussian process,3.979,15.97,0.4468,6.052,41.55,96.88
+13 parameters,neural network,1.818,7.719,0.186,2.94,12.75,98.68
+10 groups,linear (power law),13.39,55.97,2.414,18.77,127.3,87.79
+10 groups,quadratic polynomial,9.768,36.79,1.567,12.15,74.96,91.36
+10 groups,random forest,7.282,33.31,1.15,9.924,47.29,94.58
+10 groups,gradient boosting,5.731,22.79,0.7619,8.047,35.16,95.9
+10 groups,Gaussian process,2.953,13.42,0.3087,4.893,34.66,97.51
+10 groups,neural network,1.782,6.236,0.1693,2.783,13.6,98.88

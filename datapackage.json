@@ -26,7 +26,7 @@
    "title": "Compilation as a whole; the licence column gives the licence of each record"
   }
  ],
- "notes": "The literature search, transcription scripts, database code, analysis, web page and first drafts were prepared with Claude, an AI model by Anthropic, under the direction of the author, who is responsible for the content.",
+ "notes": "The literature search, the transcription scripts, the code, the analysis, the web page and the first drafts were prepared with Claude, an AI model by Anthropic, under the direction of the author, who is responsible for the content.",
  "sources": [
   {
    "title": "Huang, Zhenyu; Cheng, Yong; Zheng, Songbin; Sui, Lili; Zhou, Yingwu (2020) Data for: Explicit neural network model for FRP-to-concrete interfacial bond strength based on a large database",
@@ -1686,7 +1686,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "bytes": 33472,
-   "hash": "sha256:3c85b1664bacb2408a923183b1ec62b8f550fd89b397e0dd16293665ce7e627a",
+   "hash": "sha256:41fce7ba367d9f8294ef0e41ecaf0aa0b489abc8f9d80f23f7fd738088977697",
    "rows": 190,
    "schema": {
     "fields": [

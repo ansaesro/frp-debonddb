@@ -1135,7 +1135,7 @@ def infer_load_basis(groups):
                 continue
         r["load_basis"], r["load_basis_evidence"] = "unresolved", "no counterpart in another source"
         r["_flags"].add("LOAD_BASIS_UNRESOLVED")
-    for sid in {r["study_id"] for r in BEAMS if r["source_id"] == "THA21"}:
+    for sid in sorted({r["study_id"] for r in BEAMS if r["source_id"] == "THA21"}):
         rr = [r for r in BEAMS if r["source_id"] == "THA21" and r["study_id"] == sid]
         LOAD_LOG.append(dict(source_table="THA21 Table 2", study_id=sid, shear_span_mm=None, n=len(rr), ratio_control=None, ratio_strengthened=None, load_basis=rr[0]["load_basis"], evidence=rr[0]["load_basis_evidence"]))
 

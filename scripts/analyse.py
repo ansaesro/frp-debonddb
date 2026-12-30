@@ -31,7 +31,7 @@ RAMP = LinearSegmentedColormap.from_list("blue", ["#f4f8fd", "#cce3fd", "#84b9f3
 _have = {f.name for f in matplotlib.font_manager.fontManager.ttflist}
 plt.rcParams.update({"font.family": [f for f in ("Liberation Sans", "Arial", "DejaVu Sans") if f in _have], "font.size": 9, "text.color": INK, "axes.labelcolor": MUTED, "xtick.color": MUTED, "ytick.color": MUTED, "axes.edgecolor": GRID,
                      "axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.color": GRID, "grid.linewidth": .7, "axes.axisbelow": True, "axes.titlesize": 10, "axes.titleweight": "bold",
-                     "axes.titlelocation": "left", "axes.titlecolor": INK, "legend.frameon": False, "xtick.major.size": 0, "ytick.major.size": 0, "svg.fonttype": "none", "savefig.dpi": 200, "figure.facecolor": "white"})
+                     "axes.titlelocation": "left", "axes.titlecolor": INK, "legend.frameon": False, "xtick.major.size": 0, "ytick.major.size": 0, "svg.fonttype": "none", "svg.hashsalt": "frp-debonddb", "savefig.dpi": 200, "figure.facecolor": "white"})
 KEY: dict = {}
 
 J = pd.read_csv(OUT / "joints.csv", low_memory=False)
@@ -48,7 +48,7 @@ for X in (J, B):
 
 def save(fig, name):
     fig.savefig(FIG / f"{name}.png", bbox_inches="tight", pad_inches=.12)
-    fig.savefig(FIG / f"{name}.svg", bbox_inches="tight", pad_inches=.12)
+    fig.savefig(FIG / f"{name}.svg", bbox_inches="tight", pad_inches=.12, metadata={"Date": None})
     plt.close(fig)
 
 

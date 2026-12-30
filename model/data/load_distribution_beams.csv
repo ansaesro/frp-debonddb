@@ -1,0 +1,6 @@
+beam,b,h,d,loads_mm,nb,phi,Asc,dc,fy,Es,fcm,Ef,tf,bf,M_kNm,strain_permille,spacing_mm,source,note
+LP2SP1750,200,450,395,1750,2,16,402.1,55,431,200000,47.0,242000,0.999,111.0,132.2,5.970,96.7,"Fu B (2016), PhD thesis, The Hong Kong Polytechnic University, tables 3.1 and 3.2","d from data/processed/beams.csv; steel modulus of 200 GPa, as advised in the thesis"
+LP2SP1250,200,450,395,1250,2,16,402.1,55,431,200000,47.1,242000,0.999,112.1,138.1,6.810,97.5,"Fu B (2016), PhD thesis, The Hong Kong Polytechnic University, tables 3.1 and 3.2",
+LP2SP1000,200,450,395,1000,2,16,402.1,55,431,200000,48.2,242000,0.999,109.8,143.6,6.675,103.5,"Fu B (2016), PhD thesis, The Hong Kong Polytechnic University, tables 3.1 and 3.2",
+LP4SP1000,200,450,395,500;1500,2,16,402.1,55,431,200000,48.5,242000,0.999,109.9,151.1,6.773,,"Fu B (2016), PhD thesis, The Hong Kong Polytechnic University, tables 3.1 and 3.2","load positions deduced from the effective shear span of 1000 mm and the span of 4000 mm"
+LP8SP1000,200,450,395,250;750;1250;1750,2,16,402.1,55,431,200000,48.5,242000,0.999,110.2,156.7,6.839,,"Fu B (2016), PhD thesis, The Hong Kong Polytechnic University, tables 3.1 and 3.2","load positions deduced from the effective shear span of 1000 mm and the span of 4000 mm"

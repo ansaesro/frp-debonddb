@@ -5,6 +5,8 @@
 """
 import hashlib
 import json
+import re
+import zipfile
 
 import pandas as pd
 from openpyxl import Workbook
@@ -14,7 +16,7 @@ from openpyxl.utils import get_column_letter
 from common import CUR, OUT, ROOT
 
 VERSION = "0.2.0"
-AI = "The literature search, transcription scripts, database code, analysis, web page and first drafts were prepared with Claude, an AI model by Anthropic, under the direction of the author, who is responsible for the content."
+AI = "The literature search, the transcription scripts, the code, the analysis, the web page and the first drafts were prepared with Claude, an AI model by Anthropic, under the direction of the author, who is responsible for the content."
 TITLE = "FRP-DebondDB: a provenance-tracked database of FRP-to-concrete debonding tests"
 KEYWORDS = ["fibre-reinforced polymer", "FRP", "CFRP", "concrete", "debonding", "bond strength", "externally bonded reinforcement", "near-surface mounted", "strengthening", "experimental database", "FAIR data", "machine learning"]
 
@@ -104,5 +106,19 @@ for name in ("joints", "beams", "sources", "studies", "data_dictionary", "flags"
     for i, c in enumerate(df.columns, 1):
         w = max(len(str(c)) + 4, int(df[c].dropna().astype(str).str.len().quantile(.9)) + 2 if df[c].notna().any() else 0)
         ws.column_dimensions[get_column_letter(i)].width = min(w, 60)
+
+
+def fixed_dates(path, day=(2026, 12, 29)):
+    """Rewrite an .xlsx with fixed dates inside, so that the same data always give the same file."""
+    with zipfile.ZipFile(path) as z:
+        parts = [(i.filename, z.read(i)) for i in z.infolist()]
+    with zipfile.ZipFile(path, "w") as z:
+        for name, data in parts:
+            if name == "docProps/core.xml":
+                data = re.sub(rb"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ", b"%d-%02d-%02dT00:00:00Z" % day, data)
+            z.writestr(zipfile.ZipInfo(name, (*day, 0, 0, 0)), data, zipfile.ZIP_DEFLATED)
+
+
 wb.save(OUT / "FRP-DebondDB.xlsx")
+fixed_dates(OUT / "FRP-DebondDB.xlsx")
 print(f"datapackage.json with {len(res)} resources; FRP-DebondDB.xlsx")
