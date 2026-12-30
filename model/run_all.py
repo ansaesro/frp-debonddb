@@ -25,7 +25,7 @@ def numbers(x):
 
 
 def compare():
-    """Largest relative difference of every result with the version saved in the last commit."""
+    """Largest difference of every result with the version saved in the last commit, compared with the largest value of its column."""
     print("--- comparison with the saved results", flush=True)
     for f in sorted(p for p in (HERE / "results").iterdir() if p.suffix in (".csv", ".json")):
         saved = subprocess.run(["git", "show", f"HEAD:./results/{f.name}"], cwd=HERE, capture_output=True)
@@ -41,9 +41,9 @@ def compare():
             if a.shape != b.shape or list(a) != list(b):
                 print(f"{f.name:22s} has other rows or columns")
                 continue
-            d = {c: float(np.nanmax(np.abs(b[c] - a[c]) / np.maximum(np.abs(a[c]), 1e-9))) for c in a if a[c].dtype.kind == "f"}
+            d = {c: float(np.nanmax(np.abs(b[c] - a[c])) / max(np.nanmax(np.abs(a[c])), 1e-9)) for c in a if a[c].dtype.kind == "f" and a[c].notna().any()}
             worst = max(d, key=d.get) if d else ""
-            print(f"{f.name:22s} largest difference: {100 * d[worst]:.2g} % in {worst}" if d else f"{f.name:22s} different text")
+            print(f"{f.name:22s} largest difference: {100 * d[worst]:.2g} % of the largest value of {worst}" if d else f"{f.name:22s} different text")
 
 
 def main():
