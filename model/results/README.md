@@ -54,6 +54,16 @@ Weights as plain numbers. Input: the ten groups of `frpmodel.surrogate.mechanica
 | `M_`, `strain_`, `mode_` + `network` | Neural network |
 | `outside` | Parameters of the beam outside the ranges of the study |
 
+## `whole_beam.csv` — prototype of the next beam model
+
+189 beams: 177 of the database (`beam` is the `record_id`) and 12 of three other sources.
+
+| Column | Meaning |
+|---|---|
+| `M_test`, `strain_test` | Moment of the test and, when it was measured, laminate strain |
+| `M_`, `strain_`, `mode_` + `strip` | Model of the study, one strip between two cracks at a time |
+| `M_`, `strain_`, `mode_` + `whole` | Whole beam with all its cracks, `frpmodel/whole_beam.py` |
+
 ## `validation.csv`, `response.csv`, `new_laboratory.csv` and `calibration.json` — comparison with tests
 
 | Column | Meaning |

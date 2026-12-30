@@ -1,0 +1,4 @@
+beam,b,h,d,a,nb,phi,Asc,dc,fy,Es,fcm,Ef,tf,bf,P_kN,P_fe_kN,source,note
+BF2,200,450,410,1250,4,16,402.1,40,590,200000,36.5,159000,1.2,100,185.0,186.7,"Matthys (2000), as given in Chen, Teng and Chen (2011)","P is the load of each of the two points"
+BF8,200,450,410,1250,2,16,402.1,40,590,200000,39.4,159000,1.2,100,111.3,114.55,"Matthys (2000), as given in Chen, Teng and Chen (2011)",
+BF9,200,450,410,1250,2,16,402.1,40,590,200000,33.7,233000,0.222,100,95.08,94.06,"Matthys (2000), as given in Chen, Teng and Chen (2011)",two layers of sheet

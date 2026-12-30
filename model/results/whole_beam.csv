@@ -1,0 +1,190 @@
+group,beam,M_test,strain_test,M_strip,strain_strip,mode_strip,M_whole,strain_whole,mode_whole
+AMADE,EB,23.953,6.3,20.606,4.495,debonding,23.233,5.5519,debonding
+AMADE,EBR-I-d10,20.785,6.25,18.99,4.6847,debonding,20.731,5.5206,concrete crushing
+AMADE,EBR-II-d10,23.108,6.14,20.858,4.6372,debonding,23.428,5.6799,debonding
+AMADE,EBR-II-d8,18.851,5.04,17.214,4.7875,debonding,19.108,5.5414,debonding
+Matthys,BF2,231.25,,206.49,4.1043,debonding,225.57,5.6301,debonding
+Matthys,BF8,139.12,,123.63,4.2206,debonding,136.35,5.3179,debonding
+Matthys,BF9,118.85,,104.87,6.4435,debonding,112.9,8.5418,debonding
+Fu,LP2SP1750,132.2,5.97,123.04,5.2399,debonding,131.63,5.7447,debonding
+Fu,LP2SP1250,138.1,6.81,109.16,4.0041,debonding,119.94,4.6803,debonding
+Fu,LP2SP1000,143.6,6.675,101.7,3.4298,debonding,114.25,4.2175,debonding
+Fu,LP4SP1000,151.1,6.773,129.28,5.8234,debonding,136.46,6.2051,debonding
+Fu,LP8SP1000,156.7,6.839,140.78,6.818,debonding,147.2,7.1497,debonding
+"database, load confirmed",B-COD23-001,106,,94.174,4.0981,debonding,103.82,4.6941,debonding
+"database, load confirmed",B-COD23-002,129.7,,116.15,3.7682,debonding,131.02,4.7494,debonding
+"database, load confirmed",B-COD23-003,125.2,,111.08,3.6257,debonding,127.36,4.7724,concrete crushing
+"database, load confirmed",B-COD23-004,124.8,,107.53,3.5813,debonding,120.4,4.5453,concrete crushing
+"database, load confirmed",B-COD23-005,153.1,,141.46,3.7665,debonding,158.73,4.9334,debonding
+"database, load confirmed",B-COD23-006,213.9,,208.26,4.5842,debonding,223.43,5.1611,debonding
+"database, load confirmed",B-COD23-007,253.8,,220.47,6.08,debonding,213.53,5.6647,concrete crushing
+"database, load confirmed",B-COD23-008,174.2,,155.83,6.1927,debonding,160.21,6.3892,concrete crushing
+"database, load confirmed",B-COD23-009,20.9,,15.531,4.0964,debonding,17.77,5.0081,debonding
+"database, load confirmed",B-COD23-010,19.5,,14.169,4.483,debonding,16.289,5.6195,debonding
+"database, load confirmed",B-COD23-011,16.9,,13.714,5.3123,debonding,12.903,4.7744,concrete crushing
+"database, load confirmed",B-COD23-012,73.8,,60.581,4.8159,debonding,66.118,6.3303,debonding
+"database, load confirmed",B-COD23-013,179,,160.4,4.3916,debonding,176.24,5.5214,debonding
+"database, load confirmed",B-COD23-014,157.6,,121.89,4.6663,debonding,134.9,5.6365,debonding
+"database, load confirmed",B-COD23-015,132.2,,124.82,5.0711,debonding,134.13,5.5912,not finished
+"database, load confirmed",B-COD23-016,138.1,,110.72,3.8954,debonding,121.72,4.5541,debonding
+"database, load confirmed",B-COD23-017,143.6,,103.49,3.368,debonding,116.83,4.1529,debonding
+"database, load confirmed",B-COD23-018,151.1,,103.53,3.3692,debonding,116.85,4.1522,debonding
+"database, load confirmed",B-COD23-020,48.2,,43.628,4.9703,debonding,47.361,5.7264,debonding
+"database, load confirmed",B-COD23-021,45.4,,43.628,4.9703,debonding,47.361,5.7264,debonding
+"database, load confirmed",B-COD23-022,55.3,,49.667,3.5192,debonding,55.92,4.2482,debonding
+"database, load confirmed",B-COD23-023,69.7,,66.506,6.135,debonding,68.724,6.3146,debonding
+"database, load confirmed",B-COD23-024,67.2,,53.709,4.7199,debonding,58.584,5.9682,debonding
+"database, load confirmed",B-COD23-025,98,,81.636,4.2391,debonding,88.6,4.7961,debonding
+"database, load confirmed",B-COD23-026,19.4,,16.493,5.8215,debonding,17.688,7.589,concrete crushing
+"database, load confirmed",B-COD23-027,18.9,,16.493,5.8215,debonding,17.688,7.589,concrete crushing
+"database, load confirmed",B-COD23-028,21.9,,18.415,5.0053,debonding,20.022,6.3246,concrete crushing
+"database, load confirmed",B-COD23-037,134.2,,117.67,6.3727,debonding,121.44,6.4967,debonding
+"database, load confirmed",B-COD23-038,136.9,,117.46,6.3018,debonding,121.44,6.4412,debonding
+"database, load confirmed",B-COD23-039,107.8,,117.93,9.05,laminate rupture,120.66,9.0801,laminate rupture
+"database, load confirmed",B-COD23-040,140.4,,157.26,6.2307,debonding,158.83,6.1525,debonding
+"database, load confirmed",B-COD23-041,112.8,,121.32,5.7218,debonding,125.87,5.8848,debonding
+"database, load confirmed",B-COD23-042,98.4,,99.922,9.05,laminate rupture,102.56,9.0661,laminate rupture
+"database, load confirmed",B-COD23-043,115,,105.24,4.9361,debonding,112.38,5.4028,debonding
+"database, load confirmed",B-COD23-044,90.7,,113.89,8.4147,debonding,116.07,8.3184,debonding
+"database, load confirmed",B-COD23-045,140.5,,121.93,6.125,debonding,127.26,6.4066,debonding
+"database, load confirmed",B-COD23-046,112.6,,123.96,9.05,laminate rupture,126.84,9.0784,laminate rupture
+"database, load confirmed",B-COD23-047,95,,105.85,8.9827,debonding,108.96,9.0566,laminate rupture
+"database, load confirmed",B-COD23-048,56,,44.989,4.3249,debonding,50.718,5.503,debonding
+"database, load confirmed",B-COD23-049,52,,44.989,4.3249,debonding,50.718,5.503,debonding
+"database, load confirmed",B-COD23-050,50.2,,44.989,4.3249,debonding,50.718,5.503,debonding
+"database, load confirmed",B-COD23-051,54.5,,44.989,4.3249,debonding,50.718,5.503,debonding
+"database, load confirmed",B-COD23-052,64,,58.986,4.3851,debonding,65.4,5.8093,concrete crushing
+"database, load confirmed",B-COD23-053,81.5,,74.011,4.4316,debonding,80.958,5.3124,concrete crushing
+"database, load confirmed",B-COD23-054,71.4,,58.986,4.3851,debonding,65.4,5.8093,concrete crushing
+"database, load confirmed",B-COD23-055,95.2,,65.405,3.8095,debonding,73.062,5.6381,debonding
+"database, load confirmed",B-COD23-056,34.5,,29.297,5.1369,debonding,32.056,5.8935,not finished
+"database, load confirmed",B-COD23-057,33.1,,29.297,5.1369,debonding,32.056,5.8935,not finished
+"database, load confirmed",B-COD23-058,57.6,,54.897,4.3467,debonding,60.257,5.497,debonding
+"database, load confirmed",B-COD23-059,42.6,,34.537,5.0441,debonding,38.995,7.2936,debonding
+"database, load confirmed",B-COD23-060,40.1,,38.353,4.0513,debonding,43.682,5.4725,debonding
+"database, load confirmed",B-COD23-061,44.9,,39.589,4.1827,debonding,44.775,5.4303,debonding
+"database, load confirmed",B-COD23-062,19,,17.71,5.6925,debonding,19.868,7.8227,debonding
+"database, load confirmed",B-COD23-063,22.1,,23.207,6.9429,debonding,25.102,7.9045,debonding
+"database, load confirmed",B-COD23-064,21.3,,19.681,4.429,debonding,22.451,5.8949,debonding
+"database, load confirmed",B-COD23-065,62.4,,62.565,8.3831,debonding,67.115,10.841,debonding
+"database, load confirmed",B-COD23-066,20.8,,18.939,4.7105,debonding,20.582,5.5402,concrete crushing
+"database, load confirmed",B-COD23-067,23.1,,21.255,4.8353,debonding,23.651,5.802,debonding
+"database, load confirmed",B-COD23-068,18.9,,17.597,4.9812,debonding,19.518,5.7384,debonding
+"database, load confirmed",B-ZHO18B-001,42.5,,38.817,2.245,debonding,47.556,3.1797,debonding
+"database, load confirmed",B-ZHO18B-002,43.5,,38.817,2.245,debonding,47.556,3.1797,debonding
+"database, load confirmed",B-ZHO18B-003,36,,38.514,2.2051,debonding,45.36,2.9282,debonding
+"database, load confirmed",B-ZHO18B-004,37.6,,38.514,2.2051,debonding,45.36,2.9282,debonding
+"database, load confirmed",B-ZHO18B-005,44.4,,55.617,3.1164,debonding,59.344,3.4501,concrete crushing
+"database, load confirmed",B-ZHO18B-006,48.4,,55.617,3.1164,debonding,59.344,3.4501,concrete crushing
+"database, load confirmed",B-ZHO18B-007,62,,56.063,3.1791,debonding,61.378,3.713,concrete crushing
+"database, the rest",B-ZHO18B-012,71.25,,88.991,3.8843,debonding,97.985,4.653,debonding
+"database, the rest",B-ZHO18B-013,66.5,,88.991,3.8843,debonding,97.985,4.653,debonding
+"database, the rest",B-ZHO18B-014,71.25,,88.965,3.8816,debonding,98.019,4.656,debonding
+"database, the rest",B-ZHO18B-015,76,,88.965,3.8816,debonding,98.019,4.656,debonding
+"database, the rest",B-ZHO18B-022,45.27,,41.662,5.5572,debonding,44.669,7.156,debonding
+"database, the rest",B-ZHO18B-023,49.35,,53.371,7.5977,debonding,54.215,7.5849,concrete crushing
+"database, the rest",B-ZHO18B-024,51.17,,53.371,7.5977,debonding,54.215,7.5849,concrete crushing
+"database, the rest",B-ZHO18B-025,55.82,,65.878,6.6953,concrete crushing,63.276,5.9368,concrete crushing
+"database, the rest",B-ZHO18B-026,42.77,,41.662,5.5572,debonding,44.669,7.156,debonding
+"database, the rest",B-ZHO18B-027,50.26,,53.371,7.5977,debonding,54.215,7.5849,concrete crushing
+"database, the rest",B-ZHO18B-028,51.62,,53.371,7.5977,debonding,54.215,7.5849,concrete crushing
+"database, the rest",B-ZHO18B-029,58.77,,65.878,6.6953,concrete crushing,63.276,5.9368,concrete crushing
+"database, the rest",B-ZHO18B-040,13.59,,10.67,5.6855,debonding,11.635,6.4553,debonding
+"database, the rest",B-ZHO18B-041,16.54,,14.182,5.5912,debonding,15.697,6.8728,debonding
+"database, the rest",B-ZHO18B-042,15.2,,14.182,5.5912,debonding,15.697,6.8728,debonding
+"database, the rest",B-ZHO18B-047,81.4,,77.503,5.4645,debonding,84.674,6.9888,debonding
+"database, the rest",B-ZHO18B-048,87.7,,85.152,4.1622,debonding,95.811,5.4642,debonding
+"database, the rest",B-ZHO18B-049,95.4,,92.74,3.7015,debonding,104.44,4.6753,debonding
+"database, the rest",B-ZHO18B-050,78.4,,77.503,5.4645,debonding,84.674,6.9888,debonding
+"database, the rest",B-ZHO18B-051,81.9,,77.503,5.4645,debonding,84.674,6.9888,debonding
+"database, the rest",B-ZHO18B-052,80.4,,83.272,7.2727,debonding,88.01,8.1026,debonding
+"database, the rest",B-ZHO18B-053,83.6,,91.706,5.2126,debonding,98.464,5.9561,debonding
+"database, the rest",B-ZHO18B-054,97.3,,98.273,4.3021,debonding,107.89,5.1056,debonding
+"database, the rest",B-ZHO18B-055,79.2,,83.272,7.2727,debonding,88.01,8.1026,debonding
+"database, the rest",B-ZHO18B-056,80.1,,83.272,7.2727,debonding,88.01,8.1026,debonding
+"database, the rest",B-ZHO18B-057,29.39,,29.36,5.6553,debonding,32.522,6.8715,debonding
+"database, the rest",B-ZHO18B-058,32.77,,29.418,5.661,debonding,32.547,6.8529,debonding
+"database, the rest",B-ZHO18B-059,29.99,,29.424,5.662,debonding,32.554,6.8531,debonding
+"database, the rest",B-ZHO18B-060,32.11,,29.427,5.6592,debonding,32.607,6.872,debonding
+"database, the rest",B-ZHO18B-064,20.18,,27.44,3.6818,debonding,29.531,4.041,debonding
+"database, the rest",B-ZHO18B-065,19.68,,27.44,3.6818,debonding,29.531,4.041,debonding
+"database, the rest",B-ZHO18B-066,21.98,,27.44,3.6818,debonding,29.531,4.041,debonding
+"database, the rest",B-ZHO18B-082,53.97,,50.729,5.1607,debonding,54.507,5.7703,debonding
+"database, the rest",B-ZHO18B-083,30.96,,29.295,5.4295,debonding,31.782,6.1659,debonding
+"database, the rest",B-ZHO18B-084,56.48,,61.483,4.6974,debonding,67.14,5.6551,debonding
+"database, the rest",B-ZHO18B-096,83.24,,125.37,7.8437,debonding,133.49,9.8834,concrete crushing
+"database, the rest",B-ZHO18B-097,92.05,,133.82,5.8719,debonding,143.96,7.2933,debonding
+"database, the rest",B-ZHO18B-098,196.5,,143.56,4.6571,debonding,155.37,5.6688,debonding
+"database, the rest",B-ZHO18B-099,212.44,,148.75,4.1732,debonding,162.62,5.136,debonding
+"database, the rest",B-ZHO18B-100,916.27,,1179,3.7189,debonding,1284.2,4.5279,debonding
+"database, the rest",B-ZHO18B-101,855.3,,1089.9,5.0356,debonding,1156.3,5.9039,debonding
+"database, the rest",B-ZHO18B-102,19.29,,17.766,5.7447,debonding,19.236,7.478,concrete crushing
+"database, the rest",B-ZHO18B-103,19.32,,17.766,5.7447,debonding,19.236,7.478,concrete crushing
+"database, the rest",B-ZHO18B-104,20.91,,19.193,5.4626,debonding,20.873,7.2559,debonding
+"database, the rest",B-ZHO18B-105,22.75,,19.193,5.4626,debonding,20.873,7.2559,debonding
+"database, the rest",B-ZHO18B-106,105.16,,138.83,5.835,debonding,149.27,7.2407,debonding
+"database, the rest",B-ZHO18B-107,104.44,,138.83,5.835,debonding,149.27,7.2407,debonding
+"database, the rest",B-ZHO18B-108,848.93,,1111.4,4.8507,debonding,1175.2,5.7381,debonding
+"database, the rest",B-ZHO18B-109,861.78,,1111.4,4.8507,debonding,1175.2,5.7381,debonding
+"database, load confirmed",B-ZHO18B-113,21.45,,18.411,5.0061,debonding,20.017,6.3249,concrete crushing
+"database, load confirmed",B-ZHO18B-114,131.75,,127.42,5.0518,debonding,136.95,6.7667,concrete crushing
+"database, load confirmed",B-ZHO18B-115,130.15,,127.42,5.0518,debonding,136.95,6.7667,concrete crushing
+"database, load confirmed",B-ZHO18B-116,147.35,,142.76,4.5124,debonding,154.92,5.6881,concrete crushing
+"database, load confirmed",B-ZHO18B-117,142.15,,142.76,4.5124,debonding,154.92,5.6881,concrete crushing
+"database, load confirmed",B-ZHO18B-118,522.32,,525.07,4.8164,debonding,560.7,6.2917,concrete crushing
+"database, load confirmed",B-ZHO18B-119,535.44,,525.67,4.8101,debonding,561.41,6.2929,concrete crushing
+"database, load confirmed",B-ZHO18B-120,520.08,,591.69,4.4546,debonding,632.63,5.3538,concrete crushing
+"database, the rest",B-ZHO18B-121,28.19,,29.801,8.7977,debonding,31.753,9.5371,debonding
+"database, the rest",B-ZHO18B-122,39.24,,32.12,6.891,debonding,34.421,7.5243,debonding
+"database, the rest",B-ZHO18B-130,86.64,,91.097,7.269,debonding,95.696,7.7351,debonding
+"database, the rest",B-ZHO18B-136,31.67,,31.882,8.2685,debonding,29.73,7.3632,concrete crushing
+"database, the rest",B-ZHO18B-137,27.95,,34.431,5.9205,debonding,34.043,5.7489,concrete crushing
+"database, the rest",B-ZHO18B-138,15.99,,16.965,4.4245,debonding,18.736,5.062,debonding
+"database, the rest",B-ZHO18B-139,16.66,,16.965,4.4245,debonding,18.736,5.062,debonding
+"database, the rest",B-ZHO18B-140,16.42,,16.965,4.4245,debonding,18.736,5.062,debonding
+"database, the rest",B-ZHO18B-141,16.93,,16.965,4.4245,debonding,18.736,5.062,debonding
+"database, the rest",B-ZHO18B-147,78.12,,67.942,6.9981,debonding,71.749,7.7012,debonding
+"database, the rest",B-ZHO18B-148,67.32,,68.111,7.0076,debonding,71.981,7.7232,debonding
+"database, the rest",B-ZHO18B-149,73.89,,65.995,4.0475,debonding,72.988,5.3312,debonding
+"database, the rest",B-ZHO18B-150,69.8,,61.834,5.4028,debonding,68.174,7.0319,debonding
+"database, the rest",B-ZHO18B-151,83.03,,70.491,3.6927,debonding,79.941,4.8325,debonding
+"database, the rest",B-ZHO18B-152,75.03,,65.491,4.5834,debonding,72.823,5.9209,debonding
+"database, the rest",B-ZHO18B-153,95.63,,72.322,3.8184,debonding,81.692,4.9154,debonding
+"database, the rest",B-ZHO18B-154,85.48,,66.702,4.6841,debonding,74.114,6.0095,debonding
+"database, the rest",B-ZHO18B-155,27.82,,34.146,9.3395,debonding,36.511,10.307,debonding
+"database, the rest",B-ZHO18B-156,31.52,,34.146,9.3395,debonding,36.511,10.307,debonding
+"database, the rest",B-ZHO18B-157,35.76,,34.146,9.3395,debonding,36.511,10.307,debonding
+"database, the rest",B-ZHO18B-162,34.37,,31.691,2.8474,debonding,36.115,3.1435,debonding
+"database, the rest",B-ZHO18B-163,27.65,,31.722,5.2725,debonding,34.198,6.1683,concrete crushing
+"database, the rest",B-ZHO18B-164,24.06,,30.471,5.8309,debonding,32.597,6.7605,concrete crushing
+"database, the rest",B-ZHO18B-165,23.4,,25.733,9.5865,debonding,26.254,9.5658,concrete crushing
+"database, the rest",B-ZHO18B-166,24.8,,25.733,9.5865,debonding,26.254,9.5658,concrete crushing
+"database, the rest",B-ZHO18B-167,26.46,,29.11,6.9726,debonding,31.178,8.1518,concrete crushing
+"database, the rest",B-ZHO18B-169,7.59,,9.9841,10.964,debonding,10.002,10.425,concrete crushing
+"database, the rest",B-ZHO18B-179,12.35,,12.917,13.254,debonding,13.556,13.981,concrete crushing
+"database, the rest",B-ZHO18B-180,8.47,,14.91,9.0272,debonding,15.838,9.7444,not finished
+"database, the rest",B-ZHO18B-181,30.9,,33.544,8.8521,debonding,33.89,8.3535,concrete crushing
+"database, the rest",B-ZHO18B-182,36.98,,35.449,6.0997,debonding,37.072,6.7669,concrete crushing
+"database, the rest",B-ZHO18B-183,36.04,,35.449,6.0997,debonding,37.072,6.7669,concrete crushing
+"database, the rest",B-ZHO18B-184,35.06,,35.449,6.0997,debonding,37.072,6.7669,concrete crushing
+"database, the rest",B-ZHO18B-185,23.51,,26.861,15.106,laminate rupture,25.588,12.362,concrete crushing
+"database, the rest",B-ZHO18B-186,23.25,,26.861,15.106,laminate rupture,25.588,12.362,concrete crushing
+"database, the rest",B-ZHO18B-187,28.43,,29.716,9.7686,debonding,30.254,9.7211,concrete crushing
+"database, the rest",B-ZHO18B-188,29.93,,29.716,9.7686,debonding,30.254,9.7211,concrete crushing
+"database, the rest",B-ZHO18B-189,28.39,,29.716,9.7686,debonding,30.254,9.7211,concrete crushing
+"database, the rest",B-ZHO18B-190,27.45,,29.716,9.7686,debonding,30.254,9.7211,concrete crushing
+"database, the rest",B-ZHO18B-191,14.75,,13.301,8.7535,debonding,13.822,9.0281,concrete crushing
+"database, the rest",B-ZHO18B-192,19,,16.299,5.3412,debonding,17.877,6.4731,concrete crushing
+"database, the rest",B-ZHO18B-193,14.25,,14.365,6.9793,debonding,15.424,7.657,concrete crushing
+"database, the rest",B-ZHO18B-194,18.5,,16.468,5.581,debonding,18.049,6.6646,concrete crushing
+"database, the rest",B-ZHO18B-195,15.75,,14.73,6.8125,debonding,15.94,7.5847,debonding
+"database, the rest",B-ZHO18B-196,12.5,,13.295,8.2073,debonding,14.009,8.6219,debonding
+"database, the rest",B-ZHO18B-201,56.95,,66.651,10.705,debonding,71.846,12.378,debonding
+"database, the rest",B-ZHO18B-206,15,,9.9118,5.0688,debonding,11.113,6.6776,debonding
+"database, the rest",B-ZHO18B-207,18,,10.961,3.6875,debonding,12.598,4.875,debonding
+"database, the rest",B-ZHO18B-209,52.78,,55.414,9.66,debonding,58.534,10.533,debonding
+"database, the rest",B-ZHO18B-210,59.12,,65.73,11.13,debonding,66.374,10.913,concrete crushing
+"database, the rest",B-ZHO18B-222,56.95,,67.762,11.554,debonding,72.547,13.053,debonding
+"database, the rest",B-ZHO18B-227,26.58,,36.863,14.894,laminate rupture,37.941,14.997,laminate rupture
+"database, the rest",B-ZHO18B-235,440,,470.5,6.457,debonding,482.19,6.8445,concrete crushing
+"database, the rest",B-ZHO18B-236,436,,420.84,2.8495,debonding,457.01,4.3629,concrete crushing

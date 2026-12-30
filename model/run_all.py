@@ -47,7 +47,7 @@ def compare():
 
 
 def main():
-    for step in ("check_model.py", "simulate.py", "train.py", "analyse.py"):
+    for step in ("check_model.py", "simulate.py", "train.py", "analyse.py", "compare_beam_models.py"):
         print(f"--- {step}", flush=True)
         subprocess.run([sys.executable, str(HERE / step)], check=True)
     print("--- tests", flush=True)

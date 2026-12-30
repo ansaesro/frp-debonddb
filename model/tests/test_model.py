@@ -15,12 +15,13 @@ sys.path.insert(0, str(MODEL))
 from frpmodel.beam import crack_spacing, debonding, section, strip
 from frpmodel.bond import fracture_energy, lu_law
 from frpmodel.calibration import K_SPACING, energy_factor, spacing_factor
-from frpmodel.database import amade_beams, load_distribution_beams
+from frpmodel.database import amade_beams, load_distribution_beams, matthys_beams
 from frpmodel.joint import joint, joint_exact
 from frpmodel.real_beams import predict_table
 from frpmodel.study import RANGES, SEED_TEST, SEED_TRAIN, failure_mode, sample, simulate, simulate_all
 from frpmodel.surrogate import Network, crushing_strain, failure, mechanical_features, moment
 from frpmodel.validation import database_table, other_beams, predict, ratio
+from frpmodel.whole_beam import WholeBeam, predict_whole
 
 RESULTS = MODEL / "results"
 
@@ -134,3 +135,25 @@ def test_prediction_is_the_model_of_the_study():
     v = amade_beams()[1]["EB"]
     assert predict(v)["M"] == pytest.approx(debonding(v, None, K_SPACING * crack_spacing(v), curvature=False)["M"])
     assert section(v)["M"][-1] > predict(v)["M"]
+
+
+def test_equilibrium_of_the_whole_beam():
+    """Forces and moments at every crack, computed apart from the solver."""
+    for v in (amade_beams()[1]["EB"], load_distribution_beams()[1]["LP4SP1000"]):
+        b = WholeBeam(v)
+        b.run()
+        assert b.imbalance() < 1e-5
+
+
+def test_steps_and_mesh_of_the_whole_beam():
+    v = amade_beams()[1]["EB"]
+    M = WholeBeam(v).run()["M"]
+    assert WholeBeam(v).run(steps=480)["M"] == pytest.approx(M, rel=0.01)
+    assert WholeBeam(v, dx=3.0).run()["M"] == pytest.approx(M, rel=0.01)
+
+
+def test_whole_beam_against_saved_results():
+    saved = pd.read_csv(RESULTS / "whole_beam.csv").set_index("beam")
+    beams = {**amade_beams()[1], **matthys_beams()[1], **load_distribution_beams()[1]}
+    for name, v in beams.items():
+        assert predict_whole(v)["M"] == pytest.approx(saved.M_whole[name], rel=5e-3)

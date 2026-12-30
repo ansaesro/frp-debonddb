@@ -3,6 +3,7 @@
 ## Unreleased
 
 - `model/`: numerical model of the joint and of the beam, 18,432 simulations, neural network, comparison with the beams of the database, tests and four notebooks. The database does not change.
+- `model/frpmodel/whole_beam.py`: prototype of a beam model with all the cracks at once and slip of the steel and of the laminate, compared with 189 beams. The study does not use it yet.
 - `requirements.txt` gives exact versions, and the scripts of the database now write the same files byte by byte every time. For this the rows of `load_basis_audit.csv` are sorted; their content is the same.
 
 ## 0.2.0 (2026-12-29)

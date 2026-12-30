@@ -59,6 +59,14 @@ def load_distribution_beams():
     return t.set_index("beam"), beams
 
 
+def matthys_beams():
+    """Three beams of Matthys (2000) that Chen, Teng and Chen (2011) calculated with finite elements."""
+    t = pd.read_csv(ROOT / "model/data/matthys_beams.csv")
+    keys = ["b", "h", "d", "a", "nb", "phi", "Asc", "dc", "fy", "Es", "fcm", "Ef", "tf", "bf"]
+    beams = {r.beam: {**{k: getattr(r, k) for k in keys}, "As": r.nb * np.pi * r.phi**2 / 4, "fctm": tensile_strength(r.fcm)} for r in t.itertuples()}
+    return t.set_index("beam"), beams
+
+
 def reference_joints():
     """The reference joints of the database: bonded on a flat surface, unexposed, debonded and traceable."""
     sys.path.insert(0, str(ROOT / "scripts"))

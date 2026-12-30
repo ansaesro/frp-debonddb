@@ -27,6 +27,7 @@ python model/run_all.py                  # about 25 min with two cores: everythi
 | 2 | `simulate.py` | `simulations.csv` | 15 min |
 | 3 | `train.py` | `algorithms.csv`, `learning_curve.csv`, `network.json` | 5 min |
 | 4 | `analyse.py` | `sensitivity.csv`, `effects.csv`, `beams.csv`, `other_beams.csv`, `validation.csv`, `new_laboratory.csv`, `key_results.json` | 1.5 min |
+| 5 | `compare_beam_models.py` | `whole_beam.csv` | 1.5 min |
 
 [`results/README.md`](results/README.md) explains every column. Everything that is random has a fixed seed. The whole study has been repeated from scratch three times. On the computer used here all the files came out identical, the trained network included. On two GitHub runners the 18,432 simulations and the comparison with the tests were identical too, the weights of the network changed in the ninth decimal, and the largest difference in any table was 0.7 %. At the end `run_all.py` says how much every result differs from the saved one.
 
@@ -81,6 +82,20 @@ Leaving out the curvature was decided with the same beams that are used in the c
 | `tau` | Peak bond stress, MPa | 2–14 | 2.7–6.7 with the general law |
 
 The network learns the laminate strain at debonding from ten dimensionless groups of these parameters. The load is then computed from the equilibrium of the section.
+
+## Prototype of the next beam model
+
+`frpmodel/whole_beam.py` solves half a beam with all its cracks at once and lets the steel and the laminate slip, so sections need not stay plane. **It is not used in the study yet.** `compare_beam_models.py` compares it with the strip model and writes `results/whole_beam.csv`. Test/prediction, mean and scatter:
+
+| Beams | Strip model | Whole beam |
+|---|---|---|
+| 4 of the AMADE group | 1.11, 3 % | 1.00, 2 % |
+| 3 of Matthys (2000), not used before | 1.13 | 1.03, 1 % |
+| 5 of Fu (2016) | 1.21, 10 % | 1.12, 8 % |
+| 74 of the database, load confirmed | 1.10, 12 % | 1.01, 12 % |
+| All 177 of the database | 1.03, 16 % | 0.96, 15 % |
+
+No parameter was fitted, but the options (friction, bond after yielding, definition of failure) were chosen after looking at these results. Changing them moves the mean of the 74 beams between 0.95 and 1.06. The two beams of Fu with the shortest shear spans (a/d of 2.5 and 3.2) are still 21 and 13 % short, and inclined cracks and shear failure are not included.
 
 ## Results
 
