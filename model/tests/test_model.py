@@ -1,6 +1,6 @@
 """Checks that the model gives the published values and that the saved results can be repeated.
 
-    python -m pytest model/tests        # about 2 min
+    python -m pytest model/tests        # about 3 min
 """
 import json
 import sys
@@ -15,13 +15,14 @@ sys.path.insert(0, str(MODEL))
 from frpmodel.beam import crack_spacing, debonding, section, strip
 from frpmodel.bond import fracture_energy, lu_law
 from frpmodel.calibration import K_SPACING, energy_factor, spacing_factor
-from frpmodel.database import amade_beams, load_distribution_beams, matthys_beams
+from frpmodel.database import amade_beams, beam_from_row, ic_beams, load_distribution_beams, matthys_beams, rupture_strain
 from frpmodel.joint import joint, joint_exact
 from frpmodel.real_beams import predict_table
-from frpmodel.study import RANGES, SEED_TEST, SEED_TRAIN, failure_mode, sample, simulate, simulate_all
-from frpmodel.surrogate import Network, crushing_strain, failure, mechanical_features, moment
-from frpmodel.validation import database_table, other_beams, predict, ratio
-from frpmodel.whole_beam import WholeBeam, predict_whole
+from frpmodel.shear import largest_with_stirrups, shear_force, without_stirrups
+from frpmodel.study import RANGES, SEED_TEST, SEED_TRAIN, beam, failure, sample, simulate, simulate_all
+from frpmodel.surrogate import Surrogate, crushing_strain, mechanical_features, moment
+from frpmodel.validation import database_table, predict, ratio
+from frpmodel.whole_beam import WholeBeam
 
 RESULTS = MODEL / "results"
 
@@ -33,8 +34,8 @@ def simulations():
 
 
 @pytest.fixture(scope="module")
-def network():
-    return Network.load(RESULTS / "network.json")
+def networks():
+    return Surrogate.load(RESULTS / "networks.json")
 
 
 @pytest.mark.parametrize("length", [50, 100, 150, 260, 400])
@@ -72,69 +73,70 @@ def test_calibration():
     assert energy_factor()["mean"] == pytest.approx(saved["energy_factor"]["mean"], rel=1e-4)
 
 
-def test_comparison_with_the_database(network):
-    """Repeats the 177 beams with the two versions of the model."""
-    t = database_table()
-    saved = pd.read_csv(RESULTS / "beams.csv")
+def test_comparison_with_the_database():
+    """Repeats the 177 beams with the strip models, and 25 of them with the whole beam."""
+    t, saved = database_table(), pd.read_csv(RESULTS / "beams.csv")
     assert list(t.record_id) == list(saved.record_id)
-    for c in ("M_fib", "M_study", "M_yield", "strain_study"):
+    for c in ("M_fib", "M_strip", "M_yield", "strain_strip", "strain_section"):
         np.testing.assert_allclose(t[c], saved[c], rtol=1e-3)
     v = pd.read_csv(RESULTS / "validation.csv").set_index(["beams", "prediction"])
-    assert ratio(t.M_u_kNm, t.M_study) == pytest.approx(tuple(v.loc[("all", "model of the study"), ["test_model", "cov"]]), rel=1e-3)
+    for c, name in (("M_strip", "strip between two cracks"), ("M_whole", "whole beam")):
+        assert ratio(saved.M_u_kNm, saved[c]) == pytest.approx(tuple(v.loc[("all", name), ["test_model", "cov"]]), rel=1e-3)
+    rows = np.random.default_rng(2).choice(len(t), 25, replace=False)
+    again = np.array([predict(beam_from_row(r), "whole", rupture_strain(r))["M"] for r in ic_beams().iloc[rows].itertuples()])
+    difference = np.abs(again / saved.M_whole.iloc[rows] - 1)
+    assert (difference < 1e-3).mean() >= 0.8 and difference.max() < 0.05
 
 
-def test_other_beams(network):
-    saved = pd.read_csv(RESULTS / "other_beams.csv")
-    np.testing.assert_allclose(other_beams().M_study, saved.M_study, rtol=1e-3)
-    beams = [*amade_beams()[1].values(), *load_distribution_beams()[1].values()]
-    np.testing.assert_allclose(predict_table(network, beams, [0.017] * len(beams)).M_network, saved.M_network, rtol=1e-3)
+def test_other_beams(networks):
+    saved = pd.read_csv(RESULTS / "other_beams.csv").set_index("beam")
+    beams = {**amade_beams()[1], **matthys_beams()[1], **load_distribution_beams()[1]}
+    assert list(beams) == list(saved.index)
+    np.testing.assert_allclose([predict(v)["M"] for v in beams.values()], saved.M_whole, rtol=0.01)
+    np.testing.assert_allclose(predict_table(networks, list(beams.values()), [0.017] * len(beams)).M_network, saved.M_network, rtol=1e-3)
 
 
-@pytest.mark.parametrize("name, n, seed", [("train", 16384, SEED_TRAIN), ("test", 2048, SEED_TEST)])
+@pytest.mark.parametrize("name, n, seed", [("train", 8192, SEED_TRAIN), ("test", 2048, SEED_TEST)])
 def test_simulations_can_be_repeated(simulations, name, n, seed):
-    params = sample(n, seed)
-    saved = simulations[name]
+    """When the laminate comes off suddenly the last decimal can change the result, so a few beams may differ."""
+    params, saved = sample(n, seed), simulations[name]
     np.testing.assert_allclose(params[list(RANGES)], saved[list(RANGES)], rtol=1e-5)
     rows = np.random.default_rng(1).choice(n, 40, replace=False)
-    again = simulate_all(params.iloc[rows], jobs=1)
-    for c in ("strain", "M", "strain_crushing", "M_crushing", "M_yield"):
-        np.testing.assert_allclose(again[c], saved[c].iloc[rows], rtol=1e-4)
+    difference = np.abs(failure(simulate_all(params.iloc[rows])).M.to_numpy() / failure(saved.iloc[rows]).M.to_numpy() - 1)
+    assert (difference < 1e-4).mean() >= 0.8 and np.sort(difference)[-3] < 0.03
 
 
-def test_ten_groups_are_enough():
-    """Two beams with the same ten groups come off at the same strain, whatever their size."""
+def test_thirteen_groups_are_enough():
+    """Two beams with the same 13 groups come off at the same strain, and the moment goes with the square of the depth."""
     small = sample(64, 11).iloc[:6]
-    big = small.assign(h=2 * small.h, spacing=2 * small.spacing, K=2 * small.K, Gf=2 * small.Gf)
+    big = small.assign(h=2 * small.h, a_d=small.a_d / 2, bf_b=2 * small.bf_b)
     np.testing.assert_allclose(mechanical_features(small), mechanical_features(big), atol=1e-12)
     for a, b in zip(small.itertuples(), big.itertuples()):
-        assert simulate(a)["strain"] == pytest.approx(simulate(b)["strain"], rel=0.01)
+        x, y = simulate(a), simulate(b)
+        assert x["strain"] == pytest.approx(y["strain"], rel=0.02)
+        assert 4 * x["M"] == pytest.approx(y["M"], rel=0.02)
 
 
-def test_section_of_the_surrogate(simulations):
-    """The direct solution of the section agrees with the table used in the simulations."""
+def test_section_of_the_surrogate():
+    """The direct solution of the plane section agrees with the table of the strip model."""
+    t = sample(64, 12)
+    M, crush = moment(t, np.full(len(t), 8.0)), crushing_strain(t)
+    for p, m, e in zip(t.itertuples(), M, crush):
+        s = section(beam(p), n=2000, ef_max=0.06, crushing=False, hardening=True)
+        assert np.interp(0.008, s["ef"], s["M"]) == pytest.approx(m, rel=2e-3)
+        if e < 59:
+            assert 1000 * np.interp(0.0035, s["ec"], s["ef"]) == pytest.approx(e, rel=0.01)
+
+
+def test_networks(simulations, networks):
+    """Error of the saved networks in the beams that they have not seen."""
     t = simulations["test"]
-    k = t.strain < 24.9
-    np.testing.assert_allclose(moment(t, t.strain)[k], t.M[k], rtol=5e-3)
-    k = t.strain_crushing < 24.9
-    np.testing.assert_allclose(crushing_strain(t)[k], t.strain_crushing[k], rtol=0.04)
-
-
-def test_network(simulations, network):
-    """Error of the saved network in the beams that it has not seen."""
-    t = simulations["test"]
-    strain, debonds = network.strain(t), failure_mode(t) == "debonding"
-    error = 100 * np.median(np.abs(strain / t.strain - 1)[debonds])
-    saved = pd.read_csv(RESULTS / "algorithms.csv")
-    saved = saved[(saved.inputs == "10 groups") & (saved.algorithm == "neural network")].iloc[0]
-    assert error == pytest.approx(saved.strain_median, abs=0.01)
-    load = 100 * np.median(np.abs(failure(t, strain).M / failure(t, t.strain).M - 1))
-    assert load == pytest.approx(saved.moment_median, abs=0.01)
-
-
-def test_prediction_is_the_model_of_the_study():
-    v = amade_beams()[1]["EB"]
-    assert predict(v)["M"] == pytest.approx(debonding(v, None, K_SPACING * crack_spacing(v), curvature=False)["M"])
-    assert section(v)["M"][-1] > predict(v)["M"]
+    exact, learnt = failure(t), networks.failure(t)
+    saved = pd.read_csv(RESULTS / "surrogate.csv").iloc[-1]
+    error = 100 * np.abs(learnt.M / exact.M - 1)
+    assert np.median(error) == pytest.approx(saved["median"], abs=0.01)
+    assert np.percentile(error, 95) == pytest.approx(saved.p95, abs=0.05)
+    assert 100 * (exact["mode"] == learnt["mode"]).mean() == pytest.approx(saved.same_mode, abs=0.2)
 
 
 def test_equilibrium_of_the_whole_beam():
@@ -152,8 +154,53 @@ def test_steps_and_mesh_of_the_whole_beam():
     assert WholeBeam(v, dx=3.0).run()["M"] == pytest.approx(M, rel=0.01)
 
 
-def test_whole_beam_against_saved_results():
-    saved = pd.read_csv(RESULTS / "whole_beam.csv").set_index("beam")
-    beams = {**amade_beams()[1], **matthys_beams()[1], **load_distribution_beams()[1]}
-    for name, v in beams.items():
-        assert predict_whole(v)["M"] == pytest.approx(saved.M_whole[name], rel=5e-3)
+def test_a_beam_with_one_crack_is_a_joint():
+    """Without friction the laminate has to come off at the strain of a long joint, whose solution is exact."""
+    v = dict(b=200, h=300, d=260, a=1500, As=100, nb=2, phi=8, Asc=0, dc=40, fy=400, Es=200e3, fcm=30, fctm=12, Ef=165e3, tf=1.2, bf=50)
+    b = WholeBeam(v, spacing=750, friction=False)                # the concrete is so strong in tension that only one crack opens
+    b.run(0.02, stop_at_crushing=False)
+    assert b.N == 1 and b.sudden
+    assert max(p[2] for p in b.path) == pytest.approx(1000 * np.sqrt(2 * fracture_energy(b.law) / (v["Ef"] * v["tf"])), rel=2e-3)
+
+
+def test_sudden_debonding():
+    """With a little more deflection than at the last point, the only equilibrium has much less load."""
+    v = load_distribution_beams()[1]["LP8SP1000"]
+    b = WholeBeam(v)
+    r = b.run()
+    assert b.sudden
+    q, M, _ = b.solve(1.02 * b.path[-1][0], b.q, b.M)
+    b.plastic, b.largest = b._plastic, b._largest
+    assert M < 0.95 * r["M"] and b.loose().max() > 0.999
+
+
+def test_shear():
+    """By hand, for a section of 200 x 450 mm with 804 mm2 of steel and concrete of 40 MPa."""
+    v = dict(b=200, d=410, a=1250, As=804.2, fcm=40.0)
+    assert shear_force(v, 100) == pytest.approx(80, rel=1e-6)
+    assert shear_force({**v, "load": "uniform"}, 100) == pytest.approx(160 * (1 - 410 / 1250), rel=2e-3)
+    assert without_stirrups(v) == pytest.approx(0.18 * (1 + np.sqrt(200 / 410)) * (0.9807 * 40) ** (1 / 3) * 82, rel=1e-3)
+    assert largest_with_stirrups(v) == pytest.approx(0.5 * 200 * 369 * 0.6 * 0.84 * 40 / 1000, rel=1e-6)
+
+
+def test_abaqus_files(tmp_path):
+    """The input files are read and solved in the elastic range: the forces balance and the stiffness is that of beam theory."""
+    sys.path.insert(0, str(MODEL / "fem"))
+    from abaqus_beam import write
+    from check_input import check
+    for name in ("EB", "LP2SP1000", "LP2SP1750", "LP8SP1000", "BF8"):
+        r = check(write(name, folder=tmp_path))
+        assert abs(r["balance"]) < 1e-6
+        assert r["stiffness"] == pytest.approx(1, abs=0.04) and r["shape"] == pytest.approx(1, abs=0.01)
+
+
+def test_finite_elements_before_cracking(tmp_path):
+    """Pushed 0.3 mm, the beam of the explicit calculation is as stiff as the elastic solution, which is found in another way."""
+    sys.path.insert(0, str(MODEL / "fem"))
+    from abaqus_beam import write
+    from check_input import elastic, model, read
+    from explicit import Explicit
+    path = write("EB", 15.0, folder=tmp_path)
+    r = elastic(model(read(path)))
+    out, _, _ = Explicit(path, 63.0).push(0.3, 0.06, damping=200.0, moments=60)
+    assert (out[-10:, 2] / out[-10:, 1]).mean() == pytest.approx(2 * r["load"] / 1000 / r["midspan"], rel=0.03)

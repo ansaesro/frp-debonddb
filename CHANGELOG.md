@@ -2,8 +2,10 @@
 
 ## Unreleased
 
-- `model/`: numerical model of the joint and of the beam, 18,432 simulations, neural network, comparison with the beams of the database, tests and four notebooks. The database does not change.
-- `model/frpmodel/whole_beam.py`: prototype of a beam model with all the cracks at once and slip of the steel and of the laminate, compared with 189 beams. The study does not use it yet.
+- `model/`: numerical model of the joint and of the beam, 10,240 simulations, three neural networks, comparison with the beams of the database, tests and five notebooks. The database does not change.
+- The study uses a model of the whole beam (`model/frpmodel/whole_beam.py`), with all the cracks at once and slip of the steel and of the laminate. The first version looked at one strip between two cracks at a time; it stays in `beam.py` for comparison.
+- `model/frpmodel/shear.py`: says whether a beam needs stirrups to reach the load.
+- `model/fem/`: Abaqus input files of the beams, checked in the elastic range, and nine beams calculated with a finite element program of our own. It shows that the beam model lacks the inclined cracks.
 - `requirements.txt` gives exact versions, and the scripts of the database now write the same files byte by byte every time. For this the rows of `load_basis_audit.csv` are sorted; their content is the same.
 
 ## 0.2.0 (2026-12-29)

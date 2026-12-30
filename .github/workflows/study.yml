@@ -1,12 +1,12 @@
 name: Repeat the whole study
 on:
-  workflow_dispatch:        # by hand: the 18,432 beams in 18 computers at the same time, and then the rest of the study with them
+  workflow_dispatch:        # by hand: the 10,240 beams in 10 computers at the same time, and then the rest of the study with them
 jobs:
   simulate:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6

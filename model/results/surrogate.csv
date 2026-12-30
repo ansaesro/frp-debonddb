@@ -1,0 +1,5 @@
+beams,tests,quantity,median,p95,same_mode
+debond first,1016,strain at debonding,2.085,9.57,97.44
+debond first,1016,moment at failure,0.8828,5.133,97.44
+crush first,738,moment at failure,0.4027,2.316,95.8
+all,2048,moment at failure,0.5053,3.7,96.63

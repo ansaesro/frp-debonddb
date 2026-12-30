@@ -1,10 +1,13 @@
-lab,beam,M_test,strain_test,M_yield,M_fib,strain_fib,M_study,strain_study,M_network,strain_network,mode_network,outside
-AMADE,EB,23.953,6.3,18.849,21.417,4.8998,20.606,4.495,20.653,4.5181,debonding,
-AMADE,EBR-I-d10,20.785,6.25,18.16,20.411,5.4953,18.99,4.6847,19.021,4.758,debonding,
-AMADE,EBR-II-d10,23.108,6.14,18.82,21.326,4.8715,20.858,4.6372,20.691,4.5532,debonding,
-AMADE,EBR-II-d8,18.851,5.04,14.702,18.656,5.5099,17.214,4.7875,17.147,4.7548,debonding,
-PolyU,LP2SP1750,132.2,5.97,91.777,124.22,5.3422,123.04,5.2399,124.42,5.3591,debonding,
-PolyU,LP2SP1250,138.1,6.81,92.061,106.28,3.7593,109.16,4.0041,110.58,4.1249,debonding,
-PolyU,LP2SP1000,143.6,6.675,91.565,104.21,3.6461,101.7,3.4298,102.97,3.5397,debonding,a_d
-PolyU,LP4SP1000,151.1,6.773,91.612,137.99,6.59,129.28,5.8234,134.68,6.2979,debonding,
-PolyU,LP8SP1000,156.7,6.839,91.687,142.29,6.9511,140.78,6.818,142.81,6.9972,debonding,
+source,beam,M_test,strain_test,M_yield,M_plain,strain_section,shear,M_fib,strain_fib,mode_fib,M_strip,strain_strip,mode_strip,M_whole,strain_whole,mode_whole,M_network,strain_network,mode_network,outside
+AMADE,EB,23.953,6.3,18.849,12.9,6.1677,2,21.417,4.8998,debonding,20.606,4.495,debonding,23.408,5.5769,debonding,23.568,5.6948,debonding,
+AMADE,EBR-I-d10,20.785,6.25,18.16,11.035,5.7044,2,20.411,5.4953,debonding,18.99,4.6847,debonding,20.74,5.4822,concrete crushing,20.67,5.5339,concrete crushing,
+AMADE,EBR-II-d10,23.108,6.14,18.82,12.857,5.7583,2,21.326,4.8715,debonding,20.858,4.6372,debonding,23.644,5.7558,debonding,23.709,5.7916,debonding,
+AMADE,EBR-II-d8,18.851,5.04,14.702,8.8872,5.5975,2,18.656,5.5099,debonding,17.214,4.7875,debonding,19.495,5.6799,debonding,19.499,5.7031,debonding,
+Matthys,BF2,231.25,6.7,199.75,180.71,6.92,2,208.53,4.3324,debonding,206.49,4.1043,debonding,227.3,5.6468,debonding,227.88,5.7705,debonding,
+Matthys,BF8,139.12,5.8,116.02,93.685,6.0345,2,127.38,4.6663,debonding,123.63,4.2206,debonding,137.09,5.2835,debonding,137.26,5.3372,debonding,
+Matthys,BF9,118.85,10,96.762,92.934,11.943,2,109.94,8.5659,debonding,104.87,6.4435,debonding,115.15,8.899,debonding,114.77,8.8581,debonding,
+Fu,LP2SP1750,132.2,5.97,91.777,70.365,6.0098,2,124.22,5.3422,debonding,123.04,5.2399,debonding,134.39,5.9157,debonding,134.38,5.8996,debonding,
+Fu,LP2SP1250,138.1,6.81,92.061,70.38,6.4593,2,106.28,3.7593,debonding,109.16,4.0041,debonding,120.81,4.7057,debonding,122.75,4.8539,debonding,
+Fu,LP2SP1000,143.6,6.675,91.565,70.584,7.0594,2,104.21,3.6461,debonding,101.7,3.4298,debonding,114.7,4.2056,debonding,116.55,4.4028,debonding,a_d
+Fu,LP4SP1000,151.1,6.773,91.612,70.641,7.7098,2,137.99,6.59,debonding,129.28,5.8234,debonding,139.89,6.4395,debonding,141.75,6.723,debonding,
+Fu,LP8SP1000,156.7,6.839,91.687,70.641,8.1828,2,142.29,6.9511,debonding,140.78,6.818,debonding,149.71,7.3332,debonding,147.85,7.2433,debonding,

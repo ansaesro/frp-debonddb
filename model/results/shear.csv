@@ -1,0 +1,4 @@
+shear,tests,test_model,cov,simulated_two_loads,simulated_uniform_load
+concrete alone holds the shear,51,0.924,14,50.6,13.8
+needs stirrups,126,0.961,15.4,49.4,86.1
+cannot reach the load,0,,,0.0195,0.117

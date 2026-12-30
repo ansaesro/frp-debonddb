@@ -1,13 +1,19 @@
 parameter,model,slope,low,high,tests,studies
 shear span / effective depth,fib Bulletin 90 method,-0.364,-0.613,-0.114,98,15
-shear span / effective depth,model of the study,-0.232,-0.542,0.0775,98,15
+shear span / effective depth,strip between two cracks,-0.232,-0.542,0.0775,98,15
+shear span / effective depth,whole beam,-0.195,-0.485,0.0955,98,15
 beam depth,fib Bulletin 90 method,-0.0968,-0.279,0.0851,37,5
-beam depth,model of the study,-0.188,-0.345,-0.0302,37,5
+beam depth,strip between two cracks,-0.188,-0.345,-0.0302,37,5
+beam depth,whole beam,-0.179,-0.324,-0.0336,37,5
 laminate stiffness,fib Bulletin 90 method,-0.0222,-0.0908,0.0464,97,17
-laminate stiffness,model of the study,-0.015,-0.0802,0.0502,97,17
+laminate stiffness,strip between two cracks,-0.015,-0.0802,0.0502,97,17
+laminate stiffness,whole beam,-0.0378,-0.0948,0.0192,97,17
 laminate width / beam width,fib Bulletin 90 method,-0.0202,-0.149,0.109,84,15
-laminate width / beam width,model of the study,-0.0833,-0.138,-0.0291,84,15
+laminate width / beam width,strip between two cracks,-0.0833,-0.138,-0.0291,84,15
+laminate width / beam width,whole beam,-0.0164,-0.0775,0.0447,84,15
 concrete strength,fib Bulletin 90 method,-0.0122,-0.137,0.113,89,17
-concrete strength,model of the study,-0.058,-0.177,0.0606,89,17
+concrete strength,strip between two cracks,-0.058,-0.177,0.0606,89,17
+concrete strength,whole beam,-0.073,-0.191,0.0449,89,17
 steel ratio,fib Bulletin 90 method,0.0702,-0.0277,0.168,88,13
-steel ratio,model of the study,0.0167,-0.0988,0.132,88,13
+steel ratio,strip between two cracks,0.0167,-0.0988,0.132,88,13
+steel ratio,whole beam,-0.0138,-0.0987,0.0712,88,13

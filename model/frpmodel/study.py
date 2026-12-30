@@ -3,8 +3,8 @@ import numpy as np
 import pandas as pd
 from scipy.stats import qmc
 
-from .beam import debonding, section, yield_moment
 from .database import tensile_strength
+from .whole_beam import WholeBeam
 
 # parameter: (minimum, maximum, logarithmic scale). See the README for the source of every range
 RANGES = {
@@ -15,6 +15,7 @@ RANGES = {
     "rho": (0.3, 2.0, True),        # tension steel, %
     "rho_c": (0, 1.5, False),       # compression steel / tension steel
     "fy": (250, 650, False),        # yield strength of the steel, MPa
+    "phi": (8, 28, True),           # diameter of the tension bars, mm
     "fc": (14, 56, False),          # mean cylinder strength of the concrete, MPa
     "K": (20, 600, True),           # laminate stiffness Ef tf, kN/mm
     "bf_b": (0.15, 1, False),       # laminate width / beam width
@@ -24,7 +25,7 @@ RANGES = {
 }
 WIDTH = 200.0                       # mm. Moments are proportional to the width, so one value is enough
 RUPTURE = 16.0                      # laminate rupture strain, per mille (median of the database)
-LARGEST = 25.0                      # per mille: the simulation stops here
+LARGEST = 20.0                      # per mille: the simulation stops here
 SEED_TRAIN, SEED_TEST = 2027, 90210
 
 
@@ -43,30 +44,33 @@ def from_unit(u):
 
 
 def beam(p):
-    """Model input for a set of parameters. The number of bars only affects the crack spacing, which is given."""
+    """Model input for a set of parameters. The number of bars need not be whole: only their perimeter matters."""
     b, d = WIDTH, p.d_h * p.h
     As = p.rho / 100 * b * d
-    return dict(b=b, h=p.h, d=d, a=p.a_d * d, load="uniform" if p.uniform else "point", As=As, nb=2, phi=np.sqrt(2 * As / np.pi),
+    return dict(b=b, h=p.h, d=d, a=p.a_d * d, load="uniform" if p.uniform else "point", As=As, nb=4 * As / (np.pi * p.phi**2), phi=p.phi,
                 Asc=p.rho_c * As, dc=p.h - d, fy=p.fy, Es=200e3, fcm=p.fc, fctm=tensile_strength(p.fc), Ef=1000 * p.K, tf=1.0, bf=p.bf_b * b)
 
 
 def law(p):
-    """Bilinear law with the given energy and peak. The slip at the peak is a fifth of the last one: it has no effect."""
-    sf = 2 * p.Gf / p.tau
-    return p.tau, 0.2 * sf, sf
+    """Bilinear law with the given energy and peak. Slip at the peak / slip at debonding as in the law of Lu et al. (2005)."""
+    ft, sf = 0.395 * (p.fc / 0.8) ** 0.55, 2 * p.Gf / p.tau
+    return p.tau, min(0.0195 * 1.5 / 0.616 * ft**1.5, 0.5) * sf, sf
 
 
 def simulate(p):
-    """One beam: strain and moment at debonding, and at concrete crushing and steel yielding.
+    """One beam: strain and moment when the laminate comes off, when the concrete crushes and when the laminate breaks.
 
-    Debonding is computed as if the concrete could not crush, so that the result changes smoothly with the
-    parameters. What happens first is decided afterwards.
+    The calculation goes on after crushing and after rupture, so that the result changes smoothly with the
+    parameters. What happens first is decided afterwards. The last two are empty if the laminate comes off before.
     """
     v = beam(p)
-    r = debonding(v, law(p), min(p.spacing, v["a"] / 2), curvature=False, ef_max=LARGEST / 1000, crushing=False)
-    s = section(v, ef_max=LARGEST / 1000)
-    return dict(strain=r["strain_max"], M=r["M"], strip=r["strip"], strain_crushing=1000 * s["ef"][-1], M_crushing=s["M"][-1],
-                M_yield=yield_moment(v, section(v, ef_max=LARGEST / 1000, crushing=False)))
+    b = WholeBeam(v, spacing=min(p.spacing, v["a"] / 2), law=law(p))
+    r = b.run(LARGEST / 1000, stop_at_crushing=False)
+    path = np.array(b.path)
+    i = int(np.argmax(path[:, 2] >= RUPTURE))
+    M = np.interp(RUPTURE, path[i - 1:i + 1, 2], path[i - 1:i + 1, 1]) if i else np.nan
+    return dict(strain=r["strain"], M=r["M"], concrete=r["ec"], sudden=float(b.sudden), strain_crushing=r["strain_crushing"], M_crushing=r["M_crushing"],
+                M_rupture=max(M, path[:i, 1].max()) if i else np.nan)
 
 
 def simulate_all(params, jobs=-1):
@@ -75,7 +79,10 @@ def simulate_all(params, jobs=-1):
     return pd.concat([params.reset_index(drop=True), pd.DataFrame(rows)], axis=1)
 
 
-def failure_mode(t):
-    """What happens first: debonding, concrete crushing or laminate rupture."""
-    first = np.minimum(t.strain_crushing, RUPTURE)
-    return np.where(t.strain < first, "debonding", np.where(t.strain_crushing < RUPTURE, "concrete crushing", "laminate rupture"))
+def failure(t, rupture=RUPTURE):
+    """What happens first in every simulated beam, with its moment and laminate strain."""
+    crush = t.strain_crushing.fillna(np.inf)
+    e = np.minimum(np.minimum(t.strain, crush), rupture)
+    mode = np.where(t.strain <= e, "debonding", np.where(crush <= e, "concrete crushing", "laminate rupture"))
+    M = np.select([mode == "debonding", mode == "concrete crushing"], [t.M, t.M_crushing], t.M_rupture)
+    return pd.DataFrame(dict(M=M, strain=e, mode=mode), index=t.index)

@@ -1,7 +1,7 @@
 {
- "sensitivity_evaluations": 122880,
+ "sensitivity_evaluations": 131072,
  "network_against_model_on_real_beams_percent": {
-  "median": 0.44,
-  "p95": 1.44
+  "median": 0.81,
+  "p95": 2.07
  }
 }

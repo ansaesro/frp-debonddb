@@ -10,11 +10,19 @@ import numpy as np
 from .bond import KAPPA, bond_stress, friction_stress, lu_law
 
 FIBRES = (np.arange(50) + 0.5) / 50       # the compression zone in 50 layers, from the neutral axis to the top
+STRENGTH_RATIO, UNIFORM = 1.08, 0.05      # class B bars (Eurocode 2, table C.1): tensile/yield strength, strain at the largest force
 
 
-def section(v, n=400, ef_max=0.017, crushing=True):
+def hardening_modulus(fy, Es=200e3):
+    """Slope of the steel after yielding, MPa, for class B bars."""
+    return (STRENGTH_RATIO - 1) * fy / (UNIFORM - fy / Es)
+
+
+def section(v, n=400, ef_max=0.017, crushing=True, hardening=False):
     """Cracked section for increasing laminate strain: plane sections, parabola-rectangle concrete (Eurocode 2),
-    elastic-plastic steel, elastic laminate. Returns laminate strain, moment (kN m), concrete and steel strain."""
+    elastic-plastic steel, with or without hardening, and elastic laminate. Returns laminate strain, moment (kN m),
+    concrete and steel strain."""
+    H = hardening_modulus(v["fy"], v["Es"]) if hardening else 0.0
     ef = np.linspace(1e-5, ef_max, n)
     low, high = np.full(n, 1e-3 * v["h"]), np.full(n, 0.95 * v["d"])
     for _ in range(50):                    # bisection on the depth of the neutral axis
@@ -23,7 +31,7 @@ def section(v, n=400, ef_max=0.017, crushing=True):
         r = np.minimum(ec[:, None] * FIBRES / 0.002, 1)
         s = v["fcm"] * (2 * r - r**2)
         Fc, z = s.mean(1) * v["b"] * x, x * (1 - (s * FIBRES).mean(1) / s.mean(1))
-        Fs = v["As"] * np.minimum(v["fy"], v["Es"] * es)
+        Fs = v["As"] * np.minimum(v["fy"] + H * np.maximum(es - v["fy"] / v["Es"], 0), v["Es"] * es)
         F2 = v["Asc"] * np.clip(v["Es"] * e2, -v["fy"], v["fy"])
         Ff = v["Ef"] * v["bf"] * v["tf"] * ef
         excess = Fc + F2 > Fs + Ff
