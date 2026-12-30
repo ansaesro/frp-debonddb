@@ -1,0 +1,43 @@
+name: Repeat the whole study
+on:
+  workflow_dispatch:        # by hand: the 18,432 beams in 18 computers at the same time, and then the rest of the study with them
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - name: 1,024 beams
+        run: python model/simulate.py --block ${{ matrix.block }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: block-${{ matrix.block }}
+          path: model/.cache
+          include-hidden-files: true
+  study:
+    needs: simulate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: block-*
+          path: model/.cache
+          merge-multiple: true
+      - name: Everything again, and comparison with the saved results
+        run: python model/run_all.py
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: results
+          path: model/results
