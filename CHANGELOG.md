@@ -3,7 +3,7 @@
 ## Unreleased
 
 - `model/`: numerical model of the joint and of the beam, 18,432 simulations, neural network, comparison with the beams of the database, tests and four notebooks. The database does not change.
-- `requirements.txt` gives exact versions.
+- `requirements.txt` gives exact versions, and the scripts of the database now write the same files byte by byte every time. For this the rows of `load_basis_audit.csv` are sorted; their content is the same.
 
 ## 0.2.0 (2026-12-29)
 

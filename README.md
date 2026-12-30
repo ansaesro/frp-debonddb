@@ -50,7 +50,7 @@ Three things to know before fitting anything:
 
 ```bash
 pip install -r requirements.txt     # Python 3.13 and the exact versions used here
-python scripts/run_all.py           # database, checks, analysis and page
+python scripts/run_all.py           # database, checks, analysis and page, about 15 min
 python model/run_all.py             # numerical model and machine learning, about 25 min
 python -m pytest model/tests        # published values, and saved results against new calculations
 ```

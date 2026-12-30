@@ -28,7 +28,7 @@ python model/run_all.py                  # about 25 min with two cores: everythi
 | 3 | `train.py` | `algorithms.csv`, `learning_curve.csv`, `network.json` | 5 min |
 | 4 | `analyse.py` | `sensitivity.csv`, `effects.csv`, `beams.csv`, `other_beams.csv`, `validation.csv`, `new_laboratory.csv`, `key_results.json` | 1.5 min |
 
-[`results/README.md`](results/README.md) explains every column. Everything that is random has a fixed seed. The whole study was repeated from a clean copy on the same computer, and all the files came out identical, the trained network included. On another processor the last digits can change, and the training then gives a slightly different network; at the end `run_all.py` says how much every result differs from the saved one.
+[`results/README.md`](results/README.md) explains every column. Everything that is random has a fixed seed. The whole study has been repeated from scratch on two computers. On the one used here all the files came out identical, the trained network included. On a GitHub runner all the tables came out identical too; the weights of the network were not exactly the same, but its predictions agree in all the digits that are saved. At the end `run_all.py` says how much every result differs from the saved one.
 
 The tests and the four notebooks run again on GitHub after every change (`.github/workflows/model.yml`).
 
